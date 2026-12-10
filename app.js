@@ -18,7 +18,7 @@ const sel = {};
 
 Promise.all(['meta', 'decisions', 'codebook', 'sources'].map((n) => fetch(`data/${n}.json`).then((r) => r.json()))).then(([m, d, b, s]) => {
   M = m; D = d; B = b; S = s;
-  introView(); facetsView(); drawGrid(); spaceView(); codebookView(); sourcesView(); aboutView(); route();
+  facetsView(); drawGrid(); spaceView(); codebookView(); sourcesView(); aboutView(); route();
 });
 
 function route() {
@@ -41,11 +41,6 @@ const chips = (d) => `<div class="chips"><span class="chip approach">${cap(d.app
 const frame = (d, cls = 'frame') => `<div class="${cls}">${d.image ? `<img src="${d.image}" alt="${esc(d.film)}${d.year ? ` (${d.year})` : ''}" loading="lazy">` : `<span class="noframe">${esc(d.film)}</span>`}</div>`;
 
 // ---------- Gallery ----------
-function introView() {
-  $('#intro-text').innerHTML = `Each card is a decision a director made in a specific film scene: what was changed, and why. ` +
-    `${M.decisions} decisions from ${M.decision_works} books, papers, interviews, and analysis videos, coded with a <a href="#space">design space for directing</a> ` +
-    `of ${M.aspects} aspects and ${M.codes} codes that we built from ${M.codebook_works} such sources.`;
-}
 function facetsView() {
   const el = $('#facets');
   el.innerHTML = FACETS.map((f) => {
