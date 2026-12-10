@@ -477,7 +477,11 @@ function showScene(s, backTitle, backSub, backScenes) {
 		img.src = s.image;
 		img.alt = s.film.title;
 		fig.appendChild(img);
-		if (s.credit) fig.appendChild(h("figcaption", "", s.credit));
+		if (s.credit) {
+			var cap = document.createElement("figcaption");
+			cap.innerHTML = s.credit + " Reproduced for scholarly analysis.";
+			fig.appendChild(cap);
+		}
 		d.appendChild(fig);
 	}
 	sourceBlock(d, s.source);

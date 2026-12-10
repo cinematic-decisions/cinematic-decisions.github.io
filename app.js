@@ -111,7 +111,7 @@ function openDetail(id) {
         ${row('Source', `${sourceLine(d.source)}${d.location ? `, ${esc(d.location)}` : ''}`)}
       </dl>
       ${d.quote ? `<blockquote>“${esc(d.quote)}”</blockquote>` : ''}
-      ${d.credit ? `<p class="credit">${esc(d.credit)} Reproduced for scholarly analysis.</p>` : ''}
+      ${d.credit_html ? `<p class="credit">${d.credit_html} Reproduced for scholarly analysis.</p>` : ''}
     </div></div>`;
   if (!dlg.open) dlg.showModal();
   $('.close', dlg).addEventListener('click', () => dlg.close());
