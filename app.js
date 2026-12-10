@@ -40,7 +40,12 @@ const author = (s) => {
   return a.length > 2 ? `${last(a[0])} et al.` : a.map(last).join(' and ');
 };
 const sourceLine = (key) => { const s = S[key] || {}; return `${esc(author(s))}, <i>${esc(s.title)}</i> (${esc(s.year)})`; };
-const chips = (d) => `<div class="chips"><span class="chip approach">${cap(d.approach)}</span>${d.craft.map((c) => `<span class="chip craft">${cap(c)}</span>`).join('')}</div>`;
+// The project's hand-drawn icons (icons.js), for the aspects that have them.
+const ICON_SET = { craft_approach: 'approach', approach: 'approach', craft: 'craft', reach: 'reach' };
+const KIND_ICON = { 'filmmaking-manual': 'manual', 'film-theory': 'theory', 'film-psychology': 'psychology', 'practitioner-interview': 'interview', 'film-analysis': 'analysis-video' };
+const ic = (set, id) => (typeof ICONS !== 'undefined' && ICONS[`${set}-${id}`]) || '';
+const kindIcon = (cat) => ic('source', KIND_ICON[cat]);
+const chips = (d) => `<div class="chips"><span class="chip approach">${ic('approach', d.approach)}${cap(d.approach)}</span>${d.craft.map((c) => `<span class="chip craft">${ic('craft', c)}${cap(c)}</span>`).join('')}</div>`;
 const frame = (d, cls = 'frame') => `<div class="${cls}">${d.image ? `<img src="${d.image}" alt="${esc(d.film)}${d.year ? ` (${d.year})` : ''}" loading="lazy">` : `<span class="noframe">${esc(d.film)}</span>`}</div>`;
 
 // ---------- Gallery ----------
@@ -59,7 +64,7 @@ function facetsView() {
         group = gid;
         g = `<div class="group">${esc(f.id === 'craft_approach' ? (a.counterparts.find((x) => x.id === gid) || {}).label : gid)}</div>`;
       }
-      return `${g}<button type="button" data-f="${f.id}" data-c="${c.id}" title="${esc(c.definition)}" aria-pressed="false"><span class="lab">${cap(c.id)}</span><span class="bar" style="width:${Math.max(2, Math.round((54 * counts[c.id]) / max))}px"></span><span class="n">${counts[c.id]}</span></button>`;
+      return `${g}<button type="button" data-f="${f.id}" data-c="${c.id}" title="${esc(c.definition)}" aria-pressed="false"><span class="lab">${ic(ICON_SET[f.id] || '', c.id)}${cap(c.id)}</span><span class="bar" style="width:${Math.max(2, Math.round((54 * counts[c.id]) / max))}px"></span><span class="n">${counts[c.id]}</span></button>`;
     }).join('');
     return `<div class="facet ${f.cls}"><h4>${esc(a.name)}</h4>${rows}</div>`;
   }).join('');
@@ -93,12 +98,12 @@ const dlg = $('#detail');
 function openDetail(id) {
   const d = D.find((x) => x.id === id); if (!d) return;
   const row = (k, v) => (v ? `<dt>${k}</dt><dd>${v}</dd>` : '');
-  const tag = (cls, xs) => [].concat(xs).filter((x) => x !== 'unknown').map((x) => `<span class="chip ${cls}">${cap(x)}</span>`).join(' ');
+  const tag = (cls, xs) => [].concat(xs).filter((x) => x !== 'unknown').map((x) => `<span class="chip ${cls}">${ic(cls, x)}${cap(x)}</span>`).join(' ');
   dlg.innerHTML = `<button type="button" class="close" aria-label="Close">×</button><div class="detail">
     <div class="shotcol"><div class="shot">${d.image ? `<img src="${d.image}" alt="${esc(d.film)}">` : '<span class="noframe">No frame yet</span>'}</div>
     ${(d.clips || []).length ? `<div class="plays">${d.clips.map((c, k) => `<button type="button" class="play" data-v="${c.video}" data-s="${c.start}">▶ Play the scene${d.clips.length > 1 ? ` (clip ${k + 1})` : ''}</button>`).join('')}</div>` : ''}</div>
     <div class="info">
-      <h2><i>${esc(d.film)}</i>${d.year ? ` (${d.year})` : ''}</h2>
+      <h2><i>${esc(d.film)}</i>${d.year ? ` (${d.year})` : ''}</h2>${d.film_note ? `<p class="filmnote">${esc(d.film_note)}</p>` : ''}
       <p class="film">${esc(d.scene)}</p>
       <dl>
         ${row('Decision', esc(d.decision))}
@@ -109,7 +114,7 @@ function openDetail(id) {
         ${row('Effect type', tag('effect', d.effect_type))}
         ${row('Reach', tag('reach', d.reach))}
         ${row('Entry point', tag('entry', d.entry_point))}
-        ${row('Source', `${S[d.source]?.category ? `<span class="kindtag">${kindLabel(S[d.source].category)}</span>` : ''}${sourceLine(d.source)}${d.location ? `, ${esc(d.location)}` : ''}`)}
+        ${row('Source', `${S[d.source]?.category ? `<span class="kindtag">${kindIcon(S[d.source].category)}${kindLabel(S[d.source].category)}</span>` : ''}${sourceLine(d.source)}${d.location ? `, ${esc(d.location)}` : ''}`)}
       </dl>
       ${d.quote ? `<blockquote>“${esc(d.quote)}”</blockquote>` : ''}
       ${d.credit_html ? `<p class="credit">${d.credit_html} Reproduced for scholarly analysis.</p>` : ''}
@@ -133,7 +138,7 @@ function spaceView() {
     for (const dim of A.dimensions.filter((x) => x.group === cp.id)) {
       html += `<div class="dim"><h4>${esc(dim.label)} <span class="dq">${esc(dim.question)}</span></h4>`;
       for (const c of A.codes.filter((x) => x.subgroup === dim.id)) {
-        html += `<div class="aprow"><div class="name">${cap(c.id)}</div><div><p>${esc(cap(c.definition))}.</p><p class="q">${esc(c.question)}</p></div></div>`;
+        html += `<div class="aprow"><div class="name">${ic('approach', c.id)}${cap(c.id)}</div><div><p>${esc(cap(c.definition))}.</p><p class="q">${esc(c.question)}</p></div></div>`;
       }
       html += '</div>';
     }
@@ -152,7 +157,7 @@ function codebookView() {
     for (const c of a.codes) {
       const g = a.id === 'craft_approach' || a.id === 'craft' ? c.group : null;
       if (g && g !== group) { group = g; html += `<tr class="cat"><td colspan="3">${esc(a.id === 'craft_approach' ? (a.counterparts.find((x) => x.id === g) || {}).label : g)}</td></tr>`; }
-      html += `<tr><td>${cap(c.id)}</td><td>${esc(c.definition)}</td><td>${esc(c.question)}</td></tr>`;
+      html += `<tr><td>${ic(ICON_SET[a.id] || '', c.id)}${cap(c.id)}</td><td>${esc(c.definition)}</td><td>${esc(c.question)}</td></tr>`;
     }
     html += '</tbody></table>';
   }
@@ -175,7 +180,7 @@ function sourcesView() {
   const rows = Object.values(works).map((ks) => ks.map((k) => ({ k, s: S[k] }))).sort((x, y) => author(x[0].s).localeCompare(author(y[0].s)));
   $('#sources-body').innerHTML = `<h1>Decision sources</h1><p>The ${M.decisions} <a href="#decisions">decisions</a> come from ${M.decision_works} works, each analysing directing decisions in specific film scenes. They include ${kindLine(rows.map((w) => w[0].s))}. Different editions of a book, and essays collected in one book, are listed together.</p>
     <table><thead><tr><th>Author</th><th>Title</th><th>Year</th><th>Kind</th><th>Format</th><th class="n">Decisions</th></tr></thead><tbody>${rows.map((w) => w.map(({ k, s }, i) =>
-      `<tr><td>${i ? '' : esc(author(s))}</td><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : `<i>${esc(s.title)}</i>`}</td><td>${esc(s.year)}</td><td>${i ? '' : kindLabel(s.category)}</td><td>${cap(s.type)}</td><td class="n">${n(k)}</td></tr>`).join('')).join('')}</tbody></table>`;
+      `<tr><td>${i ? '' : esc(author(s))}</td><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : `<i>${esc(s.title)}</i>`}</td><td>${esc(s.year)}</td><td>${i ? '' : kindIcon(s.category) + kindLabel(s.category)}</td><td>${cap(s.type)}</td><td class="n">${n(k)}</td></tr>`).join('')).join('')}</tbody></table>`;
 }
 
 // ---------- Codebook sources ----------
@@ -188,7 +193,7 @@ function codebookSourcesView() {
     <p>We built the <a href="#codebook">codebook</a> from ${M.codebook_works} works, including ${kindLine(rows)}. We developed it from the directing decisions these works describe, and some of them also shaped a particular part of it.</p>
     <ul>${ROLES.map((r) => `<li><b>${r}</b> (${n(r)} works) ${GLOSS[r]}.</li>`).join('')}</ul>
     <table><thead><tr><th>Author</th><th>Title</th><th>Year</th><th>Kind</th><th>Format</th><th>Also shaped</th></tr></thead><tbody>${rows.map((s) =>
-      `<tr><td>${esc(author(s))}</td><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : `<i>${esc(s.title)}</i>`}</td><td>${esc(s.year)}</td><td>${kindLabel(s.category)}</td><td>${cap(s.type)}</td><td>${s.roles.filter((r) => ROLES.includes(r)).join(', ')}</td></tr>`).join('')}</tbody></table>`;
+      `<tr><td>${esc(author(s))}</td><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : `<i>${esc(s.title)}</i>`}</td><td>${esc(s.year)}</td><td>${kindIcon(s.category)}${kindLabel(s.category)}</td><td>${cap(s.type)}</td><td>${s.roles.filter((r) => ROLES.includes(r)).join(', ')}</td></tr>`).join('')}</tbody></table>`;
 }
 
 // ---------- About and data ----------

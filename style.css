@@ -126,3 +126,9 @@ td.n { text-align: right; font-variant-numeric: tabular-nums; width: 80px; }
 h3 .dq { font-family: var(--serif); font-size: 16px; }
 
 .kindtag { display: inline-block; margin-right: 8px; padding: 0 7px; border: 1px solid var(--rule); border-radius: 3px; font: 12.5px var(--sans); color: var(--muted); }
+
+/* Hand-drawn icons from icons.js */
+.ic { height: 1.15em; width: auto; vertical-align: -0.22em; margin-right: 4px; }
+.chip .ic { height: 1.2em; }
+.aprow .name .ic { height: 1em; margin-right: 6px; }
+.filmnote { margin: 0; color: var(--muted); font-size: 14px; }
