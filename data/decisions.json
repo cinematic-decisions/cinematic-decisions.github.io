@@ -11,6 +11,7 @@
   "also": [
    "deviation",
    "abstraction",
+   "variation",
    "gradation"
   ],
   "intent": [
@@ -198,9 +199,7 @@
   "decision": "The scene runs over two minutes with only one cut. It offers no cutaways.",
   "effect": "The audience become witnesses to his private pain with no emotional buffer. The refusal to cut makes the scene rougher than the ring.",
   "approach": "objectivity",
-  "also": [
-   "difference"
-  ],
+  "also": [],
   "intent": [
    "affective"
   ],
@@ -288,9 +287,7 @@
   "decision": "The temp design let the Bach piece play on through the murder as Lecter's own music. The producers removed it and scored the killing with 'horror' music instead.",
   "effect": "Bach carried over the murder would keep the viewer inside Lecter's serene emotional state and risk making the act read as beautiful. The horror cue places the viewer outside him, so the act reads as evil. The source puts it this way. 'The producers don't want us to become Hannibal Lecter, but for us to realize he is bad.'",
   "approach": "objectivity",
-  "also": [
-   "subjectivity"
-  ],
+  "also": [],
   "intent": [
    "affective"
   ],
@@ -419,9 +416,7 @@
   "decision": "Hitchcock lets the camera wander over the courtyard with no visible looker, passing quickly over distant figures. The camera ends on the protagonist asleep with his back to the window.",
   "effect": "At first the viewer cannot tell whether this is a character's view. The sleeping face settles it retrospectively as the camera's own descriptive act. The opening establishes the courtyard as a stage while story time keeps running.",
   "approach": "objectivity",
-  "also": [
-   "concealment"
-  ],
+  "also": [],
   "intent": [
    "narrative"
   ],
@@ -513,7 +508,7 @@
   "approach": "alternation",
   "also": [
    "variation",
-   "difference"
+   "repetition"
   ],
   "intent": [
    "aesthetic"
@@ -563,9 +558,7 @@
   "effect": "The withheld D raises suspense. The music states the outside/inside opposition in its own rhythm without interfering with the editing. The continuous D says the two sides are the inside and outside of one situation. The cross-cutting tells the audience what the couple do not know.",
   "approach": "alternation",
   "also": [
-   "suspension",
-   "privilege",
-   "similarity"
+   "difference"
   ],
   "intent": [
    "affective",
@@ -612,9 +605,7 @@
   "effect": "The voids are made by the fullness around them. The feared attack is set up and held off, so that the mechanical string rhythm hits with great force when the shark arrives.",
   "approach": "alternation",
   "also": [
-   "suspension",
-   "subjectivity",
-   "release"
+   "suspension"
   ],
   "intent": [
    "affective"
@@ -659,8 +650,7 @@
   "approach": "alternation",
   "also": [
    "subjectivity",
-   "objectivity",
-   "release"
+   "objectivity"
   ],
   "intent": [
    "affective",
@@ -708,7 +698,6 @@
   "effect": "The repeated cycle sets up a strong expectation of what follows a shot off-screen. Breaking it with the wrong target startles the viewer and creates shock.",
   "approach": "alternation",
   "also": [
-   "suspension",
    "variation"
   ],
   "intent": [
@@ -792,9 +781,7 @@
   "decision": "Pudovkin filmed a real dynamite blast, but it looked like slow, lifeless movement. He discarded it and built the explosion in editing. He used a flamethrower belching smoke and short flashes of a magnesium flare cut in rhythmic alternation of light and dark. Into the middle he cut a shot of a river with suitable tones of light and shade.",
   "effect": "The editing produced the visual effect of a terrific explosion that the faithful recording of a real one could not. This proved to him that editing, not nature, creates filmic reality.",
   "approach": "alternation",
-  "also": [
-   "deviation"
-  ],
+  "also": [],
   "intent": [
    "narrative",
    "affective"
@@ -1073,8 +1060,7 @@
   "effect": "The viewer now knows that Chris is in grave danger, and he does not. The return to his POV is therefore charged with suspense and apprehension suited to horror.",
   "approach": "privilege",
   "also": [
-   "suspension",
-   "deviation"
+   "suspension"
   ],
   "intent": [
    "affective",
@@ -1164,8 +1150,7 @@
   "effect": "The shot shows the viewer that the artifact is causing the argument. The heroes believe the argument is their own. The inversion signals that normal rules are being subverted. The scepter 'pulls' toward the space beneath it, and this creates tension.",
   "approach": "privilege",
   "also": [
-   "attraction",
-   "symbolism"
+   "attraction"
   ],
   "intent": [
    "narrative",
@@ -1434,8 +1419,7 @@
   "approach": "distraction",
   "also": [
    "concealment",
-   "suspension",
-   "abstraction"
+   "suspension"
   ],
   "intent": [
    "affective",
@@ -1529,9 +1513,7 @@
   "decision": "The film combines shot length and succession, abrupt changes of angle and distance, and the staggered arrival of witnesses. These show everything yet make it unreadable. White's gun arm is seen turned away before the shot. This puzzle occupies the viewer just as Cass arrives. Cass kneels between the body and the camera in long shot. He then rises into a close-up with a knife not seen before.",
   "effect": "The viewer sees the real stabbing happen but does not read it. Attention goes to the odd gunshot and to the brothers' guilty behaviour. Cass's intervention therefore passes almost unnoticed, and the question shifts from 'who killed him' to 'which brother'. Unlike ordinary mysteries, the film withholds nothing. The event only becomes legible on a second, informed viewing.",
   "approach": "distraction",
-  "also": [
-   "difference"
-  ],
+  "also": [],
   "intent": [
    "narrative"
   ],
@@ -1950,7 +1932,8 @@
   "approach": "foreshadowing",
   "also": [
    "symbolism",
-   "gradation"
+   "gradation",
+   "variation"
   ],
   "intent": [
    "narrative",
@@ -1996,7 +1979,7 @@
   "effect": "Colour and imagery warn of what will happen to Sara. She will be taken from her orange world and put in another tower.",
   "approach": "foreshadowing",
   "also": [
-   "difference"
+   "variation"
   ],
   "intent": [
    "narrative",
@@ -2132,9 +2115,7 @@
   "decision": "The filmmakers use staging and framing in the earlier scenes. Jerry knocks over the very tapes he will later erase. The camera frames him tightly against the tapes.",
   "effect": "The scenes establish that the tapes are vulnerable to Jerry's recklessness. The later magnetic erasure then reads as his fault, and the audience understands it.",
   "approach": "foreshadowing",
-  "also": [
-   "attraction"
-  ],
+  "also": [],
   "intent": [
    "narrative"
   ],
@@ -2261,7 +2242,6 @@
   "effect": "The early figures and the dream are clues that pay off in the final unicorn. The unicorn suggests Gaff knows Deckard's private dream. That raises the question of whether Deckard is a replicant, and the film does not answer it.",
   "approach": "foreshadowing",
   "also": [
-   "variation",
    "release"
   ],
   "intent": [
@@ -2312,8 +2292,7 @@
   "effect": "The audience learns the rule in the exposition. It comes to associate the music and camera angle with the shark so completely that showing the shark becomes unnecessary. The music and angle alone trigger fear.",
   "approach": "repetition",
   "also": [
-   "subjectivity",
-   "concealment"
+   "subjectivity"
   ],
   "intent": [
    "affective",
@@ -2661,8 +2640,7 @@
   "effect": "Green becomes linked to death across the film. This continues a Kubrick pattern from 2001, A Clockwork Orange and The Shining.",
   "approach": "repetition",
   "also": [
-   "symbolism",
-   "foreshadowing"
+   "symbolism"
   ],
   "intent": [
    "thematic"
@@ -2898,8 +2876,7 @@
   "effect": "The shot withholds most of the figure, and so what she is doing on the phone. This makes the audience strain to see. Fraker reports that the whole theater leaned right to look around the doorjamb. Polanski 'commands' the audience by hiding what they want to see.",
   "approach": "concealment",
   "also": [
-   "subjectivity",
-   "suspension"
+   "subjectivity"
   ],
   "intent": [
    "affective",
@@ -3092,7 +3069,6 @@
   "effect": "The shot builds a mysterious, threatening persona and raises the question of the band-aid. The unconventional angle also stands out.",
   "approach": "concealment",
   "also": [
-   "suspension",
    "deviation"
   ],
   "intent": [
@@ -3233,6 +3209,7 @@
   "approach": "release",
   "also": [
    "gradation",
+   "variation",
    "suspension",
    "subjectivity"
   ],
@@ -3277,7 +3254,7 @@
   "approach": "release",
   "also": [
    "attraction",
-   "subjectivity"
+   "abstraction"
   ],
   "intent": [
    "narrative",
@@ -3327,8 +3304,7 @@
   "effect": "The ending reconciles George and the film with sound. It finally answers the film's dramatic question of why George resisted talkies. The answer is his accent.",
   "approach": "release",
   "also": [
-   "gradation",
-   "concealment"
+   "gradation"
   ],
   "intent": [
    "narrative",
@@ -3569,9 +3545,7 @@
   "effect": "The music guides the emotional range of the scene from dreadful panic to blissful relief. The unsure romantic melody poses the question 'will he come for her or not?' The silence makes it seem that he has abandoned her. The final cue confirms his love.",
   "approach": "release",
   "also": [
-   "suspension",
-   "alternation",
-   "difference"
+   "suspension"
   ],
   "intent": [
    "affective"
@@ -3667,6 +3641,7 @@
   "effect": "The change avoids fake-looking night lighting on an open road, which would have betrayed the film's naturalism. The escape reads as running from darkness into day.",
   "approach": "gradation",
   "also": [
+   "variation",
    "adherence"
   ],
   "intent": [
@@ -3711,7 +3686,7 @@
   "effect": "The suits read as armour that makes them look like really bad guys at first sight. The step-by-step decay deconstructs the tough-guy image until they look a little stupid. They are 'decomposing' before the viewer's eyes.",
   "approach": "gradation",
   "also": [
-   "similarity",
+   "variation",
    "symbolism"
   ],
   "intent": [
@@ -3754,8 +3729,7 @@
   "effect": "The hotel seems to sink into the same dark forces as Jack. Its remoteness and the family's vulnerability grow. It seems to have a will of its own.",
   "approach": "gradation",
   "also": [
-   "variation",
-   "symbolism"
+   "variation"
   ],
   "intent": [
    "narrative",
@@ -3799,7 +3773,7 @@
   "approach": "gradation",
   "also": [
    "subjectivity",
-   "suspension"
+   "abstraction"
   ],
   "intent": [
    "affective"
@@ -3887,9 +3861,9 @@
   "effect": "The sound registers on the viewer as subtly as it works on Chris, and it becomes a weapon. The viewer realizes without dialogue that Missy has gained total control over him.",
   "approach": "gradation",
   "also": [
+   "variation",
    "attraction",
-   "abstraction",
-   "symbolism"
+   "abstraction"
   ],
   "intent": [
    "narrative",
@@ -3937,8 +3911,9 @@
   "effect": "The tightening series tracks his wasting body. The final macro, 'as close as we can get', signals impending doom. The size jump, shallow focus and brevity keep the continuity error from being noticed.",
   "approach": "gradation",
   "also": [
+   "variation",
    "foreshadowing",
-   "distraction"
+   "attraction"
   ],
   "intent": [
    "narrative",
@@ -4031,6 +4006,7 @@
   "effect": "The angles are meant to intensify the vitriol between the characters. The growing tilt tracks the rising racial tension toward its boiling point.",
   "approach": "gradation",
   "also": [
+   "variation",
    "deviation"
   ],
   "intent": [
@@ -4158,9 +4134,7 @@
   "decision": "The editing and camera use a shot/reverse-shot pattern that never crosses the axis of action. Each character stays at a consistent screen location with matching eyelines.",
   "effect": "Viewers keep attentional pointers for each character's screen position. When Deckard speaks, attention shifts to his expected location and the next shot meets it. Viewers perceive continuity without building a 3D map.",
   "approach": "adherence",
-  "also": [
-   "distraction"
-  ],
+  "also": [],
   "intent": [
    "narrative"
   ],
@@ -4307,8 +4281,7 @@
   "effect": "This gives the music a believable excuse to start inside the scene. It keeps the rough spontaneity and rising excitement of a real jam.",
   "approach": "adherence",
   "also": [
-   "deviation",
-   "gradation"
+   "deviation"
   ],
   "intent": [
    "aesthetic",
@@ -4906,7 +4879,7 @@
   "effect": "The crosscut between a near-silhouetted Bates and the softly side-lit Reed and Jackson no longer jolts the viewer each time. The fill stays unnoticed, so the scene still looks unlit.",
   "approach": "similarity",
   "also": [
-   "distraction"
+   "adherence"
   ],
   "intent": [
    "aesthetic"
@@ -4954,7 +4927,7 @@
   "approach": "variation",
   "also": [
    "similarity",
-   "release"
+   "repetition"
   ],
   "intent": [
    "narrative",
@@ -5043,7 +5016,7 @@
   "effect": "Seeing the first yes gives it the weight of confirmation. Hearing the second one unseen and filtered gives it 'a certain poignant distance'.",
   "approach": "variation",
   "also": [
-   "difference"
+   "subjectivity"
   ],
   "intent": [
    "affective",
@@ -5186,8 +5159,7 @@
   "effect": "The dream implies his romantic pull toward the woman and his living through others. It makes his over-sharing pathetic, because a man who never gives his phone number is finally reaching out. Moving the scene kept 'him finally voicing something about himself' despite the botched fog.",
   "approach": "variation",
   "also": [
-   "subjectivity",
-   "difference"
+   "subjectivity"
   ],
   "intent": [
    "narrative",
@@ -5430,7 +5402,7 @@
   "effect": "The composition creates tension and makes the rupture of the friendship visible. Leland's defiance and moral uprightness stand against Kane's defeat and unwillingness to fight.",
   "approach": "difference",
   "also": [
-   "abstraction"
+   "symbolism"
   ],
   "intent": [
    "narrative",
@@ -5574,7 +5546,8 @@
   "approach": "difference",
   "also": [
    "suspension",
-   "release"
+   "release",
+   "attraction"
   ],
   "intent": [
    "affective"
@@ -5807,9 +5780,7 @@
   "effect": "The wide shot gives up nuance in Pacino's face. But it lets the viewer read both brothers' inner turmoil at once through the gap in their body language. The gesture physicalizes an irreversible turning point and foretells a brother killing a brother.",
   "approach": "difference",
   "also": [
-   "objectivity",
-   "abstraction",
-   "foreshadowing"
+   "abstraction"
   ],
   "intent": [
    "narrative",
@@ -5945,9 +5916,7 @@
   "effect": "The sound puts the audience inside his head, so they identify with him. The simplified sound makes the images register differently and more intensely. The snap gives a shock of return.",
   "approach": "subjectivity",
   "also": [
-   "suspension",
-   "release",
-   "abstraction"
+   "release"
   ],
   "intent": [
    "affective",
@@ -6224,8 +6193,7 @@
   "effect": "The viewer feels the brief closeness of the two lovers. When we feel close to someone on the phone, we stop hearing the mediation. Chion's students often fail to hear the break at all.",
   "approach": "subjectivity",
   "also": [
-   "deviation",
-   "similarity"
+   "deviation"
   ],
   "intent": [
    "affective"
@@ -6398,9 +6366,7 @@
   "decision": "Roizman lit the room with only practical table lamps (25 to 40W), wall sconces, a spot hung on the chandelier for Beatty and one light on Finch. As Beatty walks, he is edge-lit against black wall areas and silhouetted against light ones. When he reaches his final position, a light behind his head is brought up to full intensity so his head glows. A white card bounces a little light into his face.",
   "effect": "The lighting gives the room an eerie glow and keeps Beatty felt in the shadows as he moves. It makes him glow at the climax of his speech. So the eye is held on him as a looming, almost otherworldly figure.",
   "approach": "attraction",
-  "also": [
-   "difference"
-  ],
+  "also": [],
   "intent": [
    "affective",
    "aesthetic"
@@ -6491,8 +6457,7 @@
   "effect": "The eye goes to Nick. He reads as visually cut off from the parents' united front. Suspicion falls on him at once and he stays the primary suspect.",
   "approach": "attraction",
   "also": [
-   "difference",
-   "symbolism"
+   "difference"
   ],
   "intent": [
    "affective",
@@ -6583,8 +6548,7 @@
   "effect": "She glows against the dull setting and catches Bond's eye and the viewer's eye. The holidaymaker look hides her true intentions until the film reveals them.",
   "approach": "attraction",
   "also": [
-   "concealment",
-   "variation"
+   "concealment"
   ],
   "intent": [
    "aesthetic",
@@ -6665,9 +6629,7 @@
   "decision": "The filmmakers use a 600mm telephoto medium shot with heavy compression. The shot puts the train a few feet behind the boys and makes them seem hardly to advance.",
   "effect": "The shot adds tension, suspense and peril. It may also show how close Gordie felt the train was, or the older writer's embellished telling.",
   "approach": "suspension",
-  "also": [
-   "subjectivity"
-  ],
+  "also": [],
   "intent": [
    "affective"
   ],
@@ -6839,9 +6801,7 @@
   "decision": "Mancini writes a pedal-point figure for two synthesizers. Both play the same note with slightly different sounds and repeat an eighth-note pattern in the middle of the orchestra. The figure plays against the shots of the machine.",
   "effect": "The repeated note never resolves. It conveys anxiety while Gillian and the audience wait for the result.",
   "approach": "suspension",
-  "also": [
-   "subjectivity"
-  ],
+  "also": [],
   "intent": [
    "affective"
   ],
@@ -7017,7 +6977,7 @@
   "approach": "abstraction",
   "also": [
    "subjectivity",
-   "deviation"
+   "symbolism"
   ],
   "intent": [
    "affective"
@@ -7199,8 +7159,7 @@
   "approach": "abstraction",
   "also": [
    "symbolism",
-   "subjectivity",
-   "deviation"
+   "subjectivity"
   ],
   "intent": [
    "narrative",
@@ -7287,9 +7246,7 @@
   "decision": "The film gives the exposition as a wordless camera movement over objects and behaviour, namely the cast, the broken camera, the photos and the magazine cover. The objects are ordered so that each one answers the question raised by the previous one. The film holds back verbal confirmation until the following scene. Later, Jeff's labels such as 'Miss Lonelyhearts' cap what was first only shown.",
   "effect": "The opening makes the viewer build the backstory by inference from images and then wait for dialogue to corroborate it. This sets the film's pattern and highlights the probabilistic nature of seeing and knowing.",
   "approach": "abstraction",
-  "also": [
-   "suspension"
-  ],
+  "also": [],
   "intent": [
    "narrative"
   ],
@@ -7419,8 +7376,7 @@
   "effect": "Benjamin is moving yet goes nowhere. The image and sound carry the film's theme from the opening. That theme is a graduate with no purpose or direction. The scene therefore anticipates the whole story.",
   "approach": "symbolism",
   "also": [
-   "abstraction",
-   "foreshadowing"
+   "abstraction"
   ],
   "intent": [
    "thematic"
@@ -7506,8 +7462,7 @@
   "effect": "The gesture shows, without his saying it, that Ki-Woo is desperately clinging to a goal that is slipping away. The recurrence turns the prop into a motif. The motif externalises his inner feelings about wealth and status.",
   "approach": "symbolism",
   "also": [
-   "variation",
-   "abstraction"
+   "variation"
   ],
   "intent": [
    "narrative",
@@ -7553,8 +7508,7 @@
   "effect": "The object of his anger enters 'as if it were one of the actors'. The gigantic bars against the small man symbolise the power he threatens impotently. That power still oppresses him. The shots guide the viewer's attention and interpretation.",
   "approach": "symbolism",
   "also": [
-   "difference",
-   "attraction"
+   "difference"
   ],
   "intent": [
    "thematic",
@@ -7602,8 +7556,7 @@
   "effect": "Green becomes linked to death across the film. This continues a Kubrick pattern from 2001, A Clockwork Orange and The Shining.",
   "approach": "symbolism",
   "also": [
-   "repetition",
-   "foreshadowing"
+   "repetition"
   ],
   "intent": [
    "thematic"
@@ -7696,8 +7649,7 @@
   "effect": "The framing states the theme at once and externalises Ethan's conflict. The return shows he leaves precisely because he respects family values. The carving adds that he leaves a woman behind.",
   "approach": "symbolism",
   "also": [
-   "variation",
-   "difference"
+   "variation"
   ],
   "intent": [
    "thematic",
@@ -8075,8 +8027,7 @@
   "effect": "Her motion carries the eye through the cut, so the viewer first assumes continuity. Only after orienting does the viewer notice the change. This a posteriori discontinuity fits the film's dreamlike, amorphous treatment of memory.",
   "approach": "deviation",
   "also": [
-   "distraction",
-   "abstraction"
+   "distraction"
   ],
   "intent": [
    "thematic",
