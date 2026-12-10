@@ -204,7 +204,7 @@ function aboutView() {
     <h3>How it was made</h3>
     <p>We built a design space for directing from ${M.codebook_works} sources across filmmaking manuals, film theory, film psychology, practitioner interviews, and film analysis, and wrote it down as a codebook of ${M.aspects} aspects and ${M.codes} codes. We then read the sources for decisions they analyse in a named film scene, keeping those that state both what was changed and why. Each of the ${M.decisions} decisions was coded with the codebook and checked by a second, independent coding pass.</p>
     <h3>Film frames and quotes</h3>
-    <p>Frames and quotes are reproduced for scholarly analysis. See <a href="#copyright">Copyright and fair use</a>.</p>
+    <p>Frames and quotes are reproduced for scholarly analysis, and we kept them to what the analysis needs. Each frame sits next to the analysis of the decision in that scene and names where it was taken from. Only frames from the films are shown. We left out figures and annotations made by the sources' authors, and images carrying a channel's logo or captions, so ${D.length - D.filter((d) => d.image).length} decisions have no frame for now. Frames are reduced to at most 640 pixels wide. Quotes are cut to one short sentence, with the location of the full passage. See <a href="#copyright">Copyright and fair use</a>.</p>
 `;
 }
 
