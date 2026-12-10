@@ -1,0 +1,524 @@
+[
+ {
+  "id": "intent_dimension",
+  "name": "Intent",
+  "question": "What does the director want?",
+  "definition": "The goal behind the choice. One technique usually pursues several goals at once, so this dimension is multi-value; pick a value by the question it answers. This is the director's aim, which is a different thing from what the viewer actually receives (that is `effect_type`), and the two dimensions do not correspond one to one.",
+  "codes": [
+   {
+    "id": "affective",
+    "definition": "what the director wants the viewer to feel",
+    "question": "What should the viewer feel?",
+    "example": "The director conceals the fact that there is a bomb under the table so the scene will evoke suspense.",
+    "group": "",
+    "subgroup": ""
+   },
+   {
+    "id": "narrative",
+    "definition": "what the story should get across to the viewer",
+    "question": "What should the story get across?",
+    "example": "The director cuts to an insert of a photograph so the viewer will learn that the two men have met before.",
+    "group": "",
+    "subgroup": ""
+   },
+   {
+    "id": "aesthetic",
+    "definition": "what the director wants the finished work to be like as a made thing",
+    "question": "What should the finished work be like?",
+    "example": "The director crushes the blacks throughout 300 so the film will carry the look of a graphic novel.",
+    "group": "",
+    "subgroup": ""
+   },
+   {
+    "id": "thematic",
+    "definition": "what the film should be understood to be about, beyond the events it shows",
+    "question": "What should the film be understood to be about?",
+    "example": "Willis lights the wedding in The Godfather as a sunlit garden cut against a dark interior, a scheme he describes as \"based on evil; it was based on the soul of the picture.\"",
+    "group": "",
+    "subgroup": ""
+   }
+  ]
+ },
+ {
+  "id": "craft_approach",
+  "name": "Approach",
+  "question": "What strategy does the director use?",
+  "definition": "Ask what abstract relation the decision creates, whichever craft realizes it. An **element** is anything a craft puts into the film: something seen, something heard, or something structural such as a cut or a motif that returns. An approach names the relation that element is set in, and the second term of that relation is what the four groups divide: another element (including the element's own other occurrences), the real world, the story, or the viewer. Not the perceptual mechanism behind it, and not the craft itself.",
+  "codes": [
+   {
+    "id": "similarity",
+    "definition": "a shared quality established between two distinct elements",
+    "question": "Does the decision make two elements similar in some respect?",
+    "example": "A reverse shot cut at the same size and length as its counterpart, so the two speakers read as equals.",
+    "group": "element",
+    "subgroup": "juxtaposition"
+   },
+   {
+    "id": "difference",
+    "definition": "a contrasting quality established between two distinct elements",
+    "question": "Does the decision make two elements differ in some respect?",
+    "example": "A plain pipe beside an oversized one in the same scene, so neither reads as the other.",
+    "group": "element",
+    "subgroup": "juxtaposition"
+   },
+   {
+    "id": "repetition",
+    "definition": "the same element occurring more than once",
+    "question": "Does the decision bring an element back unchanged?",
+    "example": "A motif returning at the same size and in the same light each time it appears.",
+    "group": "element",
+    "subgroup": "recurrence"
+   },
+   {
+    "id": "variation",
+    "definition": "the same element recurring in altered form",
+    "question": "Does the decision bring an element back in a changed form?",
+    "example": "The three Kansas farmhands returning in Oz, recognisable but not identical.",
+    "group": "element",
+    "subgroup": "recurrence"
+   },
+   {
+    "id": "alternation",
+    "definition": "the same element recurring in an order that cycles, coming back after each new element rather than running one way",
+    "question": "Do an element's returns cycle, coming back after each new element?",
+    "example": "A motif brought back between each new element, so the series runs A B A C A.",
+    "group": "element",
+    "subgroup": "progression"
+   },
+   {
+    "id": "gradation",
+    "definition": "the same element recurring in an order that runs one way along a scale, the direction being the point",
+    "question": "Do an element's returns run one way along a scale?",
+    "example": "A character shown at one, five, ten and thirty, so the series reads as a life running forward.",
+    "group": "element",
+    "subgroup": "progression"
+   },
+   {
+    "id": "concealment",
+    "definition": "information withheld from the viewer that a character has",
+    "question": "Does the decision keep from the viewer something a character knows?",
+    "example": "Holding the killer out of frame while the search continues.",
+    "group": "viewer",
+    "subgroup": "knowledge"
+   },
+   {
+    "id": "privilege",
+    "definition": "information given to the viewer that a character does not have",
+    "question": "Does the decision let the viewer know something the characters do not?",
+    "example": "Showing the bomb under the table before the conversation begins.",
+    "group": "viewer",
+    "subgroup": "knowledge"
+   },
+   {
+    "id": "subjectivity",
+    "definition": "the viewer aligned with a character's perception or inner experience",
+    "question": "Does the decision place the viewer inside a character's perspective?",
+    "example": "A point-of-view shot that carries the character's blurred sight.",
+    "group": "viewer",
+    "subgroup": "absorption"
+   },
+   {
+    "id": "objectivity",
+    "definition": "the viewer positioned outside characters' perception and inner experience",
+    "question": "Does the decision keep the viewer outside every character's perspective?",
+    "example": "A wide, static two-shot that reports the argument without taking a side.",
+    "group": "viewer",
+    "subgroup": "absorption"
+   },
+   {
+    "id": "attraction",
+    "definition": "the viewer's attention drawn toward an element",
+    "question": "Does the decision draw attention to a particular element?",
+    "example": "Shallow focus and a kicker holding the eye on one face in a crowded room.",
+    "group": "viewer",
+    "subgroup": "attention"
+   },
+   {
+    "id": "distraction",
+    "definition": "the viewer's attention drawn to one element in place of another",
+    "question": "Does the decision draw attention elsewhere so that something is less likely to be noticed?",
+    "example": "A cut hidden on a movement so the join passes unnoticed.",
+    "group": "viewer",
+    "subgroup": "attention"
+   },
+   {
+    "id": "suspension",
+    "definition": "an outcome set up and withheld, the strategy behind the effect the field calls suspense",
+    "question": "Does the decision set up an outcome and withhold it?",
+    "example": "The bomb under the table shown to the viewer while an ordinary conversation runs on.",
+    "group": "viewer",
+    "subgroup": "expectation"
+   },
+   {
+    "id": "release",
+    "definition": "an outcome that was set up being given",
+    "question": "Does the decision give an outcome the film had set up?",
+    "example": "The raptors returning an hour after the attack that set them up.",
+    "group": "viewer",
+    "subgroup": "expectation"
+   },
+   {
+    "id": "foreshadowing",
+    "definition": "an earlier element made to anticipate a later story event",
+    "question": "Does the decision place something earlier to point toward something later?",
+    "example": "A held beat on the gun in the drawer, used an hour later.",
+    "group": "story",
+    "subgroup": "event"
+   },
+   {
+    "id": "abstraction",
+    "definition": "an idea put into sound and image rather than into words",
+    "question": "Does the decision carry the idea in sound and image instead of stating it?",
+    "example": "A room's industrial hum standing in for a dread no one names.",
+    "group": "story",
+    "subgroup": "articulation"
+   },
+   {
+    "id": "symbolism",
+    "definition": "an element made to represent an idea, meaning, or story element beyond itself",
+    "question": "Does the decision make an element carry meaning beyond its literal role?",
+    "example": "A caged bird in the room of a character who cannot leave.",
+    "group": "story",
+    "subgroup": "articulation"
+   },
+   {
+    "id": "adherence",
+    "definition": "an element made to keep to what is usually so",
+    "question": "Does the decision follow an existing norm?",
+    "example": "A room lit as the practicals in it would light it; a cut that keeps the camera on one side of the line.",
+    "group": "norm",
+    "subgroup": "stance"
+   },
+   {
+    "id": "deviation",
+    "definition": "an element made to leave what is usually so",
+    "question": "Does the decision depart from an existing norm?",
+    "example": "A set stripped to chalk outlines on a bare stage; a jump cut inside a shot.",
+    "group": "norm",
+    "subgroup": "stance"
+   }
+  ],
+  "counterparts": [
+   {
+    "id": "element",
+    "label": "Element",
+    "gloss": "what it is set against is another element of the film, or the element's own other occurrences"
+   },
+   {
+    "id": "norm",
+    "label": "Norm",
+    "gloss": "what it is set against is what is usually so — the everyday world, social assumptions, or other artworks"
+   },
+   {
+    "id": "story",
+    "label": "Story",
+    "gloss": "what the element is made to anticipate or stand for, in relation to the story or its meaning"
+   },
+   {
+    "id": "viewer",
+    "label": "Viewer",
+    "gloss": "what is set is something of the viewer — what they know, where they see from, where they look, or what they are made to await"
+   }
+  ],
+  "dimensions": [
+   {
+    "id": "juxtaposition",
+    "group": "element",
+    "label": "Juxtaposition",
+    "question": "What does the decision set between two elements?"
+   },
+   {
+    "id": "recurrence",
+    "group": "element",
+    "label": "Recurrence",
+    "question": "How does an element come back?"
+   },
+   {
+    "id": "progression",
+    "group": "element",
+    "label": "Progression",
+    "question": "What order do an element's returns run in?"
+   },
+   {
+    "id": "knowledge",
+    "group": "viewer",
+    "label": "Knowledge",
+    "question": "Who holds what the other does not?"
+   },
+   {
+    "id": "absorption",
+    "group": "viewer",
+    "label": "Absorption",
+    "question": "Where is the viewer placed?"
+   },
+   {
+    "id": "attention",
+    "group": "viewer",
+    "label": "Attention",
+    "question": "Where does the decision send the viewer's eye?"
+   },
+   {
+    "id": "expectation",
+    "group": "viewer",
+    "label": "Expectation",
+    "question": "What does the decision do with an outcome it set up?"
+   },
+   {
+    "id": "event",
+    "group": "story",
+    "label": "Event",
+    "question": "What does an earlier element point toward?"
+   },
+   {
+    "id": "articulation",
+    "group": "story",
+    "label": "Articulation",
+    "question": "What is the idea put into?"
+   },
+   {
+    "id": "stance",
+    "group": "norm",
+    "label": "Stance",
+    "question": "What does the decision do with an existing norm?"
+   }
+  ]
+ },
+ {
+  "id": "craft",
+  "name": "Craft",
+  "question": "What does the director operate on?",
+  "definition": "**A craft is an activity through which a film is made** — what a crew manipulates (distinct from `craft_approach`, how you use it). The dimension has two levels. A **craft area** is one of the four divisions of film style; a **craft subarea** is one thing within an area that the director gives directions to. The nine subareas are the coded values; a row is never tagged with an area. Crafts overlap and constrain one another rather than sitting in non-overlapping lanes (a set piece can push actor spacing; a lit prop is both a light source and set dressing) — hence `craft`, not `channel`, which implies lanes that do not touch (`dimension` was rejected here for the same reason, and is used in this codebook only for the classification blocks, never for the crafts). One dimension shared by the cascade and the landscape. Rooted in Cutting's *\"staging, framing, editing, sound, focus, and color\"*, extended by the directing side.",
+  "codes": [
+   {
+    "id": "setting",
+    "definition": "the built world: when and where it is set, the space and its condition, and the objects in it",
+    "question": "Is the decision about the scene's environment, set, or objects?",
+    "example": "In Dogville, the town is drawn in chalk on a bare floor.",
+    "group": "mise-en-scene",
+    "subgroup": ""
+   },
+   {
+    "id": "character",
+    "definition": "a character's appearance, where they stand and how they move through the scene, and how the part is played",
+    "question": "Is the decision about a character's appearance, position, movement, or performance?",
+    "example": "In Reservoir Dogs, five men in the same black suit are placed around one table.",
+    "group": "mise-en-scene",
+    "subgroup": ""
+   },
+   {
+    "id": "lighting",
+    "definition": "what makes the light and whether it shows, its direction, quality, hue, colour temperature, intensity, ratio and shape",
+    "question": "Is the decision about how the scene is lit?",
+    "example": "In Wild at Heart, a red fills the frame that no practical source could throw.",
+    "group": "mise-en-scene",
+    "subgroup": ""
+   },
+   {
+    "id": "camera",
+    "definition": "placement, framing, optics and time: distance, position, angle, height, level, aspect ratio, shot size, subject position, field of view, focus, depth of field, exposure, white balance, camera movement and its speed, time scale, motion blur, stabilization",
+    "question": "Is the decision about how the camera views the scene?",
+    "example": "In The Shining, the lens sits inches off the floor behind a tricycle.",
+    "group": "cinematography",
+    "subgroup": ""
+   },
+   {
+    "id": "grading",
+    "definition": "the finished picture's colour temperature and scheme, contrast, saturation and grain, set after the shoot",
+    "question": "Is the decision about the colour or tonal treatment of the image?",
+    "example": "In Polytechnique, the whole film carries no colour.",
+    "group": "cinematography",
+    "subgroup": ""
+   },
+   {
+    "id": "editing",
+    "definition": "the order shots are placed in, how long each holds, how fast a run cuts and how that rate changes, and what makes the join",
+    "question": "Is the decision about how shots are ordered, timed, paced, or joined?",
+    "example": "In The Godfather, a baptism is cut against a killing.",
+    "group": "editing",
+    "subgroup": ""
+   },
+   {
+    "id": "voice",
+    "definition": "dialogue and narration: overlap and clarity, and where the voice sits in the mix",
+    "question": "Is the decision about spoken voice or how it is heard?",
+    "example": "In Psycho, a voice reaches the scene with no body in the frame.",
+    "group": "sound",
+    "subgroup": ""
+   },
+   {
+    "id": "music",
+    "definition": "score and song choice: the musical style, and where the music sits in the mix",
+    "question": "Is the decision about music?",
+    "example": "In A Clockwork Orange, the assault is sung through.",
+    "group": "sound",
+    "subgroup": ""
+   },
+   {
+    "id": "sound-effects",
+    "definition": "non-music, non-voice audio: which sound is used, and where it sits in the mix",
+    "question": "Is the decision about sound other than voice or music?",
+    "example": "In Punch-Drunk Love, a door kick is left clipped.",
+    "group": "sound",
+    "subgroup": ""
+   }
+  ],
+  "areas": [
+   {
+    "id": "mise-en-scene",
+    "label": "Mise-en-scene",
+    "gloss": "what is put in front of the camera"
+   },
+   {
+    "id": "cinematography",
+    "label": "Cinematography",
+    "gloss": "how it is photographed, and how the recorded image is treated"
+   },
+   {
+    "id": "editing",
+    "label": "Editing",
+    "gloss": "how shot is joined to shot"
+   },
+   {
+    "id": "sound",
+    "label": "Sound",
+    "gloss": "what is heard"
+   }
+  ]
+ },
+ {
+  "id": "effect_type",
+  "name": "Effect",
+  "question": "What does the viewer experience?",
+  "definition": "What the choice produced in the viewer, as the source reports it. Multi-value: code every effect a single excerpt actually reports, because one choice routinely lands more than one.",
+  "codes": [
+   {
+    "id": "affective",
+    "definition": "an emotional response produced in the viewer",
+    "question": "What does the viewer feel?",
+    "example": "The viewer feels suspense because a bomb may explode.",
+    "group": "",
+    "subgroup": ""
+   },
+   {
+    "id": "perceptual",
+    "definition": "a shift in the viewer's attention or awareness of visual or auditory information",
+    "question": "What shifts in the viewer's awareness?",
+    "example": "The viewer's eye follows the ropes toward the fighter.",
+    "group": "",
+    "subgroup": ""
+   },
+   {
+    "id": "cognitive",
+    "definition": "an interpretation, inference, or expectation formed by the viewer",
+    "question": "What does the viewer form?",
+    "example": "The viewer knows there is a bomb under the table and the characters do not, which is what the field calls dramatic irony.",
+    "group": "",
+    "subgroup": ""
+   }
+  ]
+ },
+ {
+  "id": "reach",
+  "name": "Reach",
+  "question": "How far does the decision extend?",
+  "definition": "How far apart the two things an approach sets against each other sit: both in one frame, arriving during one shot, across one cut, held within a run of shots, set between two such runs, or accumulating across the film. Block names the two ways the pair can be taken in — simultaneous contrast, where both are present at once, and successive contrast, where one is seen and then the other — and applies the pair within the shot, from shot to shot and from sequence to sequence. `frame` is the simultaneous case; the rest are successive, and they separate by how far apart the two elements fall. `scene` was considered and dropped (2026-08-12): nothing separates it from a sequence and film vocabulary does not agree on the boundary.",
+  "codes": [
+   {
+    "id": "frame",
+    "definition": "both elements are present at once, no time involved",
+    "question": "Are the related elements present at the same time?",
+    "example": "In Inglourious Basterds a plain pipe and an oversized one are in two men's hands in one frame.",
+    "group": "in the frame",
+    "subgroup": ""
+   },
+   {
+    "id": "shot",
+    "definition": "time passes without a cut; the camera or something in the frame moves and the second element arrives",
+    "question": "Do the related elements occur in the same shot but at different times?",
+    "example": "A push in reaches a face that was small when the shot began.",
+    "group": "over the shot",
+    "subgroup": ""
+   },
+   {
+    "id": "between-shots",
+    "definition": "two adjacent shots",
+    "question": "Do the related elements occur in adjacent shots?",
+    "example": "Two opposed actions are cut against each other.",
+    "group": "across the cut",
+    "subgroup": ""
+   },
+   {
+    "id": "sequence",
+    "definition": "a pattern held over one run of shots",
+    "question": "Does the relation extend across a sequence of shots?",
+    "example": "A colour is held on one faction over a run of shots.",
+    "group": "across the sequence",
+    "subgroup": ""
+   },
+   {
+    "id": "between-sequences",
+    "definition": "the two elements are whole runs of shots, set against each other",
+    "question": "Does the relation connect two distinct sequences?",
+    "example": "A sunlit wedding sequence cut against the dark interior sequence that follows it.",
+    "group": "",
+    "subgroup": ""
+   },
+   {
+    "id": "film",
+    "definition": "accumulates over the running time",
+    "question": "Does the relation become legible only across the film as a whole?",
+    "example": "High and Low keeps ninety minutes of monochrome so one colour reads when it comes.",
+    "group": "across the film",
+    "subgroup": ""
+   }
+  ]
+ },
+ {
+  "id": "entry_point",
+  "name": "Entry point",
+  "question": "Where does the decision begin?",
+  "definition": "Code this only where the source states where the decision started. A manual's \"to do X, do Y\" is a form of sentence, not a starting point. Where the source does not say, the value is `unknown`, and how often that happens is itself a result rather than missing data. **Multi-value, joined with `;`, in the order the source names them.** It took a single value until 2026-09-10, on the rule that the second origin went into `notes`, and five rows had one sitting there: Cuarón keeps the blood that hit the lens (`action`) on the one complete take a lost location allowed him (`constraint`), and Bellantoni's warm/cold split is found after the sympathy problem is stated (`goal`) but is cast from a Frank Lloyd Wright house (`reference`). A decision that begins in more than one place is not a coding failure; recording only the first of them was.",
+  "codes": [
+   {
+    "id": "goal",
+    "definition": "the audience experience was decided first and the means found after",
+    "question": "What do I want the audience to experience or understand?",
+    "example": "\"I wanted the audience to feel trapped, so we shot it all in the one room.\"",
+    "group": "",
+    "subgroup": ""
+   },
+   {
+    "id": "reference",
+    "definition": "another work, image, or convention taken as the point of departure",
+    "question": "What existing work or example do I want to start from?",
+    "example": "\"We looked at the Dutch painters for the light in that scene.\"",
+    "group": "",
+    "subgroup": ""
+   },
+   {
+    "id": "action",
+    "definition": "the choice found by trying, rehearsing, or keeping an accident",
+    "question": "What can I discover by trying something?",
+    "example": "\"He improvised it in the third take and we kept it.\"",
+    "group": "",
+    "subgroup": ""
+   },
+   {
+    "id": "constraint",
+    "definition": "a limit of time, money, space, or cast taken as the ground",
+    "question": "What boundaries am I working within?",
+    "example": "\"We had the location for one night, so it became a single take.\"",
+    "group": "",
+    "subgroup": ""
+   },
+   {
+    "id": "unknown",
+    "definition": "the source does not say where the decision began",
+    "question": "Is the decision's origin unstated?",
+    "example": "A manual stating the rule without any account of how it was arrived at.",
+    "group": "",
+    "subgroup": ""
+   }
+  ]
+ }
+]

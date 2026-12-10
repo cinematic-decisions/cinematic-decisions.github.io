@@ -1,0 +1,578 @@
+{
+ "arijon1976grammar": {
+  "title": "Grammar of the Film Language",
+  "author": "Arijon, Daniel",
+  "year": "1976",
+  "venue": "Focal Press (Butterworth Group)",
+  "type": "book",
+  "url": "",
+  "work": "arijon1976grammar"
+ },
+ "arnheim1957filmasart": {
+  "title": "Film as Art",
+  "author": "Arnheim, Rudolf",
+  "year": "1957",
+  "venue": "University of California Press",
+  "type": "book",
+  "url": "",
+  "work": "arnheim1957filmasart"
+ },
+ "arnheim1974art": {
+  "title": "Art and Visual Perception: A Psychology of the Creative Eye",
+  "author": "Arnheim, Rudolf",
+  "year": "1974",
+  "venue": "University of California Press",
+  "type": "book",
+  "url": "",
+  "work": "arnheim1974art"
+ },
+ "baker2024": {
+  "title": "Sean Baker breaks down four key scenes from ‘Anora’: \"I always encourage my actors to improvise\"",
+  "author": "Salisbury, Mark",
+  "year": "2025",
+  "venue": "Screen International",
+  "type": "article",
+  "url": "https://www.screendaily.com/features/sean-baker-breaks-down-four-key-scenes-from-anora-i-always-encourage-my-actors-to-improvise/5201265.article",
+  "work": "baker2024"
+ },
+ "bellantoni2005purple": {
+  "title": "If It's Purple, Someone's Gonna Die: The Power of Color in Visual Storytelling",
+  "author": "Bellantoni, Patti",
+  "year": "2005",
+  "venue": "Focal Press",
+  "type": "book",
+  "url": "",
+  "work": "bellantoni2005purple"
+ },
+ "benjaminb2006childrenofmen": {
+  "title": "Children of Men: Humanity's Last Hope",
+  "author": "Benjamin B",
+  "year": "2006",
+  "venue": "American Cinematographer (ASC)",
+  "type": "article",
+  "url": "https://theasc.com/article/children-of-men-humanitys-last-hope/",
+  "work": "benjaminb2006childrenofmen"
+ },
+ "block2008visual": {
+  "title": "The Visual Story: Creating the Visual Structure of Film, TV and Digital Media",
+  "author": "Block, Bruce",
+  "year": "2008",
+  "venue": "Focal Press (Elsevier)",
+  "type": "book",
+  "url": "",
+  "work": "block2008visual"
+ },
+ "bordwell1985narration": {
+  "title": "Narration in the Fiction Film",
+  "author": "Bordwell, David",
+  "year": "1985",
+  "venue": "University of Wisconsin Press",
+  "type": "book",
+  "url": "",
+  "work": "bordwell1985narration"
+ },
+ "bordwell2005figures": {
+  "title": "Figures Traced in Light: On Cinematic Staging",
+  "author": "Bordwell, David",
+  "year": "2005",
+  "venue": "University of California Press",
+  "type": "book",
+  "url": "",
+  "work": "bordwell2005figures"
+ },
+ "bordwell2017filmart": {
+  "title": "Film Art: An Introduction",
+  "author": "Bordwell, David and Thompson, Kristin and Smith, Jeff",
+  "year": "2017",
+  "venue": "McGraw-Hill Education",
+  "type": "book",
+  "url": "",
+  "work": "bordwell2017filmart"
+ },
+ "bordwell2018style": {
+  "title": "On the History of Film Style",
+  "author": "Bordwell, David",
+  "year": "2018",
+  "venue": "Irvington Way Institute Press",
+  "type": "book",
+  "url": "",
+  "work": "bordwell2018style"
+ },
+ "brunick2013low": {
+  "title": "Low-Level Features of Film: What They Are and Why We Would Be Lost Without Them",
+  "author": "Brunick, Kaitlin L. and Cutting, James E. and DeLong, Jordan E.",
+  "year": "2013",
+  "venue": "Psychocinematics: Exploring Cognition at the Movies (ed. Shimamura), Oxford University Press, ch. 7",
+  "type": "chapter",
+  "url": "",
+  "work": "brunick2013low"
+ },
+ "chatman1978story": {
+  "title": "Story and Discourse: Narrative Structure in Fiction and Film",
+  "author": "Chatman, Seymour",
+  "year": "1978",
+  "venue": "Cornell University Press",
+  "type": "book",
+  "url": "",
+  "work": "chatman1978story"
+ },
+ "chatman1990coming": {
+  "title": "Coming to Terms: The Rhetoric of Narrative in Fiction and Film",
+  "author": "Chatman, Seymour",
+  "year": "1990",
+  "venue": "Cornell University Press",
+  "type": "book",
+  "url": "",
+  "work": "chatman1990coming"
+ },
+ "chion2019audiovision": {
+  "title": "Audio-Vision: Sound on Screen",
+  "author": "Chion, Michel (trans. Claudia Gorbman)",
+  "year": "2019",
+  "venue": "Columbia University Press",
+  "type": "book",
+  "url": "",
+  "work": "chion2019audiovision"
+ },
+ "coppola1974theconversation": {
+  "title": "The Making of The Conversation: An Interview with Francis Ford Coppola",
+  "author": "De Palma, Brian",
+  "year": "1974",
+  "venue": "Filmmakers Newsletter, Vol. 7 No. 7 (int. Brian De Palma), repr. Scraps from the Loft",
+  "type": "article",
+  "url": "https://scrapsfromtheloft.com/movies/the-making-of-the-conversation-an-interview-with-francis-ford-coppola/",
+  "work": "coppola1974theconversation"
+ },
+ "directorschair2019carpenter": {
+  "title": "The Director's Chair — Episode 01: John Carpenter",
+  "author": "Doogian's Documentaries",
+  "year": "2019",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "directorschair2019carpenter"
+ },
+ "directorschair2019mann": {
+  "title": "The Director's Chair — Episode 08: Michael Mann",
+  "author": "Doogian's Documentaries",
+  "year": "2019",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "directorschair2019mann"
+ },
+ "eisenstein1949filmform": {
+  "title": "Film Form: Essays in Film Theory",
+  "author": "Eisenstein, Sergei M.",
+  "year": "1949",
+  "venue": "Harcourt, Brace & World (ed./trans. Jay Leyda)",
+  "type": "book",
+  "url": "",
+  "work": "eisenstein1949filmform"
+ },
+ "frost2020cinematography": {
+  "title": "Cinematography for Directors: A Guide for Creative Collaboration",
+  "author": "Frost, Jacqueline B.",
+  "year": "2020",
+  "venue": "Michael Wiese Productions",
+  "type": "book",
+  "url": "",
+  "work": "frost2020cinematography"
+ },
+ "hurbischerrier2018voice": {
+  "title": "Voice & Vision: A Creative Approach to Narrative Filmmaking (Third Edition)",
+  "author": "Hurbis-Cherrier, Mick",
+  "year": "2018",
+  "venue": "Routledge",
+  "type": "book",
+  "url": "",
+  "work": "hurbischerrier2018voice"
+ },
+ "justonemorething2025breakingrules": {
+  "title": "when the director breaks all the rules of editing",
+  "author": "Just One More Thing",
+  "year": "2025",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "justonemorething2025breakingrules"
+ },
+ "karlin2013track": {
+  "title": "On the Track: A Guide to Contemporary Film Scoring",
+  "author": "Karlin, Fred and Wright, Rayburn",
+  "year": "2004",
+  "venue": "Routledge",
+  "type": "book",
+  "url": "",
+  "work": "karlin2013track"
+ },
+ "landis2012filmcraft": {
+  "title": "FilmCraft: Costume Design",
+  "author": "Landis, Deborah Nadoolman",
+  "year": "2012",
+  "venue": "Focal Press",
+  "type": "book",
+  "url": "",
+  "work": "landis2012filmcraft"
+ },
+ "lfts2020parasite": {
+  "title": "Parasite - The Power of Symbols",
+  "author": "Lessons from the Screenplay",
+  "year": "2020",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "lfts2020parasite"
+ },
+ "mast1985filmtheory": {
+  "title": "Film Theory and Criticism: Introductory Readings (3rd edition)",
+  "author": "Mast, Gerald and Cohen, Marshall (eds.)",
+  "year": "1985",
+  "venue": "Oxford University Press",
+  "type": "book",
+  "url": "",
+  "work": "mast1985filmtheory"
+ },
+ "mcclean2007digital": {
+  "title": "Digital Storytelling: The Narrative Power of Visual Effects in Film",
+  "author": "McClean, Shilo T.",
+  "year": "2007",
+  "venue": "The MIT Press",
+  "type": "book",
+  "url": "",
+  "work": "mcclean2007digital"
+ },
+ "mercado2011eye": {
+  "title": "The Filmmaker's Eye: Learning (and Breaking) the Rules of Cinematic Composition",
+  "author": "Mercado, Gustavo",
+  "year": "2022",
+  "venue": "Routledge",
+  "type": "book",
+  "url": "",
+  "work": "mercado2011eye"
+ },
+ "mercado2019language": {
+  "title": "The Filmmaker's Eye: The Language of the Lens: The Power of Lenses and the Expressive Cinematic Image",
+  "author": "Mercado, Gustavo",
+  "year": "2019",
+  "venue": "Routledge",
+  "type": "book",
+  "url": "",
+  "work": "mercado2019language"
+ },
+ "mitchell2015itfollows": {
+  "title": "It Follows: A Spoiler-Filled Interview With Director David Robert Mitchell",
+  "author": "Buchanan, Kyle",
+  "year": "2015",
+  "venue": "Slate (int. Kyle Buchanan)",
+  "type": "article",
+  "url": "https://slate.com/culture/2015/03/it-follows-spoiler-interview-with-director-david-robert-mitchell.html",
+  "work": "mitchell2015itfollows"
+ },
+ "moviesexplained2025signatureshot": {
+  "title": "Every Director's Signature Shot Explained in 24 Minutes",
+  "author": "movies explained",
+  "year": "2025",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "moviesexplained2025signatureshot"
+ },
+ "nagib2009realism": {
+  "title": "Realism and the Audiovisual Media",
+  "author": "Nagib, Lúcia; Mello, Cecília (eds.)",
+  "year": "2009",
+  "venue": "Palgrave Macmillan",
+  "type": "book",
+  "url": "",
+  "work": "nagib2009realism"
+ },
+ "pudovkin1926editing": {
+  "title": "From Film Technique: [On Editing]",
+  "author": "Pudovkin, Vsevolod",
+  "year": "1926",
+  "venue": "in Pudovkin, Film Technique and Film Acting (Vision Press, 1949), the \"relational editing\" section",
+  "type": "chapter",
+  "url": "",
+  "work": "pudovkin1949film"
+ },
+ "pudovkin1929asynchronism": {
+  "title": "Asynchronism as a Principle of Sound Film",
+  "author": "Pudovkin, Vsevolod I.",
+  "year": "1929",
+  "venue": "in Pudovkin, Film Technique and Film Acting (Vision Press, 1949), pp.155-165",
+  "type": "chapter",
+  "url": "",
+  "work": "pudovkin1949film"
+ },
+ "rabiger2013directing": {
+  "title": "Directing: Film Techniques and Aesthetics (5th ed.)",
+  "author": "Rabiger, Michael and Hurbis-Cherrier, Mick",
+  "year": "2013",
+  "venue": "Focal Press",
+  "type": "book",
+  "url": "",
+  "work": "rabiger2020directing"
+ },
+ "rabiger2020directing": {
+  "title": "Directing: Film Techniques and Aesthetics",
+  "author": "Rabiger, Michael and Hurbis-Cherrier, Mick",
+  "year": "2020",
+  "venue": "Routledge",
+  "type": "book",
+  "url": "",
+  "work": "rabiger2020directing"
+ },
+ "schaefer1984masters": {
+  "title": "Masters of Light: Conversations with Contemporary Cinematographers",
+  "author": "Schaefer, Dennis and Salvato, Larry",
+  "year": "1984",
+  "venue": "University of California Press",
+  "type": "book",
+  "url": "",
+  "work": "schaefer1984masters"
+ },
+ "shimamura2013psychocinematics": {
+  "title": "Psychocinematics: Exploring Cognition at the Movies",
+  "author": "Shimamura, Arthur P. (ed.)",
+  "year": "2013",
+  "venue": "Oxford University Press",
+  "type": "book",
+  "url": "",
+  "work": "shimamura2013psychocinematics"
+ },
+ "smith2012attentional": {
+  "title": "The attentional theory of cinematic continuity",
+  "author": "Smith, Tim J.",
+  "year": "2012",
+  "venue": "Projections (Berghahn Journals)",
+  "type": "paper",
+  "url": "",
+  "work": "smith2012attentional"
+ },
+ "sonnenschein2001sound": {
+  "title": "Sound Design: The Expressive Power of Music, Voice and Sound Effects in Cinema",
+  "author": "Sonnenschein, David",
+  "year": "2001",
+  "venue": "Michael Wiese Productions",
+  "type": "book",
+  "url": "",
+  "work": "sonnenschein2001sound"
+ },
+ "studiobinder2019fincher": {
+  "title": "Why is David Fincher a Genius? — Directing Styles Explained",
+  "author": "StudioBinder",
+  "year": "2019",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "studiobinder2019fincher"
+ },
+ "studiobinder2020cameraangles": {
+  "title": "Ultimate Guide to Camera Angles: Every Camera Shot Explained [Shot List, Ep. 3]",
+  "author": "StudioBinder",
+  "year": "2020",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "studiobinder2020cameraangles"
+ },
+ "studiobinder2020cameramovement": {
+  "title": "Ultimate Guide to Camera Movement — Every Camera Movement Technique Explained [The Shot List Ep6]",
+  "author": "StudioBinder",
+  "year": "2020",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "studiobinder2020cameramovement"
+ },
+ "studiobinder2020camerarigs": {
+  "title": "Camera Gear: Every Type of Camera Rig Explained [The Shot List, Ep 5]",
+  "author": "StudioBinder",
+  "year": "2020",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "studiobinder2020camerarigs"
+ },
+ "studiobinder2020kubrick": {
+  "title": "Why We're Obsessed with Stanley Kubrick Movies— Kubrick's Directing Style Explained",
+  "author": "StudioBinder",
+  "year": "2020",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "studiobinder2020kubrick"
+ },
+ "studiobinder2021refn": {
+  "title": "Drive Opening Scene — How Refn Builds Suspense with Sound Design & Editing",
+  "author": "StudioBinder",
+  "year": "2021",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "studiobinder2021refn"
+ },
+ "studiobinder2021shyamalan": {
+  "title": "How M. Night Shyamalan Twists Reality — Directing Styles Explained",
+  "author": "StudioBinder",
+  "year": "2021",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "studiobinder2021shyamalan"
+ },
+ "studiobinder2022ptalater": {
+  "title": "Paul Thomas Anderson Directing Style Explained — 7 Ways He Builds Real Characters in Real Worlds",
+  "author": "StudioBinder",
+  "year": "2022",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "studiobinder2022ptalater"
+ },
+ "studiobinder2022spielberg": {
+  "title": "Steven Spielberg Directing Style Explained — 7 Ways He Crafts the Ultimate Cinematic Experience",
+  "author": "StudioBinder",
+  "year": "2022",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "studiobinder2022spielberg"
+ },
+ "studiobinder2022wesandersonediting": {
+  "title": "Wes Anderson Symmetry & Editing Techniques",
+  "author": "StudioBinder",
+  "year": "2020",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "studiobinder2022wesandersonediting"
+ },
+ "studiobinder2023lightingpt2": {
+  "title": "Ultimate Guide to Cinematic Lighting Pt. 2 — How to Light Subjects and Locations",
+  "author": "StudioBinder",
+  "year": "2023",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "studiobinder2023lightingpt2"
+ },
+ "studiobinder2024ffcoppola": {
+  "title": "Is Francis Ford Coppola the Most Fearless Director in Hollywood?",
+  "author": "StudioBinder",
+  "year": "2024",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "studiobinder2024ffcoppola"
+ },
+ "studiobinder2025carpenter": {
+  "title": "Why This Man is the Greatest Horror Director of All Time",
+  "author": "StudioBinder",
+  "year": "2020",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "studiobinder2025carpenter"
+ },
+ "studiobinder2025productiondesign": {
+  "title": "Production Design in Film — The Underrated Role Explained",
+  "author": "StudioBinder",
+  "year": "2025",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "studiobinder2025productiondesign"
+ },
+ "studiobinder2026ridleyscott": {
+  "title": "How Ridley Scott Directs a Movie",
+  "author": "StudioBinder",
+  "year": "2026",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "studiobinder2026ridleyscott"
+ },
+ "tarantino1994positif": {
+  "title": "Interview with Quentin Tarantino",
+  "author": "Ciment, Michel and Niogret, Hubert",
+  "year": "1994",
+  "venue": "Positif, Issue 405, Nov. 1994 (int. Michel Ciment and Hubert Niogret, Cannes), repr. Scraps from the Loft",
+  "type": "article",
+  "url": "https://scrapsfromtheloft.com/movies/tarantino-interview-cannes-1994/",
+  "work": "tarantino1994positif"
+ },
+ "tgeatwork2022insler": {
+  "title": "David Fincher’s 1st Assistant Editor Knows",
+  "author": "This Guy Edits",
+  "year": "2022",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "tgeatwork2022insler"
+ },
+ "tgeatwork2024resdogs": {
+  "title": "Why an Editor’s Cut Should Look Nothing Like The Finished Film",
+  "author": "This Guy Edits",
+  "year": "2024",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "tgeatwork2024resdogs"
+ },
+ "thompson1988glassarmor": {
+  "title": "Breaking the Glass Armor: Neoformalist Film Analysis",
+  "author": "Thompson, Kristin",
+  "year": "1988",
+  "venue": "Princeton University Press",
+  "type": "book",
+  "url": "",
+  "work": "thompson1988glassarmor"
+ },
+ "truby2007anatomy": {
+  "title": "The Anatomy of Story: 22 Steps to Becoming a Master Storyteller",
+  "author": "Truby, John",
+  "year": "2007",
+  "venue": "Farrar, Straus and Giroux",
+  "type": "book",
+  "url": "",
+  "work": "truby2007anatomy"
+ },
+ "ung2025lighting": {
+  "title": "Lighting for Film: The Complete Beginner's Guide",
+  "author": "Ung, Luc",
+  "year": "2025",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "",
+  "work": "ung2025lighting"
+ },
+ "vansijll2005cinematic": {
+  "title": "Cinematic Storytelling: The 100 Most Powerful Film Conventions Every Filmmaker Must Know",
+  "author": "Van Sijll, Jennifer",
+  "year": "2005",
+  "venue": "Michael Wiese Productions",
+  "type": "book",
+  "url": "",
+  "work": "vansijll2005cinematic"
+ },
+ "weston2021directing": {
+  "title": "Directing Actors: Creating Memorable Performances for Film and Television",
+  "author": "Weston, Judith",
+  "year": "2021",
+  "venue": "Michael Wiese Productions",
+  "type": "book",
+  "url": "",
+  "work": "weston2021directing"
+ },
+ "yewdall2012practical": {
+  "title": "The Practical Art of Motion Picture Sound",
+  "author": "Yewdall, David Lewis",
+  "year": "2012",
+  "venue": "Focal Press",
+  "type": "book",
+  "url": "",
+  "work": "yewdall2012practical"
+ }
+}
