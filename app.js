@@ -122,17 +122,14 @@ dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
 // ---------- Design space ----------
 function spaceView() {
   const A = aspect('craft_approach');
-  const ex = (id) => D.filter((d) => d.approach === id).sort((a, b) => (b.image ? 1 : 0) - (a.image ? 1 : 0)).slice(0, 3);
-  const n = (id) => D.filter((d) => d.approach === id).length;
   let html = `<h1>Codebook</h1><p>The codebook describes a directing decision in ${M.aspects} aspects. <b>Intent</b> is what the director wants, <b>approach</b> is the strategy behind the choice, <b>craft</b> is what the director works with, and <b>effect</b> is what the viewer experiences. <b>Reach</b> is how far the decision extends in the film, and <b>entry point</b> is where it started. You can find <a href="#codes">all the codes</a> below the approaches.</p>
-    <p>An approach sets one element of the film against something else, which we call its counterpart. Below, the ${A.codes.length} approaches are grouped by counterpart and by the question that tells them apart, and each is shown with three decisions that use it.</p>`;
+    <p>An approach sets one element of the film against something else, which we call its counterpart. Below, the ${A.codes.length} approaches are grouped by counterpart and by the question that tells them apart.</p>`;
   for (const cp of A.counterparts) {
     html += `<div class="counterpart"><h2>${esc(cp.label)}</h2><p>${esc(cap(cp.gloss))}.</p>`;
     for (const dim of A.dimensions.filter((x) => x.group === cp.id)) {
       html += `<div class="dim"><h4>${esc(dim.label)} <span class="dq">${esc(dim.question)}</span></h4>`;
       for (const c of A.codes.filter((x) => x.subgroup === dim.id)) {
-        html += `<div class="aprow"><div><div class="name">${cap(c.id)}</div><p>${esc(cap(c.definition))}.</p><p class="q">${esc(c.question)}</p><a class="more" href="#decisions" data-approach="${c.id}">All ${n(c.id)} decisions</a></div>
-          <div class="thumbs">${ex(c.id).map((d) => `<button type="button" data-id="${d.id}">${frame(d)}<i>${esc(d.film)}</i>${d.year ? ` (${d.year})` : ''}</button>`).join('')}</div></div>`;
+        html += `<div class="aprow"><div class="name">${cap(c.id)}</div><div><p>${esc(cap(c.definition))}.</p><p class="q">${esc(c.question)}</p></div></div>`;
       }
       html += '</div>';
     }
@@ -140,25 +137,18 @@ function spaceView() {
   }
   const el = $('#space-body');
   el.innerHTML = html;
-  el.addEventListener('click', (e) => {
-    const t = e.target.closest('button[data-id]'); if (t) { location.hash = `decisions/${t.dataset.id}`; return; }
-    const m = e.target.closest('a[data-approach]');
-    if (m) { e.preventDefault(); const b = $(`#facets button[data-f="craft_approach"][data-c="${m.dataset.approach}"]`); Object.keys(sel).forEach((k) => (sel[k] = '')); document.querySelectorAll('#facets button.on').forEach((x) => x.classList.remove('on')); b.click(); location.hash = 'decisions'; }
-  });
 }
 
 // ---------- Codebook ----------
 function codebookView() {
-  const facet = Object.fromEntries(FACETS.map((f) => [f.id, f]));
-  let html = `<h2 id="codes" style="margin-top:48px">Codes</h2><p>Each aspect asks one question about a decision, and its codes are the possible answers. A decision can have more than one code in an aspect. The last column shows how many decisions have each code.</p>`;
+  let html = `<h2 id="codes" style="margin-top:48px">Codes</h2><p>Each aspect asks one question about a decision, and its codes are the possible answers. A decision can have more than one code in an aspect.</p>`;
   for (const a of B) {
-    html += `<h3>${esc(a.name)} <span class="dq">${esc(a.question)}</span></h3><table><thead><tr><th style="width:150px">Code</th><th>Definition</th><th>Question</th><th class="n">Decisions</th></tr></thead><tbody>`;
+    html += `<h3>${esc(a.name)} <span class="dq">${esc(a.question)}</span></h3><table><thead><tr><th style="width:150px">Code</th><th>Definition</th><th>Question</th></tr></thead><tbody>`;
     let group = null;
     for (const c of a.codes) {
       const g = a.id === 'craft_approach' || a.id === 'craft' ? c.group : null;
-      if (g && g !== group) { group = g; html += `<tr class="cat"><td colspan="4">${esc(a.id === 'craft_approach' ? (a.counterparts.find((x) => x.id === g) || {}).label : g)}</td></tr>`; }
-      const n = c.id === 'unknown' ? '' : D.filter((d) => facet[a.id].field(d).includes(c.id)).length;
-      html += `<tr><td>${cap(c.id)}</td><td>${esc(c.definition)}</td><td>${esc(c.question)}</td><td class="n">${n}</td></tr>`;
+      if (g && g !== group) { group = g; html += `<tr class="cat"><td colspan="3">${esc(a.id === 'craft_approach' ? (a.counterparts.find((x) => x.id === g) || {}).label : g)}</td></tr>`; }
+      html += `<tr><td>${cap(c.id)}</td><td>${esc(c.definition)}</td><td>${esc(c.question)}</td></tr>`;
     }
     html += '</tbody></table>';
   }
