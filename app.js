@@ -95,7 +95,7 @@ function openDetail(id) {
   const row = (k, v) => (v ? `<dt>${k}</dt><dd>${v}</dd>` : '');
   const tag = (cls, xs) => [].concat(xs).filter((x) => x !== 'unknown').map((x) => `<span class="chip ${cls}">${cap(x)}</span>`).join(' ');
   dlg.innerHTML = `<button type="button" class="close" aria-label="Close">×</button><div class="detail">
-    <div class="shot">${d.image ? `<img src="${d.image}" alt="${esc(d.film)}">` : '<span class="noframe">Frame not shown yet</span>'}</div>
+    <div class="shot">${d.image ? `<img src="${d.image}" alt="${esc(d.film)}">` : '<span class="noframe">No frame yet</span>'}</div>
     <div class="info">
       <h2><i>${esc(d.film)}</i>${d.year ? ` (${d.year})` : ''}</h2>
       <p class="film">${esc(d.scene)}</p>
@@ -124,12 +124,12 @@ function spaceView() {
   const A = aspect('craft_approach');
   const ex = (id) => D.filter((d) => d.approach === id).sort((a, b) => (b.image ? 1 : 0) - (a.image ? 1 : 0)).slice(0, 3);
   const n = (id) => D.filter((d) => d.approach === id).length;
-  let html = `<h1>Codebook</h1><p>The codebook describes a directing decision along ${M.aspects} aspects. <b>Intent</b> is what the director wants, <b>approach</b> the strategy, <b>craft</b> what is operated on, and <b>effect</b> what the viewer experiences. <b>Reach</b> is how far the decision extends, and <b>entry point</b> where it began. The <a href="#codes">codes of every aspect</a> are listed below the approaches.</p>
-    <p>An approach relates one element of the film to a counterpart. The ${A.codes.length} approaches below are grouped by their counterpart and by the question that separates them, each with three decisions that follow it.</p>`;
+  let html = `<h1>Codebook</h1><p>The codebook describes a directing decision in ${M.aspects} aspects. <b>Intent</b> is what the director wants, <b>approach</b> is the strategy behind the choice, <b>craft</b> is what the director works with, and <b>effect</b> is what the viewer experiences. <b>Reach</b> is how far the decision extends in the film, and <b>entry point</b> is where it started. You can find <a href="#codes">all the codes</a> below the approaches.</p>
+    <p>An approach sets one element of the film against something else, which we call its counterpart. Below, the ${A.codes.length} approaches are grouped by counterpart and by the question that tells them apart, and each is shown with three decisions that use it.</p>`;
   for (const cp of A.counterparts) {
     html += `<div class="counterpart"><h2>${esc(cp.label)}</h2><p>${esc(cap(cp.gloss))}.</p>`;
     for (const dim of A.dimensions.filter((x) => x.group === cp.id)) {
-      html += `<div class="dim"><h4>${esc(dim.label)}: ${esc(dim.question)}</h4>`;
+      html += `<div class="dim"><h4>${esc(dim.label)} <span class="dq">${esc(dim.question)}</span></h4>`;
       for (const c of A.codes.filter((x) => x.subgroup === dim.id)) {
         html += `<div class="aprow"><div><div class="name">${cap(c.id)}</div><p>${esc(cap(c.definition))}.</p><p class="q">${esc(c.question)}</p><a class="more" href="#decisions" data-approach="${c.id}">All ${n(c.id)} decisions</a></div>
           <div class="thumbs">${ex(c.id).map((d) => `<button type="button" data-id="${d.id}">${frame(d)}<i>${esc(d.film)}</i>${d.year ? ` (${d.year})` : ''}</button>`).join('')}</div></div>`;
@@ -150,9 +150,9 @@ function spaceView() {
 // ---------- Codebook ----------
 function codebookView() {
   const facet = Object.fromEntries(FACETS.map((f) => [f.id, f]));
-  let html = `<h2 id="codes" style="margin-top:48px">Codes</h2><p>Each aspect asks one question about a decision, and its codes are the possible answers. A decision can carry several codes in one aspect. The last column counts the decisions that carry each code.</p>`;
+  let html = `<h2 id="codes" style="margin-top:48px">Codes</h2><p>Each aspect asks one question about a decision, and its codes are the possible answers. A decision can have more than one code in an aspect. The last column shows how many decisions have each code.</p>`;
   for (const a of B) {
-    html += `<h3>${esc(a.name)}: ${esc(a.question)}</h3><table><thead><tr><th style="width:150px">Code</th><th>Definition</th><th>Question</th><th class="n">Decisions</th></tr></thead><tbody>`;
+    html += `<h3>${esc(a.name)} <span class="dq">${esc(a.question)}</span></h3><table><thead><tr><th style="width:150px">Code</th><th>Definition</th><th>Question</th><th class="n">Decisions</th></tr></thead><tbody>`;
     let group = null;
     for (const c of a.codes) {
       const g = a.id === 'craft_approach' || a.id === 'craft' ? c.group : null;
@@ -179,7 +179,7 @@ function sourcesView() {
   for (const [k, s] of Object.entries(S)) (works[s.work] ||= []).push(k);
   const n = (k) => D.filter((d) => d.source === k).length;
   const rows = Object.values(works).map((ks) => ks.map((k) => ({ k, s: S[k] }))).sort((x, y) => author(x[0].s).localeCompare(author(y[0].s)));
-  $('#sources-body').innerHTML = `<h1>Decision sources</h1><p>The ${M.decision_works} works the ${M.decisions} <a href="#decisions">decisions</a> come from: ${kindLine(rows.map((w) => w[0].s))}. Each analyses directing decisions in named film scenes. Editions and collected essays of one work are listed together.</p>
+  $('#sources-body').innerHTML = `<h1>Decision sources</h1><p>The ${M.decisions} <a href="#decisions">decisions</a> come from ${M.decision_works} works, each analysing directing decisions in specific film scenes. They include ${kindLine(rows.map((w) => w[0].s))}. Different editions of a book, and essays collected in one book, are listed together.</p>
     <table><thead><tr><th>Author</th><th>Title</th><th>Year</th><th>Kind</th><th>Format</th><th class="n">Decisions</th></tr></thead><tbody>${rows.map((w) => w.map(({ k, s }, i) =>
       `<tr><td>${i ? '' : esc(author(s))}</td><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : `<i>${esc(s.title)}</i>`}</td><td>${esc(s.year)}</td><td>${i ? '' : kindLabel(s.category)}</td><td>${cap(s.type)}</td><td class="n">${n(k)}</td></tr>`).join('')).join('')}</tbody></table>`;
 }
@@ -187,13 +187,13 @@ function sourcesView() {
 // ---------- Codebook sources ----------
 function codebookSourcesView() {
   const ROLES = ['Craft vocabulary', 'Approach definitions', 'Approach induction'];
-  const GLOSS = { 'Craft vocabulary': 'the parameters and presets under each craft', 'Approach definitions': 'the definitions the approaches build on', 'Approach induction': 'decision-effect excerpts from which the approaches were grouped' };
+  const GLOSS = { 'Craft vocabulary': 'gave the parameters and presets under each craft', 'Approach definitions': 'gave the definitions the approaches build on', 'Approach induction': 'gave the passages on choices and their effects from which we grouped the approaches' };
   const rows = Object.values(CS).sort((x, y) => author(x).localeCompare(author(y)) || String(x.year).localeCompare(String(y.year)));
   const n = (r) => rows.filter((x) => x.roles.includes(r)).length;
   $('#cbsources-body').innerHTML = `<h1>Codebook sources</h1>
-    <p>The ${M.codebook_works} works the <a href="#codebook">codebook</a> was built from: ${kindLine(rows)}. The design space was developed from the directing decisions stated across all of them. Some also gave a specific part of the codebook:</p>
-    <ul>${ROLES.map((r) => `<li><b>${r}</b> (${n(r)}): ${GLOSS[r]}.</li>`).join('')}</ul>
-    <table><thead><tr><th>Author</th><th>Title</th><th>Year</th><th>Kind</th><th>Format</th><th>Also gave</th></tr></thead><tbody>${rows.map((s) =>
+    <p>We built the <a href="#codebook">codebook</a> from ${M.codebook_works} works, including ${kindLine(rows)}. We developed it from the directing decisions these works describe, and some of them also shaped a particular part of it.</p>
+    <ul>${ROLES.map((r) => `<li><b>${r}</b> (${n(r)} works) ${GLOSS[r]}.</li>`).join('')}</ul>
+    <table><thead><tr><th>Author</th><th>Title</th><th>Year</th><th>Kind</th><th>Format</th><th>Also shaped</th></tr></thead><tbody>${rows.map((s) =>
       `<tr><td>${esc(author(s))}</td><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : `<i>${esc(s.title)}</i>`}</td><td>${esc(s.year)}</td><td>${kindLabel(s.category)}</td><td>${cap(s.type)}</td><td>${s.roles.filter((r) => ROLES.includes(r)).join(', ')}</td></tr>`).join('')}</tbody></table>`;
 }
 
@@ -202,7 +202,7 @@ function aboutView() {
   $('#about-body').innerHTML = `<h1>About</h1>
     <p>Cinematic Decisions is the companion dataset of <i>Towards Cinematic-Driven Design: Operationalizing Film Directing Decisions</i>, by Hye-Young Jo (University of Colorado Boulder), David Ledo, Hilmar Koch, George Fitzmaurice, and Frederik Brudy (Autodesk Research).</p>
     <h3>How it was made</h3>
-    <p>We built a design space for directing from ${M.codebook_works} sources across filmmaking manuals, film theory, film psychology, practitioner interviews, and film analysis, and wrote it down as a codebook of ${M.aspects} aspects and ${M.codes} codes. We then read the sources for decisions they analyse in a named film scene, keeping those that state both what was changed and why. Each of the ${M.decisions} decisions was coded with the codebook and checked by a second, independent coding pass.</p>
+    <p>We drew on ${M.codebook_works} sources, from filmmaking manuals and film theory to film psychology, practitioner interviews, and film analysis, to build a design space for directing. We wrote it down as a codebook of ${M.aspects} aspects and ${M.codes} codes. We then went back to the sources and collected the decisions they analyse in a specific film scene, keeping only those that say both what was changed and why. In all, ${M.decision_works} of the sources gave ${M.decisions} such decisions. We coded each one with the codebook, and a second, independent pass checked every code.</p>
     <h3>Film frames and quotes</h3>
     <p>Frames and quotes are reproduced for scholarly analysis, and we kept them to what the analysis needs. Each frame sits next to the analysis of the decision in that scene and names where it was taken from. Only frames from the films are shown. We left out figures and annotations made by the sources' authors, and images carrying a channel's logo or captions, so ${D.length - D.filter((d) => d.image).length} decisions have no frame for now. Frames are reduced to at most 640 pixels wide. Quotes are cut to one short sentence, with the location of the full passage. See <a href="#copyright">Copyright and fair use</a>.</p>
 `;
@@ -212,10 +212,10 @@ function aboutView() {
 function downloadView() {
   $('#download-body').innerHTML = `<h1>Download</h1>
     <ul>
-      <li><a href="data/decisions.csv">decisions.csv</a> and <a href="data/decisions.json">decisions.json</a>: the ${M.decisions} decisions with their codes, source, location, a short quote, and the path and credit of their film frame.</li>
-      <li><a href="data/codebook.json">codebook.json</a>: the ${M.aspects} aspects and their codes.</li>
-      <li><a href="data/sources.json">sources.json</a>: the ${M.decision_works} works the decisions come from.</li>
-      <li><a href="data/codebook_sources.json">codebook_sources.json</a>: the ${M.codebook_works} works the codebook was built from.</li>
+      <li><a href="data/decisions.csv">decisions.csv</a> and <a href="data/decisions.json">decisions.json</a> hold the ${M.decisions} decisions, each with its codes, source, location, a short quote, and the path and credit of its film frame.</li>
+      <li><a href="data/codebook.json">codebook.json</a> holds the ${M.aspects} aspects and their codes.</li>
+      <li><a href="data/sources.json">sources.json</a> lists the ${M.decision_works} works the decisions come from.</li>
+      <li><a href="data/codebook_sources.json">codebook_sources.json</a> lists the ${M.codebook_works} works we built the codebook from.</li>
     </ul>
     <p>The film frames are in the <a href="https://github.com/cinematic-decisions/cinematic-decisions.github.io/tree/main/assets/stills">assets/stills</a> folder of this site's repository. See <a href="#about">About</a> for how frames and quotes may be used.</p>
     <h3>Citation</h3><p class="cite">The paper will be linked here once it is available.</p>`;
@@ -225,8 +225,8 @@ function downloadView() {
 function copyrightView() {
   $('#copyright-body').innerHTML = `<h1>Copyright and fair use</h1>
     <p>© 2026 Autodesk, Inc. All rights reserved, except where otherwise noted.</p>
-    <p>Third-party materials on this site, the film frames and the quoted passages from published works, remain the property of their respective copyright holders. They are presented for scholarly research, criticism, and analysis under the fair use provisions of Section 107 of the U.S. Copyright Act. No ownership of third-party materials is claimed, and they are not covered by the project's copyright.</p>
-    <h3>Who holds what</h3>
+    <p>The film frames and the quoted passages on this site are third-party materials. They remain the property of their respective copyright holders and are presented for scholarly research, criticism, and analysis under the fair use provisions of Section 107 of the U.S. Copyright Act. We claim no ownership of them, and they are not covered by the project's copyright.</p>
+    <h3>Who holds the rights</h3>
     <table class="rights"><thead><tr><th>Material</th><th>Rights</th></tr></thead><tbody>
       <tr><td>The codebook (${M.aspects} aspects, ${M.codes} codes)</td><td>© 2026 Autodesk, Inc. All rights reserved.</td></tr>
       <tr><td>The ${M.decisions} decisions: their descriptions and codes</td><td>© 2026 Autodesk, Inc. All rights reserved.</td></tr>

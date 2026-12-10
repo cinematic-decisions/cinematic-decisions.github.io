@@ -115,3 +115,6 @@ td.n { text-align: right; font-variant-numeric: tabular-nums; width: 80px; }
 [id] { scroll-margin-top: 70px; }
 
 .rights td:first-child { width: 34%; }
+
+.dq { display: block; font-weight: 400; color: var(--muted); font-size: .9em; margin-top: 2px; }
+h3 .dq { font-family: var(--serif); font-size: 16px; }
