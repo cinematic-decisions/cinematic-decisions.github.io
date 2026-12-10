@@ -1,0 +1,471 @@
+:root {
+	--ink: #1a1a1a;
+	--muted: #6d6d6d;
+	--rule: #e2e2e2;
+	--paper: #fbfbfa;
+	--accent: #1a1a1a;
+	--panel: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+	background: var(--paper);
+	color: var(--ink);
+	font: 14px/1.55 "Helvetica Neue", Helvetica, Arial, sans-serif;
+	-webkit-font-smoothing: antialiased;
+}
+
+body.app {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 6px 380px;
+	grid-template-rows: auto minmax(0, 1fr);
+	grid-template-areas: "head head head" "board grip panel";
+}
+
+#head {
+	grid-area: head;
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	padding: 20px 26px 18px;
+	border-bottom: 1px solid var(--rule);
+	background: var(--panel);
+}
+
+h1 {
+	flex: 1;
+	min-width: 0;
+	margin: 0;
+	text-align: center;
+	font-size: 19px;
+	font-weight: 600;
+	letter-spacing: -0.01em;
+}
+
+#controls {
+	flex: none;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+button {
+	font: inherit;
+	font-size: 12px;
+	padding: 4px 10px;
+	border: 0;
+	border-radius: 4px;
+	background: none;
+	color: var(--ink);
+	cursor: pointer;
+}
+
+button:hover { background: #eeeeee; }
+button:disabled { opacity: 0.3; cursor: default; }
+
+#count { font-weight: 400; color: var(--muted); }
+
+#search {
+	font: inherit;
+	font-size: 13px;
+	width: 100%;
+	margin: 0 0 16px;
+	padding: 6px 10px;
+	border: 1px solid var(--rule);
+	border-radius: 4px;
+	background: #fff;
+	color: var(--ink);
+}
+
+#search:focus { outline: none; border-color: #999; }
+
+#board {
+	grid-area: board;
+	min-width: 0;
+	min-height: 0;
+	display: flex;
+	flex-direction: column;
+	overflow-x: auto;
+	overflow-y: hidden;
+}
+
+#axisbar {
+	position: relative;
+	height: 40px;
+	margin: 14px 26px 0;
+}
+
+.axishead {
+	position: absolute;
+	top: 0;
+	white-space: nowrap;
+	transform: translateX(-50%);
+	text-align: center;
+}
+
+.axishead:hover .name { color: var(--accent); }
+
+.axishead .name {
+	font-size: 1em;
+	font-weight: 700;
+	letter-spacing: 0.09em;
+	text-transform: uppercase;
+}
+
+.axishead .moves {
+	margin-top: 3px;
+	display: flex;
+	justify-content: center;
+	gap: 4px;
+}
+
+#axisbar.locked .moves { visibility: hidden; }
+
+.axishead .moves button {
+	padding: 0 6px;
+	line-height: 17px;
+	font-size: 0.95em;
+	color: var(--muted);
+}
+
+#plot { padding: 4px 26px 30px; min-width: 1312px; flex: 1 1 auto; min-height: 0; }
+
+#vis { display: block; width: 100%; }
+
+.ribbon {
+	fill: #8b8b8b;
+	fill-opacity: 0.34;
+	stroke: none;
+	cursor: pointer;
+	transition: fill-opacity 0.12s;
+}
+
+.ribbon.off { fill-opacity: 0.05; }
+
+.node { cursor: pointer; }
+.node rect { rx: 1.5; }
+.node.off, .node.hvoff { opacity: 0.3; }
+
+.node.row text { font-size: 10px; fill: var(--muted); pointer-events: auto; }
+.node.row.on text { fill: var(--ink); font-weight: 700; }
+.node.row rect { rx: 0; }
+
+.node text {
+	font-size: 11px;
+	fill: #fff;
+	dominant-baseline: middle;
+	pointer-events: none;
+}
+
+.ribbon.hv, .ribbon.on { fill: var(--grad); fill-opacity: 0.8; }
+.ribbon.hvoff { fill-opacity: 0.05; }
+.node.hv, .node.on { opacity: 1; }
+
+.node.sel text { font-weight: 700; }
+
+#grip {
+	grid-area: grip;
+	cursor: col-resize;
+	background: var(--rule);
+	touch-action: none;
+}
+
+#grip:hover, #grip.dragging { background: #b4b4b4; }
+
+body.app.no-panel { grid-template-columns: minmax(0, 1fr) 0 0; }
+body.app.no-panel #grip, body.app.no-panel #panel { display: none; }
+
+#panel {
+	grid-area: panel;
+	background: var(--panel);
+	overflow-y: auto;
+	padding: 22px 22px 40px;
+}
+
+.muted { color: var(--muted); }
+
+.panel-id {
+	font-size: 11px;
+	letter-spacing: 0.06em;
+	color: var(--muted);
+	margin: 0 0 2px;
+}
+
+.panel-title {
+	font-size: 15px;
+	font-weight: 600;
+	margin: 0 0 2px;
+}
+
+.panel-sub {
+	color: var(--muted);
+	font-size: 12px;
+	margin: 0 0 16px;
+}
+
+.scene {
+	border-top: 1px solid var(--rule);
+	padding: 12px 0;
+	cursor: pointer;
+}
+
+.scene:hover .scene-film { text-decoration: underline; }
+
+.scene-film { font-weight: 600; }
+.scene-year { color: var(--muted); font-weight: 400; }
+.scene-head { margin: 3px 0 0; }
+
+.chiprow { margin-top: 7px; display: flex; flex-wrap: wrap; gap: 4px; }
+
+.chip {
+	font-size: 12px;
+	line-height: 19px;
+	padding: 0 8px;
+	border-radius: 10px;
+	color: #fff;
+	white-space: nowrap;
+}
+
+.detail h3 {
+	font-size: 11px;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--muted);
+	margin: 16px 0 4px;
+	font-weight: 700;
+}
+
+.detail p { margin: 0; }
+.detail .ref { margin: 0; overflow-wrap: anywhere; }
+.detail .excerpt {
+	border-left: 2px solid var(--rule);
+	padding-left: 10px;
+	color: #333;
+}
+.detail .chiprow { margin: 0 0 2px; }
+.chip.src { background: var(--muted); }
+.chiprow a { text-decoration: none; }
+.chiprow a .chip.src { background: #4f4f4f; }
+.detail .locator { color: var(--muted); font-size: 12px; margin: 0 0 10px; }
+.detail a { color: inherit; }
+.detail a.chip, .detail a .chip { color: #fff; }
+
+.back {
+	font-size: 12px;
+	color: var(--muted);
+	cursor: pointer;
+	margin-bottom: 12px;
+	display: inline-block;
+}
+
+.back:hover { color: var(--ink); }
+
+#lightbox {
+	position: fixed;
+	inset: 0;
+	z-index: 10;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 28px;
+	background: rgba(20, 20, 20, 0.72);
+	cursor: zoom-out;
+}
+
+#lightbox[hidden] { display: none; }
+
+#lightbox-stage.video {
+	width: min(1280px, 100%);
+	aspect-ratio: 16 / 9;
+	max-height: 100%;
+}
+
+#lightbox-stage.page {
+	width: min(1000px, 100%);
+	height: 100%;
+}
+
+#lightbox-stage.video iframe,
+#lightbox-stage.page iframe {
+	width: 100%;
+	height: 100%;
+	border: 0;
+	background: #fff;
+	border-radius: 3px;
+}
+
+#lightbox-close {
+	position: absolute;
+	top: 14px;
+	right: 18px;
+	width: 30px;
+	height: 30px;
+	padding: 0;
+	font-size: 19px;
+	line-height: 1;
+	border: 0;
+	border-radius: 50%;
+	background: rgba(255, 255, 255, 0.85);
+	color: #222;
+	cursor: pointer;
+}
+
+#lightbox-close:hover { background: #fff; }
+
+/* The submission line sits where the Back link used to, out of the flow, so that adding it
+   cannot push the centred title off centre. The header is the positioning ground for that. */
+.stamp {
+	position: absolute;
+	left: 26px;
+	top: 50%;
+	transform: translateY(-50%);
+	font-size: 11px;
+	letter-spacing: 0.05em;
+	color: var(--muted);
+}
+
+#controls #space { font-weight: 600; }
+
+/* A chip that can be looked up says so by being clickable, not by being a link: there is no
+   second page to go to any more. */
+.chip-def { cursor: pointer; }
+.chip-def:hover { filter: brightness(1.18); }
+
+.params { width: 100%; border-collapse: collapse; font-size: 13px; margin: 10px 0 0; }
+.params th, .params td { text-align: left; padding: 5px 10px 5px 0; border-top: 1px solid var(--rule); vertical-align: top; }
+.params th { color: var(--muted); font-weight: 600; }
+.params .pv { color: var(--muted); }
+
+/* The space opens over the chart rather than in a page of its own, so the lightbox is what
+   gives it its width and its scroll. */
+#lightbox-stage.space {
+	width: min(1240px, 100%);
+	height: 100%;
+	overflow-y: auto;
+	background: var(--paper);
+	border-radius: 6px;
+	padding: 26px 26px 60px;
+	cursor: default;
+}
+
+.sp-worked {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 4px 8px;
+	margin: 6px 0 0 9px;
+	font-size: 12px;
+}
+
+.sp-worked-lbl { color: var(--muted); }
+
+.sp-worked-one {
+	color: var(--ink);
+	cursor: pointer;
+	text-decoration: underline dotted 1px;
+	text-underline-offset: 3px;
+}
+
+.sp-worked-one:hover { color: var(--ink); text-decoration-style: solid; }
+
+.cascade-cols {
+	display: grid;
+	grid-template-columns: 0.9fr 1.15fr 1.1fr 0.8fr;
+	gap: 16px;
+	align-items: start;
+}
+
+.outside {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 16px;
+	margin: 16px 0 0;
+}
+
+.aspect { min-width: 0; }
+.aspect.wide { margin: 34px 0 0; }
+
+.sp-head {
+	display: flex;
+	align-items: center;
+	gap: 7px;
+	border-radius: 6px;
+	padding: 5px 10px;
+	color: #fff;
+}
+
+
+.sp-letter {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	background: #111;
+	color: #fff;
+	font-size: 10px;
+	font-weight: 700;
+}
+
+.sp-label { font-weight: 700; font-size: 12px; letter-spacing: 0.07em; }
+
+/* Three spines, one per level: the axis, the group under it, the subgroup under that. Each row
+   hangs off the spine that owns it, so the tree is read from the lines rather than guessed from
+   the indent. */
+.sp-branches { padding: 8px 0 0; border-left: 2px solid var(--ink); margin-left: 9px; }
+
+.sp-run, .sp-codes {
+	border-left: 1.5px solid #cfcfcf;
+	border-left-color: color-mix(in srgb, var(--ink) 40%, #fff);
+	margin: 1px 0 5px 11px;
+}
+
+.sp-codes {
+	border-left-color: #d2d2d2;
+	border-left-color: color-mix(in srgb, var(--ink) 22%, #fff);
+	margin: 1px 0 4px 9px;
+}
+
+.sp-branches > *, .sp-run > *, .sp-codes > * { position: relative; padding-left: 11px; }
+
+.sp-branches > *::before, .sp-run > *::before, .sp-codes > *::before {
+	content: "";
+	position: absolute;
+	left: 0; top: 0.72em;
+	width: 7px;
+	border-top: 1.5px solid #cfcfcf;
+	border-top-color: color-mix(in srgb, var(--ink) 40%, #fff);
+}
+
+.sp-branches > *::before { width: 8px; border-top: 2px solid var(--ink); }
+.sp-codes > *::before { border-top-color: #d2d2d2; border-top-color: color-mix(in srgb, var(--ink) 22%, #fff); }
+
+/* The containers hang nothing of their own: they are the spine, not a row on it. */
+.sp-run, .sp-codes { padding-left: 0; }
+.sp-run::before, .sp-codes::before { content: none; }
+
+.sp-group { font-weight: 700; margin: 9px 0 2px; }
+.sp-sub { font-style: italic; color: var(--muted); font-size: 12px; margin: 3px 0 1px; }
+.sp-code { margin: 1px 0; scroll-margin-top: 14px; }
+.sp-code:target { background: #fffbe6; }
+.sp-name { display: inline-flex; align-items: center; gap: 5px; }
+
+.sp-note { color: var(--muted); font-size: 13px; margin: 10px 0 4px; max-width: 70ch; }
+.sp-area { font-size: 13px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); margin: 22px 0 2px; }
+.sp-craft { display: flex; align-items: center; gap: 6px; font-size: 14px; margin: 12px 0 2px; }
+.params .pb { color: var(--muted); white-space: nowrap; font-size: 12px; }
+.params .pn { font-weight: 600; white-space: nowrap; }
+.params .named { color: var(--muted); font-style: italic; font-size: 12px; }
+
+.landed { animation: landed 2.4s ease-out 1; }
+
+@keyframes landed {
+	from { background: #fdf3c8; }
+	to { background: transparent; }
+}

@@ -1,0 +1,5 @@
+/* The site menu above the viewer's own controls. */
+nav.site { display: flex; flex-wrap: wrap; align-items: baseline; gap: 18px; width: 100%; margin-bottom: 6px; font-size: 14px; }
+nav.site a { color: #6e7f91; text-decoration: none; padding: 2px 0; border-bottom: 2px solid transparent; }
+nav.site a.on { color: #1f2730; border-bottom-color: #e01e8c; }
+nav.site .brand { font: 700 19px Georgia, "Times New Roman", serif; color: #1f2730; margin-right: 10px; }

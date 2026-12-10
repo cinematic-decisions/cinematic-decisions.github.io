@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Explore — Cinematic Decisions</title>
+	<link rel="icon" href="data:,">
+	<link rel="stylesheet" href="style.css" />
+	<link rel="stylesheet" href="explore.css" />
+	<script src="data.js"></script>
+	<script src="space-shim.js"></script>
+	<script src="sankey.js"></script>
+	<script src="ui.js"></script>
+	<script>function openSpace() { location.href = "../#codes"; }</script>
+</head>
+<body class="app" onload="init()" onresize="redraw()">
+	<header id="head">
+		<nav class="site">
+			<a class="brand" href="../#decisions">Cinematic Decisions</a>
+			<a href="../#decisions">Decisions</a>
+			<a class="on" href="./">Explore</a>
+			<a href="../#decision-sources">Decision sources</a>
+			<a href="../#codebook">Codebook</a>
+			<a href="../#codebook-sources">Codebook sources</a>
+			<a href="../#about">About</a>
+			<a href="../#download">Download</a>
+		</nav>
+		<h1><span id="count"></span></h1>
+		<nav id="controls">
+			<button id="all" onclick="selectAll()">select all</button>
+			<button id="counts" onclick="toggleCounts()">show numbers</button>
+			<button id="details" onclick="toggleDetails()">hide details</button>
+			<button id="shuffle" onclick="toggleShuffle()">enable shuffling</button>
+			<button id="reset" onclick="resetAll()">reset</button>
+		</nav>
+	</header>
+	<div id="board">
+		<div id="axisbar"></div>
+		<div id="plot"><svg id="vis" xmlns="http://www.w3.org/2000/svg"></svg></div>
+	</div>
+	<div id="grip"></div>
+	<aside id="panel">
+		<input id="search" type="search" placeholder="find a decision" oninput="searchDecisions(this.value)" />
+		<div id="panel-body"></div>
+	</aside>
+	<div id="lightbox" hidden onclick="closeLightbox(event)">
+		<button id="lightbox-close" onclick="closeLightbox(event)" title="close">&times;</button>
+		<div id="lightbox-stage"></div>
+	</div>
+</body>
+</html>
