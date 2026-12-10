@@ -18,7 +18,7 @@ const sel = {};
 
 Promise.all(['meta', 'decisions', 'codebook', 'sources', 'codebook_sources'].map((n) => fetch(`data/${n}.json`).then((r) => r.json()))).then(([m, d, b, s, cs]) => {
   M = m; D = d; B = b; S = s; CS = cs;
-  facetsView(); drawGrid(); spaceView(); codebookView(); sourcesView(); codebookSourcesView(); aboutView(); route();
+  facetsView(); drawGrid(); spaceView(); codebookView(); sourcesView(); codebookSourcesView(); aboutView(); downloadView(); route();
 });
 
 function route() {
@@ -191,18 +191,24 @@ function codebookSourcesView() {
 
 // ---------- About and data ----------
 function aboutView() {
-  $('#about-body').innerHTML = `<h1>About and data</h1>
+  $('#about-body').innerHTML = `<h1>About</h1>
     <p>Cinematic Decisions is the companion dataset of <i>Towards Cinematic-Driven Design: Operationalizing Film Directing Decisions</i>, by Hye-Young Jo (University of Colorado Boulder), David Ledo, Hilmar Koch, George Fitzmaurice, and Frederik Brudy (Autodesk Research).</p>
     <h3>How it was made</h3>
     <p>We built a design space for directing from ${M.codebook_works} sources across filmmaking manuals, film theory, film psychology, practitioner interviews, and film analysis, and wrote it down as a codebook of ${M.aspects} aspects and ${M.codes} codes. We then read the sources for decisions they analyse in a named film scene, keeping those that state both what was changed and why. Each of the ${M.decisions} decisions was coded with the codebook and checked by a second, independent coding pass.</p>
-    <h3>Download</h3>
+    <h3>Film frames and quotes</h3>
+    <p>Film frames are reproduced for scholarly analysis of the directing decisions they show, and each names where it was taken from. They remain the property of their rights holders and are not covered by the license of the data. Only frames from the films are shown. Figures and annotations made by the authors of the sources are not. Quotes are kept to one short sentence, with the location of the full passage.</p>
+`;
+}
+
+// ---------- Download ----------
+function downloadView() {
+  $('#download-body').innerHTML = `<h1>Download</h1>
     <ul>
-      <li><a href="data/decisions.csv">decisions.csv</a> and <a href="data/decisions.json">decisions.json</a>: the ${M.decisions} decisions with their codes, source, location, and a short quote.</li>
+      <li><a href="data/decisions.csv">decisions.csv</a> and <a href="data/decisions.json">decisions.json</a>: the ${M.decisions} decisions with their codes, source, location, a short quote, and the path and credit of their film frame.</li>
       <li><a href="data/codebook.json">codebook.json</a>: the ${M.aspects} aspects and their codes.</li>
       <li><a href="data/sources.json">sources.json</a>: the ${M.decision_works} works the decisions come from.</li>
       <li><a href="data/codebook_sources.json">codebook_sources.json</a>: the ${M.codebook_works} works the codebook was built from.</li>
     </ul>
-    <h3>Film frames and quotes</h3>
-    <p>Film frames are reproduced for scholarly analysis of the directing decisions they show, and each names where it was taken from. They remain the property of their rights holders and are not covered by the license of the data. Only frames from the films are shown; figures and annotations made by the authors of the sources are not. Quotes are kept to one short sentence, with the location of the full passage.</p>
+    <p>The film frames are in the <a href="https://github.com/cinematic-decisions/cinematic-decisions.github.io/tree/main/assets/stills">assets/stills</a> folder of this site's repository. See <a href="#about">About</a> for how frames and quotes may be used.</p>
     <h3>Citation</h3><p class="cite">The paper will be linked here once it is available.</p>`;
 }
