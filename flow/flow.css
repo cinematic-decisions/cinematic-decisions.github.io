@@ -11,7 +11,7 @@ nav.site .brand { font: 700 19px Georgia, "Times New Roman", serif; color: #1f27
 nav.site { flex-basis: 100%; }
 .viewbar { display: flex; align-items: center; gap: 16px; margin-right: auto; }
 .viewbar h1 { margin: 0; font-size: 14px; font-weight: 400; }
-.flowfoot { position: fixed; left: 0; bottom: 0; margin: 0; padding: 4px 26px; font-size: 11.5px; color: #6e7f91; background: rgba(255,255,255,.9); }
+.flowfoot { position: fixed; left: 0; right: 0; bottom: 0; text-align: center; margin: 0; padding: 4px 26px; font-size: 11.5px; color: #6e7f91; background: rgba(255,255,255,.9); }
 .flowfoot a { color: #1341ad; }
 figure.still { margin: 8px 0 12px; }
 figure.still img { width: 100%; height: auto; display: block; }

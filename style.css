@@ -115,8 +115,8 @@ td.n { text-align: right; font-variant-numeric: tabular-nums; width: 80px; }
 [id] { scroll-margin-top: 70px; }
 
 /* Footer */
-.foot { border-top: 1px solid var(--head); padding: 18px 28px 26px; font: 13px/1.5 var(--sans); color: var(--muted); }
-.foot p { margin: 0 0 6px; max-width: 110ch; }
-.foot p:last-child { display: flex; gap: 18px; }
+.foot { border-top: 1px solid var(--head); padding: 18px 28px 26px; font: 13px/1.5 var(--sans); color: var(--muted); text-align: center; }
+.foot p { margin: 0 auto 6px; max-width: 110ch; }
+.foot p:last-child { display: flex; justify-content: center; gap: 18px; }
 .gallery + .foot, .page + .foot { margin-top: 0; }
 .rights td:first-child { width: 34%; }
