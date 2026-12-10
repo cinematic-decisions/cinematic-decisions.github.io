@@ -1,144 +1,196 @@
-// Cinematic Decisions: reads data/*.json and fills the sections. One page at a time, switched by the URL hash.
+// Cinematic Decisions: reads data/*.json and fills the pages. One page at a time, switched by the URL hash.
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const cap = (s) => String(s || '').replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase());
 const list = (xs) => [].concat(xs || []).map(cap).join(', ');
 
+// Aspect id in the codebook, field in a decision, chip class.
+const FACETS = [
+  { id: 'craft_approach', field: (d) => [d.approach], cls: 'approach' },
+  { id: 'craft', field: (d) => d.craft, cls: 'craft' },
+  { id: 'intent_dimension', field: (d) => d.intent, cls: 'intent' },
+  { id: 'effect_type', field: (d) => d.effect_type, cls: 'effect' },
+  { id: 'reach', field: (d) => d.reach, cls: 'reach' },
+  { id: 'entry_point', field: (d) => d.entry_point, cls: 'entry' },
+];
 let M, D, B, S;
+const sel = {};
+
 Promise.all(['meta', 'decisions', 'codebook', 'sources'].map((n) => fetch(`data/${n}.json`).then((r) => r.json()))).then(([m, d, b, s]) => {
   M = m; D = d; B = b; S = s;
-  overviewView(); decisionsView(); codebookView(); sourcesView(); dataView(); route();
+  introView(); facetsView(); drawGrid(); spaceView(); codebookView(); sourcesView(); aboutView(); route();
 });
 
 function route() {
-  const id = (location.hash.slice(1) || 'overview').split('/')[0];
-  const page = document.getElementById(id)?.classList.contains('page') ? id : 'overview';
+  const [id, arg] = (location.hash.slice(1) || 'gallery').split('/');
+  const page = document.getElementById(id)?.classList.contains('page') ? id : 'gallery';
   document.querySelectorAll('.page').forEach((p) => p.classList.toggle('on', p.id === page));
   document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + page));
-  document.body.classList.remove('menu-open');
-  window.scrollTo(0, 0);
+  if (page === 'gallery' && arg) openDetail(arg); else window.scrollTo(0, 0);
 }
 addEventListener('hashchange', route);
-$('.mbar .menu').addEventListener('click', () => document.body.classList.toggle('menu-open'));
-$('.scrim').addEventListener('click', () => document.body.classList.remove('menu-open'));
 
 const aspect = (id) => B.find((a) => a.id === id);
-const approaches = () => aspect('craft_approach');
 const author = (s) => {
   const a = (s.author || '').split(' and ');
   const last = (x) => x.split(',')[0].trim();
   return a.length > 2 ? `${last(a[0])} et al.` : a.map(last).join(' and ');
 };
-const cite = (key) => { const s = S[key]; return s ? `${esc(author(s))} (${esc(s.year)})` : esc(key); };
+const sourceLine = (key) => { const s = S[key] || {}; return `${esc(author(s))}, <i>${esc(s.title)}</i> (${esc(s.year)})`; };
+const chips = (d) => `<div class="chips"><span class="chip approach">${cap(d.approach)}</span>${d.craft.map((c) => `<span class="chip craft">${cap(c)}</span>`).join('')}</div>`;
+const frame = (d, cls = 'frame') => `<div class="${cls}">${d.image ? `<img src="${d.image}" alt="${esc(d.film)}${d.year ? ` (${d.year})` : ''}" loading="lazy">` : `<span class="noframe">${esc(d.film)}</span>`}</div>`;
 
-// ---------- Overview ----------
-function overviewView() {
-  $('#overview-text').innerHTML =
-    `Generative AI lets creators produce video quickly, but directing it remains hard. Creators must decide what a scene should communicate and turn that intent into input a model can follow. ` +
-    `Filmmaking already holds this knowledge, scattered across manuals, film theory, film psychology, practitioner interviews, and film analysis. ` +
-    `From ${M.codebook_works} such sources we built a codebook of directing with ${M.aspects} aspects and ${M.codes} codes, and with the codebook we coded ` +
-    `<a href="#decisions">${M.decisions} directing decisions</a> that ${M.decision_works} of the sources analyse in specific film scenes. ` +
-    `Each decision records what was changed in the film and why, and is coded on <a href="#codebook">intent, approach, craft, effect, reach, and entry point</a>. ` +
-    `The data can be downloaded from <a href="#data">Data and Citation</a>.`;
+// ---------- Gallery ----------
+function introView() {
+  $('#intro-text').innerHTML = `Each card is a decision a director made in a specific film scene: what was changed, and why. ` +
+    `${M.decisions} decisions from ${M.decision_works} books, papers, interviews, and analysis videos, coded with a <a href="#space">design space for directing</a> ` +
+    `of ${M.aspects} aspects and ${M.codes} codes that we built from ${M.codebook_works} such sources.`;
 }
-
-// ---------- Decisions ----------
-function decisionsView() {
-  const el = $('#decisions-body');
-  const A = approaches();
-  const crafts = aspect('craft').codes.map((c) => c.id);
-  el.innerHTML = `<p>Each row is one decision a source analyses in a named film scene. Rows are grouped by approach, the strategy the decision follows. Select a row to see the decision, its effect, its codes, and the source.</p>
-    <div class="controls">
-      <label>Approach <select data-k="approach"><option value="">all</option>${A.codes.map((c) => `<option value="${c.id}">${cap(c.id)}</option>`).join('')}</select></label>
-      <label>Craft <select data-k="craft"><option value="">all</option>${crafts.map((c) => `<option value="${c}">${cap(c)}</option>`).join('')}</select></label>
-      <label>Search <input type="search" data-k="q" placeholder="film, scene, decision"></label>
-      <span class="count"></span>
-    </div>
-    <table class="booktabs decisions"><thead><tr><th>Film</th><th>Scene</th><th>Craft</th><th>Source</th></tr></thead><tbody></tbody></table>`;
-  const tbody = $('tbody', el);
-  const draw = () => {
-    const f = Object.fromEntries([...el.querySelectorAll('[data-k]')].map((x) => [x.dataset.k, x.value.trim().toLowerCase()]));
-    const rows = D.filter((d) => (!f.approach || d.approach === f.approach) && (!f.craft || d.craft.includes(f.craft)) &&
-      (!f.q || `${d.film} ${d.scene} ${d.decision} ${d.effect}`.toLowerCase().includes(f.q)));
-    $('.count', el).textContent = `${rows.length} of ${D.length} decisions`;
-    let html = '';
-    for (const c of A.codes) {
-      const rs = rows.filter((d) => d.approach === c.id);
-      if (!rs.length) continue;
-      html += `<tr class="cat"><td colspan="4">${cap(c.id)} <span class="plain">— ${esc(c.definition)} (${rs.length})</span></td></tr>`;
-      html += rs.map((d) => `<tr class="row" data-id="${d.id}"><td><i>${esc(d.film)}</i>${d.year ? ` (${d.year})` : ''}</td><td>${esc(d.scene)}</td><td>${list(d.craft)}</td><td>${cite(d.source)}</td></tr>`).join('');
-    }
-    tbody.innerHTML = html || '<tr><td colspan="4">No decision matches.</td></tr>';
-  };
-  el.addEventListener('input', draw);
-  tbody.addEventListener('click', (e) => {
-    const tr = e.target.closest('tr.row'); if (!tr) return;
-    const next = tr.nextElementSibling;
-    if (next?.classList.contains('detail')) { next.remove(); tr.classList.remove('open'); return; }
-    tr.classList.add('open');
-    tr.insertAdjacentHTML('afterend', `<tr class="detail"><td colspan="4">${detail(D.find((d) => d.id === tr.dataset.id))}</td></tr>`);
+function facetsView() {
+  const el = $('#facets');
+  el.innerHTML = FACETS.map((f) => {
+    const a = aspect(f.id);
+    const codes = a.codes.filter((c) => c.id !== 'unknown');
+    const counts = Object.fromEntries(codes.map((c) => [c.id, D.filter((d) => f.field(d).includes(c.id)).length]));
+    const max = Math.max(...Object.values(counts));
+    let group = null;
+    const rows = codes.map((c) => {
+      let g = '';
+      const gid = f.id === 'craft_approach' ? c.group : f.id === 'craft' ? c.group : null;
+      if (gid && gid !== group) {
+        group = gid;
+        g = `<div class="group">${esc(f.id === 'craft_approach' ? (a.counterparts.find((x) => x.id === gid) || {}).label : gid)}</div>`;
+      }
+      return `${g}<button type="button" data-f="${f.id}" data-c="${c.id}" title="${esc(c.definition)}" aria-pressed="false"><span class="lab">${cap(c.id)}</span><span class="bar" style="width:${Math.max(2, Math.round((54 * counts[c.id]) / max))}px"></span><span class="n">${counts[c.id]}</span></button>`;
+    }).join('');
+    return `<div class="facet ${f.cls}"><h4>${esc(a.name)}</h4>${rows}</div>`;
+  }).join('');
+  el.addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    const k = b.dataset.f, c = b.dataset.c;
+    sel[k] = sel[k] === c ? '' : c;
+    el.querySelectorAll(`button[data-f="${k}"]`).forEach((x) => { const on = x.dataset.c === sel[k]; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
+    drawGrid();
   });
-  draw();
+  $('#q').addEventListener('input', drawGrid);
+  $('#clear').addEventListener('click', () => {
+    Object.keys(sel).forEach((k) => (sel[k] = '')); $('#q').value = '';
+    el.querySelectorAll('button.on').forEach((x) => { x.classList.remove('on'); x.setAttribute('aria-pressed', false); });
+    drawGrid();
+  });
 }
-function detail(d) {
-  const s = S[d.source] || {};
-  return `<dl class="codes">
-    <dt>Decision</dt><dd>${esc(d.decision)}</dd>
-    <dt>Effect</dt><dd>${esc(d.effect)}</dd>
-    <dt>Intent</dt><dd>${list(d.intent)}</dd>
-    <dt>Approach</dt><dd>${cap(d.approach)}${d.also.length ? ` <span class="small">(also ${list(d.also)})</span>` : ''}</dd>
-    <dt>Craft</dt><dd>${list(d.craft)}${d.parameter.length ? ` <span class="small">— ${esc(d.parameter.join(', '))}${d.preset.length ? `; ${esc(d.preset.join(', '))}` : ''}</span>` : ''}</dd>
-    <dt>Effect type</dt><dd>${list(d.effect_type)}</dd>
-    <dt>Reach</dt><dd>${list(d.reach)}</dd>
-    <dt>Entry point</dt><dd>${list(d.entry_point)}</dd>
-    <dt>Source</dt><dd>${esc(author(s))}, <i>${esc(s.title)}</i> (${esc(s.year)})${d.location ? `, ${esc(d.location)}` : ''}</dd>
-  </dl>${d.quote ? `<blockquote>“${esc(d.quote)}”</blockquote>` : ''}`;
+function drawGrid() {
+  const q = $('#q').value.trim().toLowerCase();
+  const rows = D.filter((d) => FACETS.every((f) => !sel[f.id] || f.field(d).includes(sel[f.id])) &&
+    (!q || `${d.film} ${d.year} ${d.scene} ${d.decision} ${d.effect}`.toLowerCase().includes(q)));
+  $('#count').textContent = rows.length === D.length ? `${D.length} decisions` : `${rows.length} of ${D.length} decisions`;
+  $('#clear').hidden = !(q || Object.values(sel).some(Boolean));
+  $('#grid').innerHTML = rows.map((d) => `<button type="button" class="card" data-id="${d.id}">${frame(d)}<p class="why">${esc(d.decision)}</p><span class="film"><i>${esc(d.film)}</i>${d.year ? ` (${d.year})` : ''}</span>${chips(d)}</button>`).join('') ||
+    '<p class="muted">No decision matches these filters. Clear one to see more.</p>';
+}
+$('#grid').addEventListener('click', (e) => { const c = e.target.closest('.card'); if (c) location.hash = `gallery/${c.dataset.id}`; });
+
+// ---------- Detail ----------
+const dlg = $('#detail');
+function openDetail(id) {
+  const d = D.find((x) => x.id === id); if (!d) return;
+  const row = (k, v) => (v ? `<dt>${k}</dt><dd>${v}</dd>` : '');
+  const tag = (cls, xs) => [].concat(xs).filter((x) => x !== 'unknown').map((x) => `<span class="chip ${cls}">${cap(x)}</span>`).join(' ');
+  dlg.innerHTML = `<button type="button" class="close" aria-label="Close">×</button><div class="detail">
+    <div class="shot">${d.image ? `<img src="${d.image}" alt="${esc(d.film)}">` : '<span class="noframe">Frame not shown yet</span>'}</div>
+    <div class="info">
+      <h2><i>${esc(d.film)}</i>${d.year ? ` (${d.year})` : ''}</h2>
+      <p class="film">${esc(d.scene)}</p>
+      <dl>
+        ${row('Decision', esc(d.decision))}
+        ${row('Effect', esc(d.effect))}
+        ${row('Intent', tag('intent', d.intent))}
+        ${row('Approach', tag('approach', [d.approach, ...d.also]))}
+        ${row('Craft', `${tag('craft', d.craft)}${d.parameter.length ? `<div class="muted" style="font-size:14px;margin-top:3px">${esc(d.parameter.join(', '))}${d.preset.length ? `; ${esc(d.preset.join(', '))}` : ''}</div>` : ''}`)}
+        ${row('Effect type', tag('effect', d.effect_type))}
+        ${row('Reach', tag('reach', d.reach))}
+        ${row('Entry point', tag('entry', d.entry_point))}
+        ${row('Source', `${sourceLine(d.source)}${d.location ? `, ${esc(d.location)}` : ''}`)}
+      </dl>
+      ${d.quote ? `<blockquote>“${esc(d.quote)}”</blockquote>` : ''}
+      ${d.credit ? `<p class="credit">${esc(d.credit)} Reproduced for scholarly analysis.</p>` : ''}
+    </div></div>`;
+  if (!dlg.open) dlg.showModal();
+  $('.close', dlg).addEventListener('click', () => dlg.close());
+}
+dlg.addEventListener('close', () => { if (location.hash.startsWith('#gallery/')) history.replaceState(null, '', '#gallery'); });
+dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+
+// ---------- Design space ----------
+function spaceView() {
+  const A = aspect('craft_approach');
+  const ex = (id) => D.filter((d) => d.approach === id).sort((a, b) => (b.image ? 1 : 0) - (a.image ? 1 : 0)).slice(0, 3);
+  const n = (id) => D.filter((d) => d.approach === id).length;
+  let html = `<h1>Design space</h1><p>A directing decision is described along ${M.aspects} aspects. <b>Intent</b> is what the director wants, <b>approach</b> the strategy, <b>craft</b> what is operated on, and <b>effect</b> what the viewer experiences. <b>Reach</b> is how far the decision extends, and <b>entry point</b> where it began. The full definitions are in the <a href="#codebook">codebook</a>.</p>
+    <p>An approach relates one element of the film to a counterpart. The ${A.codes.length} approaches below are grouped by their counterpart and by the question that separates them, each with three decisions that follow it.</p>`;
+  for (const cp of A.counterparts) {
+    html += `<div class="counterpart"><h2>${esc(cp.label)}</h2><p>${esc(cap(cp.gloss))}.</p>`;
+    for (const dim of A.dimensions.filter((x) => x.group === cp.id)) {
+      html += `<div class="dim"><h4>${esc(dim.label)}: ${esc(dim.question)}</h4>`;
+      for (const c of A.codes.filter((x) => x.subgroup === dim.id)) {
+        html += `<div class="aprow"><div><div class="name">${cap(c.id)}</div><p>${esc(cap(c.definition))}.</p><p class="q">${esc(c.question)}</p><a class="more" href="#gallery" data-approach="${c.id}">All ${n(c.id)} decisions</a></div>
+          <div class="thumbs">${ex(c.id).map((d) => `<button type="button" data-id="${d.id}">${frame(d)}<i>${esc(d.film)}</i>${d.year ? ` (${d.year})` : ''}</button>`).join('')}</div></div>`;
+      }
+      html += '</div>';
+    }
+    html += '</div>';
+  }
+  const el = $('#space-body');
+  el.innerHTML = html;
+  el.addEventListener('click', (e) => {
+    const t = e.target.closest('button[data-id]'); if (t) { location.hash = `gallery/${t.dataset.id}`; return; }
+    const m = e.target.closest('a[data-approach]');
+    if (m) { e.preventDefault(); const b = $(`#facets button[data-f="craft_approach"][data-c="${m.dataset.approach}"]`); Object.keys(sel).forEach((k) => (sel[k] = '')); document.querySelectorAll('#facets button.on').forEach((x) => x.classList.remove('on')); b.click(); location.hash = 'gallery'; }
+  });
 }
 
 // ---------- Codebook ----------
 function codebookView() {
-  const el = $('#codebook-body');
-  const count = (a, id) => D.filter((d) => [].concat(a === 'craft_approach' ? [d.approach, ...d.also] : d[key(a)]).includes(id)).length;
-  const key = (a) => ({ intent_dimension: 'intent', effect_type: 'effect_type', craft: 'craft', reach: 'reach', entry_point: 'entry_point' }[a]);
-  let html = `<p>The codebook describes a directing decision along ${M.aspects} aspects. Each aspect asks one question, and its codes are the possible answers. The last column counts the decisions that carry each code; a decision can carry several.</p>`;
+  const facet = Object.fromEntries(FACETS.map((f) => [f.id, f]));
+  let html = `<h1>Codebook</h1><p>Each aspect asks one question about a decision, and its codes are the possible answers. A decision can carry several codes in one aspect. The last column counts the decisions that carry each code.</p>`;
   for (const a of B) {
-    html += `<h3>${esc(a.name)}: ${esc(a.question)}</h3><table class="booktabs codebook"><thead><tr><th style="width:150px">Code</th><th>Definition</th><th>Question</th><th class="n">Decisions</th></tr></thead><tbody>`;
+    html += `<h3>${esc(a.name)}: ${esc(a.question)}</h3><table><thead><tr><th style="width:150px">Code</th><th>Definition</th><th>Question</th><th class="n">Decisions</th></tr></thead><tbody>`;
     let group = null;
     for (const c of a.codes) {
-      const g = a.id === 'craft_approach' ? c.group : a.id === 'craft' ? c.group : null;
-      if (g && g !== group) {
-        group = g;
-        const label = a.id === 'craft_approach' ? (a.counterparts.find((x) => x.id === g) || {}).label : g;
-        html += `<tr class="cat"><td colspan="4">${esc(label)}</td></tr>`;
-      }
-      html += `<tr><td>${cap(c.id)}</td><td>${esc(c.definition)}</td><td>${esc(c.question)}</td><td class="n">${c.id === 'unknown' ? '' : count(a.id, c.id)}</td></tr>`;
+      const g = a.id === 'craft_approach' || a.id === 'craft' ? c.group : null;
+      if (g && g !== group) { group = g; html += `<tr class="cat"><td colspan="4">${esc(a.id === 'craft_approach' ? (a.counterparts.find((x) => x.id === g) || {}).label : g)}</td></tr>`; }
+      const n = c.id === 'unknown' ? '' : D.filter((d) => facet[a.id].field(d).includes(c.id)).length;
+      html += `<tr><td>${cap(c.id)}</td><td>${esc(c.definition)}</td><td>${esc(c.question)}</td><td class="n">${n}</td></tr>`;
     }
     html += '</tbody></table>';
   }
-  el.innerHTML = html;
+  $('#codebook-body').innerHTML = html;
 }
 
 // ---------- Sources ----------
 function sourcesView() {
-  const el = $('#sources-body');
   const works = {};
   for (const [k, s] of Object.entries(S)) (works[s.work] ||= []).push(k);
   const n = (k) => D.filter((d) => d.source === k).length;
-  const rows = Object.values(works).map((ks) => ks.map((k) => ({ k, s: S[k] })))
-    .sort((x, y) => author(x[0].s).localeCompare(author(y[0].s)));
-  el.innerHTML = `<p>The ${M.decision_works} works the ${M.decisions} decisions come from. Editions and collected essays of one work are listed together.</p>
-    <table class="booktabs"><thead><tr><th>Author</th><th>Title</th><th>Year</th><th>Type</th><th class="n">Decisions</th></tr></thead><tbody>${rows.map((w) => w.map(({ k, s }, i) =>
+  const rows = Object.values(works).map((ks) => ks.map((k) => ({ k, s: S[k] }))).sort((x, y) => author(x[0].s).localeCompare(author(y[0].s)));
+  $('#sources-body').innerHTML = `<h1>Sources</h1><p>The ${M.decision_works} works the ${M.decisions} decisions come from. Editions and collected essays of one work are listed together.</p>
+    <table><thead><tr><th>Author</th><th>Title</th><th>Year</th><th>Type</th><th class="n">Decisions</th></tr></thead><tbody>${rows.map((w) => w.map(({ k, s }, i) =>
       `<tr><td>${i ? '' : esc(author(s))}</td><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : `<i>${esc(s.title)}</i>`}</td><td>${esc(s.year)}</td><td>${cap(s.type)}</td><td class="n">${n(k)}</td></tr>`).join('')).join('')}</tbody></table>`;
 }
 
-// ---------- Data ----------
-function dataView() {
-  $('#data-body').innerHTML = `<p>All files are in the <a href="https://github.com/cinematic-decisions/cinematic-decisions.github.io/tree/main/data">data folder</a> of this site's repository.</p>
+// ---------- About and data ----------
+function aboutView() {
+  $('#about-body').innerHTML = `<h1>About and data</h1>
+    <p>Cinematic Decisions is the companion dataset of <i>Towards Cinematic-Driven Design: Operationalizing Film Directing Decisions</i>, by Hye-Young Jo (University of Colorado Boulder), David Ledo, Hilmar Koch, George Fitzmaurice, and Frederik Brudy (Autodesk Research).</p>
+    <h3>How it was made</h3>
+    <p>We built a design space for directing from ${M.codebook_works} sources across filmmaking manuals, film theory, film psychology, practitioner interviews, and film analysis, and wrote it down as a codebook of ${M.aspects} aspects and ${M.codes} codes. We then read the sources for decisions they analyse in a named film scene, keeping those that state both what was changed and why. Each of the ${M.decisions} decisions was coded with the codebook and checked by a second, independent coding pass.</p>
+    <h3>Download</h3>
     <ul>
       <li><a href="data/decisions.csv">decisions.csv</a> and <a href="data/decisions.json">decisions.json</a>: the ${M.decisions} decisions with their codes, source, location, and a short quote.</li>
       <li><a href="data/codebook.json">codebook.json</a>: the ${M.aspects} aspects and their codes.</li>
-      <li><a href="data/sources.json">sources.json</a>: the bibliographic data of the sources.</li>
+      <li><a href="data/sources.json">sources.json</a>: the sources the decisions come from.</li>
     </ul>
-    <p>Quotes are kept to one short sentence for reference; the location points to the full passage in the source.</p>
-    <p class="sub">Citation</p><p class="cite">The paper will be linked here once it is available.</p>`;
+    <h3>Film frames and quotes</h3>
+    <p>Film frames are reproduced for scholarly analysis of the directing decisions they show, and each names where it was taken from. They remain the property of their rights holders and are not covered by the license of the data. Only frames from the films are shown; figures and annotations made by the authors of the sources are not. Quotes are kept to one short sentence, with the location of the full passage.</p>
+    <h3>Citation</h3><p class="cite">The paper will be linked here once it is available.</p>`;
 }

@@ -4,41 +4,43 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cinematic Decisions</title>
-<meta name="description" content="A codebook of film directing decisions, and 177 directing decisions from film scenes coded with it.">
+<meta name="description" content="Directing decisions from film scenes, each with what was changed and why, coded with a design space for directing.">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="mbar"><button type="button" class="menu" aria-label="Sections" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><a class="brand" href="#overview">Cinematic Decisions</a></div>
-<div class="scrim"></div>
-<div class="layout">
-<nav class="side">
-  <a class="brand" href="#overview">Cinematic Decisions</a>
-  <p class="kind">Dataset and codebook</p>
-  <p class="byline">Hye-Young Jo, David Ledo, Hilmar Koch, George Fitzmaurice, Frederik Brudy</p>
-  <ul id="nav">
-    <li><a href="#overview">Overview</a></li>
-    <li><a href="#decisions">Decisions</a></li>
-    <li><a href="#codebook">Codebook</a></li>
-    <li><a href="#sources">Sources</a></li>
-    <li><a href="#data">Data and Citation</a></li>
-  </ul>
-</nav>
-<main class="paper">
-  <section id="overview" class="page">
-    <header>
-      <h1>Cinematic Decisions<br><span>Directing decisions from film scenes, coded with a design space for directing</span></h1>
-      <p class="author">Hye-Young Jo<sup>1,2</sup>, David Ledo<sup>2</sup>, Hilmar Koch<sup>2</sup>, George Fitzmaurice<sup>2</sup>, Frederik Brudy<sup>2</sup><br><span><sup>1</sup>University of Colorado Boulder&ensp;<sup>2</sup>Autodesk Research</span></p>
-      <p class="kind">Companion data for <i>Towards Cinematic-Driven Design: Operationalizing Film Directing Decisions</i></p>
-    </header>
-    <p class="abstract" id="overview-text"></p>
-  </section>
-  <section id="decisions" class="page"><h2>Decisions</h2><div id="decisions-body"></div></section>
-  <section id="codebook" class="page"><h2>Codebook</h2><div id="codebook-body"></div></section>
-  <section id="sources" class="page"><h2>Sources</h2><div id="sources-body"></div></section>
-  <section id="data" class="page"><h2>Data and Citation</h2><div id="data-body"></div></section>
-</main>
-</div>
+<header class="top">
+  <a class="brand" href="#gallery">Cinematic Decisions</a>
+  <nav id="nav">
+    <a href="#gallery">Gallery</a>
+    <a href="#space">Design space</a>
+    <a href="#codebook">Codebook</a>
+    <a href="#sources">Sources</a>
+    <a href="#about">About and data</a>
+  </nav>
+</header>
+
+<section id="gallery" class="page">
+  <div class="intro"><p id="intro-text"></p></div>
+  <div class="gallery">
+    <aside class="filters" aria-label="Filters">
+      <input type="search" id="q" placeholder="Film, scene, or decision" aria-label="Search">
+      <div id="facets"></div>
+      <button type="button" class="clear" id="clear" hidden>Clear filters</button>
+    </aside>
+    <div>
+      <p class="grid-head" id="count"></p>
+      <div class="grid" id="grid"></div>
+    </div>
+  </div>
+</section>
+
+<section id="space" class="page"><div class="wrap" id="space-body"></div></section>
+<section id="codebook" class="page"><div class="wrap" id="codebook-body"></div></section>
+<section id="sources" class="page"><div class="wrap" id="sources-body"></div></section>
+<section id="about" class="page"><div class="wrap" id="about-body"></div></section>
+
+<dialog id="detail" aria-label="Decision"></dialog>
 <script src="app.js"></script>
 </body>
 </html>
