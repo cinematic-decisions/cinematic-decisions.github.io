@@ -40,15 +40,16 @@ nav .progress { padding: 4px 14px 10px; color: var(--muted); font-size: 13px; }
 .kind { display: inline-block; margin-right: 8px; padding: 0 6px; border: 1px solid #a9b7c6; border-radius: 3px; font-size: 11.5px; color: var(--muted); }
 .samplenote { margin: 0 0 10px; padding: 6px 10px; background: #fde6f1; border-radius: 3px; font-size: 12.5px; }
 .case .sep { border-top: 1px solid var(--rule); padding-top: 10px; }
-.codes { overflow-y: auto; border-left: 1px solid var(--rule); padding: 16px 20px 40px; }
-.aspect { margin-bottom: 18px; }
-.aspect h3 { margin: 0; font-size: 13.5px; }
-.aspect .q { color: var(--muted); font-size: 12px; margin: 1px 0 7px; }
-.aspect .g { width: 100%; font-size: 11px; color: var(--muted); margin: 6px 0 0; }
-.chips { display: flex; flex-wrap: wrap; gap: 6px; }
-.chip { padding: 3px 9px; border: 1px solid var(--c); color: var(--c); background: #fff; border-radius: 3px; font-size: 12px; }
+.codes { overflow-y: auto; border-left: 1px solid var(--rule); padding: 12px 16px 24px; }
+.aspect { margin-bottom: 10px; }
+.aspect h3 { margin: 0; font-size: 13px; display: inline; }
+.aspect .q { color: var(--muted); font-size: 11.5px; margin: 0 0 4px; display: inline; padding-left: 6px; }
+.aspect .g { font-size: 10.5px; color: var(--muted); align-self: center; min-width: 54px; }
+.aspect .row { display: flex; flex-wrap: wrap; gap: 4px; width: 100%; }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.chip { padding: 2px 7px; border: 1px solid var(--c); color: var(--c); background: #fff; border-radius: 3px; font-size: 11.5px; }
 .chip.on { background: var(--c); color: #fff; }
-textarea { width: 100%; min-height: 60px; font: inherit; font-size: 12.5px; border: 1px solid #a9b7c6; border-radius: 3px; padding: 6px; }
+textarea { width: 100%; min-height: 40px; font: inherit; font-size: 12.5px; border: 1px solid #a9b7c6; border-radius: 3px; padding: 6px; }
 .nextrow { display: flex; justify-content: space-between; margin-top: 14px; }
 </style>
 </head>
@@ -100,12 +101,13 @@ function show() {
   const cur_ = ITEMS.find((x) => x.n === cur);
   const mine = cur_.sample || S.codes[cur] || {};
   document.getElementById('codes').innerHTML = ASPECTS.map((a) => {
-    let g = null;
-    const chips = a.codes.map((c) => {
-      let head = '';
-      if (c.group && c.group !== g && (a.id === 'craft_approach' || a.id === 'craft')) { g = c.group; head = `<span class="g">${esc(cap(g))}</span>`; }
-      return `${head}<button class="chip ${(mine[a.id] || []).includes(c.id) ? 'on' : ''}" data-a="${a.id}" data-c="${c.id}" title="${esc(c.def)}" style="--c:var(--${a.id})">${esc(cap(c.id))}</button>`;
-    }).join('');
+    const btn = (c) => `<button class="chip ${(mine[a.id] || []).includes(c.id) ? 'on' : ''}" data-a="${a.id}" data-c="${c.id}" title="${esc(c.def)}" style="--c:var(--${a.id})">${esc(cap(c.id))}</button>`;
+    const grouped = a.id === 'craft_approach' || a.id === 'craft';
+    let chips;
+    if (grouped) {
+      const groups = [...new Set(a.codes.map((c) => c.group))];
+      chips = groups.map((g) => `<div class="row"><span class="g">${esc(cap(g))}</span>${a.codes.filter((c) => c.group === g).map(btn).join('')}</div>`).join('');
+    } else chips = a.codes.map(btn).join('');
     return `<div class="aspect"><h3 style="color:var(--${a.id})">${esc(a.name)}</h3><p class="q">${esc(a.q)}</p><div class="chips">${chips}</div></div>`;
   }).join('') + `<div class="aspect"><h3>Notes</h3><textarea id="note" placeholder="Anything unclear about this decision">${esc(S.notes[cur] || '')}</textarea></div>`;
   document.querySelectorAll('.play').forEach((b) => b.onclick = () => {
