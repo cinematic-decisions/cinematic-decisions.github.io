@@ -109,7 +109,7 @@ function openDetail(id) {
         ${row('Effect type', tag('effect', d.effect_type))}
         ${row('Reach', tag('reach', d.reach))}
         ${row('Entry point', tag('entry', d.entry_point))}
-        ${row('Source', `${sourceLine(d.source)}${d.location ? `, ${esc(d.location)}` : ''}`)}
+        ${row('Source', `${S[d.source]?.category ? `<span class="kindtag">${kindLabel(S[d.source].category)}</span>` : ''}${sourceLine(d.source)}${d.location ? `, ${esc(d.location)}` : ''}`)}
       </dl>
       ${d.quote ? `<blockquote>“${esc(d.quote)}”</blockquote>` : ''}
       ${d.credit_html ? `<p class="credit">${d.credit_html} Reproduced for scholarly analysis.</p>` : ''}

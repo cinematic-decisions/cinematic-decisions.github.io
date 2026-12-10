@@ -124,3 +124,5 @@ td.n { text-align: right; font-variant-numeric: tabular-nums; width: 80px; }
 
 .dq { display: block; font-weight: 400; color: var(--muted); font-size: .9em; margin-top: 2px; }
 h3 .dq { font-family: var(--serif); font-size: 16px; }
+
+.kindtag { display: inline-block; margin-right: 8px; padding: 0 7px; border: 1px solid var(--rule); border-radius: 3px; font: 12.5px var(--sans); color: var(--muted); }
