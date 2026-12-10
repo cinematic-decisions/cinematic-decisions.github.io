@@ -64,7 +64,7 @@ function facetsView() {
         group = gid;
         g = `<div class="group">${esc(f.id === 'craft_approach' ? (a.counterparts.find((x) => x.id === gid) || {}).label : gid)}</div>`;
       }
-      return `${g}<button type="button" data-f="${f.id}" data-c="${c.id}" title="${esc(c.definition)}" aria-pressed="false"><span class="lab">${ic(ICON_SET[f.id] || '', c.id)}${cap(c.id)}</span><span class="bar" style="width:${Math.max(2, Math.round((54 * counts[c.id]) / max))}px"></span><span class="n">${counts[c.id]}</span></button>`;
+      return `${g}<button type="button" data-f="${f.id}" data-c="${c.id}" title="${esc(c.definition)}" aria-pressed="false"><span class="lab">${ic(ICON_SET[f.id] || '', c.id)}${cap(c.id)}</span><span class="bar" style="width:${Math.max(2, Math.round((40 * counts[c.id]) / max))}px"></span><span class="n">${counts[c.id]}</span></button>`;
     }).join('');
     return `<div class="facet ${f.cls}"><h4>${esc(a.name)}</h4>${rows}</div>`;
   }).join('');
