@@ -109,8 +109,8 @@ function show() {
     ${i.clips.length ? `<div class="plays">${i.clips.map((c, k) => `<button class="btn light play" data-v="${c.video}" data-s="${c.start}">▶ Play the scene${i.clips.length > 1 ? ` (clip ${k + 1})` : ''}</button><a href="https://youtu.be/${c.video}?t=${c.start}" target="_blank" rel="noopener">Open on YouTube at ${Math.floor(c.start / 60)}:${String(c.start % 60).padStart(2, '0')}</a>`).join('')}</div>` : ''}
     ${i.credit ? `<p class="credit">${esc(i.credit)}</p>` : '<p class="credit"></p>'}
     <h2>${esc(i.film)}${i.year ? ` (${i.year})` : ''}</h2>${i.note ? `<p class="filmnote">${esc(i.note)}</p>` : ''}
-    ${i.plot ? `<p class="plot">${esc(i.plot)} <span class="tmdb">(TMDB)</span></p>` : ''}
     <dl>
+      ${i.plot ? `<dt>Film</dt><dd>${esc(i.plot)} <span class="tmdb">(TMDB)</span></dd>` : ''}
       <dt>Source</dt><dd>${i.kind ? `<span class="kind">${ic('source', KIND_ICON[i.cat])}${esc(i.kind)}</span>` : ''}${esc(i.source)}${i.location ? `, ${esc(i.location)}` : ''}</dd>
       ${i.quote ? `<dt>Quote</dt><dd><blockquote>“${esc(i.quote)}”</blockquote>${i.srclink ? `<a class="srclink" href="${i.srclink.url}" target="_blank" rel="noopener">${esc(i.srclink.label)}</a>` : ''}</dd>` : ''}
       <dt class="sep">Scene</dt><dd class="sep">${esc(i.scene)}</dd>
