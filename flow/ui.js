@@ -470,6 +470,16 @@ function showScene(s, backTitle, backSub, backScenes) {
 	d.appendChild(h("p", "panel-id", "[D" + s.id + "]"));
 	d.appendChild(h("p", "panel-title", s.film.title + (s.film.year ? " (" + s.film.year + ")" : "")));
 	d.appendChild(h("p", "panel-sub", s.film.director || ""));
+	if (s.image) {
+		var fig = document.createElement("figure");
+		fig.className = "still";
+		var img = document.createElement("img");
+		img.src = s.image;
+		img.alt = s.film.title;
+		fig.appendChild(img);
+		if (s.credit) fig.appendChild(h("figcaption", "", s.credit));
+		d.appendChild(fig);
+	}
 	sourceBlock(d, s.source);
 	section(d, "excerpt", s.excerpt, "excerpt");
 	section(d, "scene description", explain(s));

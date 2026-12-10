@@ -47,12 +47,12 @@ p { margin: 0 0 12px; max-width: 74ch; }
 .facet.effect { color: var(--effect); } .facet.reach { color: var(--reach); } .facet.entry { color: var(--entry); }
 .facet h4 { color: inherit; }
 .clear { margin-top: 18px; border: 0; background: none; padding: 0; color: var(--link); cursor: pointer; font: 14px var(--sans); }
-.grid-head { display: flex; align-items: baseline; gap: 20px; padding: 22px 28px 0; font: 14px var(--sans); color: var(--muted); }
+.viewbar { display: flex; align-items: center; gap: 16px; height: 52px; padding: 0 28px; border-bottom: 1px solid var(--head); font: 14px var(--sans); color: var(--muted); }
 .views { display: inline-flex; border: 1px solid var(--rule); border-radius: 3px; overflow: hidden; }
 .views a { padding: 3px 14px; color: var(--ink); }
 .views a.on { background: var(--ink); color: #fff; text-decoration: none; }
 .views a:not(.on):hover { background: var(--panel); text-decoration: none; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 28px 22px; padding: 16px 28px 64px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 28px 22px; padding: 22px 28px 64px; }
 .card { display: block; border: 0; padding: 0; background: none; text-align: left; cursor: pointer; }
 .frame { aspect-ratio: 16 / 9; background: var(--panel); overflow: hidden; display: grid; place-items: center; }
 .frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -107,9 +107,16 @@ td.n { text-align: right; font-variant-numeric: tabular-nums; width: 80px; }
   .top { flex-wrap: wrap; gap: 6px 18px; padding: 10px 16px; }
   .gallery { grid-template-columns: minmax(0, 1fr); }
   .filters { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--head); padding: 16px; }
-  .grid, .grid-head, .intro { padding-left: 16px; padding-right: 16px; }
+  .grid, .viewbar { padding-left: 16px; padding-right: 16px; }
   .detail { grid-template-columns: minmax(0, 1fr); }
   .aprow { grid-template-columns: minmax(0, 1fr); }
   .wrap { padding: 24px 16px 48px; }
 }
 [id] { scroll-margin-top: 70px; }
+
+/* Footer */
+.foot { border-top: 1px solid var(--head); padding: 18px 28px 26px; font: 13px/1.5 var(--sans); color: var(--muted); }
+.foot p { margin: 0 0 6px; max-width: 110ch; }
+.foot p:last-child { display: flex; gap: 18px; }
+.gallery + .foot, .page + .foot { margin-top: 0; }
+.rights td:first-child { width: 34%; }

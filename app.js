@@ -18,7 +18,7 @@ const sel = {};
 
 Promise.all(['meta', 'decisions', 'codebook', 'sources', 'codebook_sources'].map((n) => fetch(`data/${n}.json`).then((r) => r.json()))).then(([m, d, b, s, cs]) => {
   M = m; D = d; B = b; S = s; CS = cs;
-  facetsView(); drawGrid(); spaceView(); codebookView(); sourcesView(); codebookSourcesView(); aboutView(); downloadView(); route();
+  facetsView(); drawGrid(); spaceView(); codebookView(); sourcesView(); codebookSourcesView(); aboutView(); downloadView(); copyrightView(); route();
 });
 
 function route() {
@@ -204,7 +204,7 @@ function aboutView() {
     <h3>How it was made</h3>
     <p>We built a design space for directing from ${M.codebook_works} sources across filmmaking manuals, film theory, film psychology, practitioner interviews, and film analysis, and wrote it down as a codebook of ${M.aspects} aspects and ${M.codes} codes. We then read the sources for decisions they analyse in a named film scene, keeping those that state both what was changed and why. Each of the ${M.decisions} decisions was coded with the codebook and checked by a second, independent coding pass.</p>
     <h3>Film frames and quotes</h3>
-    <p>Film frames are reproduced for scholarly analysis of the directing decisions they show, and each names where it was taken from. They remain the property of their rights holders and are not covered by the license of the data. Only frames from the films are shown. Figures and annotations made by the authors of the sources are not. Quotes are kept to one short sentence, with the location of the full passage.</p>
+    <p>Frames and quotes are reproduced for scholarly analysis. See <a href="#copyright">Copyright and fair use</a>.</p>
 `;
 }
 
@@ -219,4 +219,29 @@ function downloadView() {
     </ul>
     <p>The film frames are in the <a href="https://github.com/cinematic-decisions/cinematic-decisions.github.io/tree/main/assets/stills">assets/stills</a> folder of this site's repository. See <a href="#about">About</a> for how frames and quotes may be used.</p>
     <h3>Citation</h3><p class="cite">The paper will be linked here once it is available.</p>`;
+}
+
+// ---------- Copyright and fair use ----------
+function copyrightView() {
+  $('#copyright-body').innerHTML = `<h1>Copyright and fair use</h1>
+    <p>© 2026 Autodesk, Inc. All rights reserved, except where otherwise noted.</p>
+    <p>Third-party materials on this site, the film frames and the quoted passages from published works, remain the property of their respective copyright holders. They are presented for scholarly research, criticism, and analysis under the fair use provisions of Section 107 of the U.S. Copyright Act. No ownership of third-party materials is claimed, and they are not covered by the license of the project's data.</p>
+    <h3>Who holds what</h3>
+    <table class="rights"><thead><tr><th>Material</th><th>Rights</th></tr></thead><tbody>
+      <tr><td>The codebook (${M.aspects} aspects, ${M.codes} codes)</td><td>© 2026 Autodesk, Inc.</td></tr>
+      <tr><td>The ${M.decisions} decisions: their descriptions and codes</td><td>© 2026 Autodesk, Inc.</td></tr>
+      <tr><td>The website code</td><td>© 2026 Autodesk, Inc. A license will be stated here.</td></tr>
+      <tr><td>The license of the data</td><td>To be stated here.</td></tr>
+      <tr><td>Film frames</td><td>The copyright holders of each film</td></tr>
+      <tr><td>Quoted passages</td><td>The copyright holders of each quoted work</td></tr>
+    </tbody></table>
+    <h3>How frames and quotes are used</h3>
+    <ul>
+      <li>Each frame accompanies the analysis of one directing decision in that scene and names where it was taken from.</li>
+      <li>Only frames from the films are shown. Figures, diagrams, and annotations made by the authors of the sources are not reproduced. Where a frame carries our own marks, such as numbered tags or boxes, we added them for the analysis.</li>
+      <li>Frames are shown at a reduced size of at most 640 pixels wide, enough to see the decision.</li>
+      <li>Quotes are kept to one short sentence, with the location of the full passage in the source.</li>
+      <li>${D.length - D.filter((d) => d.image).length} decisions have no frame yet, because the images we had carried a source's own figure or a channel's marks, or were not frames of the film.</li>
+    </ul>
+    <p>If you hold rights to material shown here and want it changed or removed, <a href="mailto:hye-young.jo@colorado.edu">write to us</a>.</p>`;
 }
