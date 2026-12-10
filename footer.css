@@ -3,7 +3,7 @@
   padding: 7px 20px; background: rgba(255, 255, 255, .96); border-top: 1px solid #dde4ec;
   font: 12px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; color: #6e7f91; text-align: center; }
 .sitefoot a { color: #1341ad; text-decoration: none; } .sitefoot a:hover { text-decoration: underline; }
-.sitefoot p { margin: 0; }
+.sitefoot p { margin: 0 auto; max-width: none; }
 .sitefoot .links { display: inline-flex; gap: 14px; margin-left: 18px; }
 body { padding-bottom: 56px; }
 body.app { box-sizing: border-box; }
