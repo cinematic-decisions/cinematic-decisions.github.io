@@ -95,7 +95,8 @@ function openDetail(id) {
   const row = (k, v) => (v ? `<dt>${k}</dt><dd>${v}</dd>` : '');
   const tag = (cls, xs) => [].concat(xs).filter((x) => x !== 'unknown').map((x) => `<span class="chip ${cls}">${cap(x)}</span>`).join(' ');
   dlg.innerHTML = `<button type="button" class="close" aria-label="Close">×</button><div class="detail">
-    <div class="shot">${d.image ? `<img src="${d.image}" alt="${esc(d.film)}">` : '<span class="noframe">No frame yet</span>'}</div>
+    <div class="shotcol"><div class="shot">${d.image ? `<img src="${d.image}" alt="${esc(d.film)}">` : '<span class="noframe">No frame yet</span>'}</div>
+    ${(d.clips || []).length ? `<div class="plays">${d.clips.map((c, k) => `<button type="button" class="play" data-v="${c.video}" data-s="${c.start}">▶ Play the scene${d.clips.length > 1 ? ` (clip ${k + 1})` : ''}</button>`).join('')}</div>` : ''}</div>
     <div class="info">
       <h2><i>${esc(d.film)}</i>${d.year ? ` (${d.year})` : ''}</h2>
       <p class="film">${esc(d.scene)}</p>
@@ -113,10 +114,13 @@ function openDetail(id) {
       ${d.quote ? `<blockquote>“${esc(d.quote)}”</blockquote>` : ''}
       ${d.credit_html ? `<p class="credit">${d.credit_html} Reproduced for scholarly analysis.</p>` : ''}
     </div></div>`;
+  dlg.querySelectorAll('.play').forEach((b) => b.addEventListener('click', () => {
+    $('.shot', dlg).innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.v}?start=${b.dataset.s}&autoplay=1&rel=0" title="${esc(d.film)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  }));
   if (!dlg.open) dlg.showModal();
   $('.close', dlg).addEventListener('click', () => dlg.close());
 }
-dlg.addEventListener('close', () => { if (location.hash.startsWith('#decisions/')) history.replaceState(null, '', '#decisions'); });
+dlg.addEventListener('close', () => { dlg.querySelector('iframe')?.remove(); if (location.hash.startsWith('#decisions/')) history.replaceState(null, '', '#decisions'); });
 dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
 
 // ---------- Design space ----------

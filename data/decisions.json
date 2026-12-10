@@ -41,7 +41,13 @@
   "quote": "But then to that we added the notion that if he stepped out of frame long enough, after a certain amount of seconds the camera would pan over to try to find him, as though it were a delayed reaction—a […]",
   "image": "assets/stills/objectivity-01.jpg",
   "credit": "Frame from The Conversation (1974), from a YouTube clip at 1:00.",
-  "credit_html": "Frame from The Conversation (1974), from a <a href=\"https://youtu.be/o8-i7lA5gic?t=60\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:00."
+  "credit_html": "Frame from The Conversation (1974), from a <a href=\"https://youtu.be/o8-i7lA5gic?t=60\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:00.",
+  "clips": [
+   {
+    "video": "o8-i7lA5gic",
+    "start": 60
+   }
+  ]
  },
  {
   "id": "objectivity-02",
@@ -89,7 +95,8 @@
   "quote": "Most Holly wood directors would have handled this scene in shot/reverse shot, but Welles keeps all the implications of the action before us throughout. […]",
   "image": "assets/stills/objectivity-02.jpg",
   "credit": "Frame from Citizen Kane (1941), as reproduced in Bordwell et al. (2017), p. 334 (printed p. 315), fig. 8.31.",
-  "credit_html": "Frame from Citizen Kane (1941), as reproduced in Bordwell et al. (2017), p. 334 (printed p. 315), fig. 8.31."
+  "credit_html": "Frame from Citizen Kane (1941), as reproduced in Bordwell et al. (2017), p. 334 (printed p. 315), fig. 8.31.",
+  "clips": []
  },
  {
   "id": "objectivity-03",
@@ -136,7 +143,8 @@
   "quote": "there is a scene where the camera is static in the apartment, but the actors move from one room to another while the camera observes. […]",
   "image": "assets/stills/objectivity-03.jpg",
   "credit": "Frame from Manhattan (1979), as reproduced in Frost (2020), p. 271.",
-  "credit_html": "Frame from Manhattan (1979), as reproduced in Frost (2020), p. 271."
+  "credit_html": "Frame from Manhattan (1979), as reproduced in Frost (2020), p. 271.",
+  "clips": []
  },
  {
   "id": "objectivity-04",
@@ -174,7 +182,8 @@
   "quote": "It primarily uses long shots and extreme long shots so that, even though the film is about an extremely affecting situation, we rarely get a clear look at Yumiko's face and never quite enter her intimate emotional space. […]",
   "image": "assets/stills/objectivity-04.jpg",
   "credit": "Frame from Maborosi (Mabaroshi) (1995), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 212 (printed p. 189), fig. 13-10.",
-  "credit_html": "Frame from Maborosi (Mabaroshi) (1995), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 212 (printed p. 189), fig. 13-10."
+  "credit_html": "Frame from Maborosi (Mabaroshi) (1995), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 212 (printed p. 189), fig. 13-10.",
+  "clips": []
  },
  {
   "id": "objectivity-05",
@@ -212,7 +221,8 @@
   "quote": "The scene lasts for over two minutes and there is only one discrete cut. […]",
   "image": "assets/stills/objectivity-05.jpg",
   "credit": "Frame from Raging Bull (1980), as reproduced in Hurbis-Cherrier (2018), p. 539, fig. 21-12.",
-  "credit_html": "Frame from Raging Bull (1980), as reproduced in Hurbis-Cherrier (2018), p. 539, fig. 21-12."
+  "credit_html": "Frame from Raging Bull (1980), as reproduced in Hurbis-Cherrier (2018), p. 539, fig. 21-12.",
+  "clips": []
  },
  {
   "id": "objectivity-06",
@@ -255,7 +265,13 @@
   "quote": "Offscreen the pounding of horses’ hooves is cut short by the sharp crack of a bandit’s rifle shot, which fells one samurai. […]",
   "image": "assets/stills/objectivity-06.jpg",
   "credit": "Frame from Seven Samurai (1954), from a YouTube clip at 0:16.",
-  "credit_html": "Frame from Seven Samurai (1954), from a <a href=\"https://youtu.be/IYdRsdrkbMA?t=16\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:16."
+  "credit_html": "Frame from Seven Samurai (1954), from a <a href=\"https://youtu.be/IYdRsdrkbMA?t=16\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:16.",
+  "clips": [
+   {
+    "video": "IYdRsdrkbMA",
+    "start": 16
+   }
+  ]
  },
  {
   "id": "objectivity-07",
@@ -294,7 +310,13 @@
   "quote": "A subjective example is in The Silence of the Lambs where Hannibal Lecter is in a cell listening to Bach's Goldberg Variations reflecting his sophisticated yet serene state. […]",
   "image": "assets/stills/objectivity-07.jpg",
   "credit": "Frame from The Silence of the Lambs (1991), from a YouTube clip at 1:10.",
-  "credit_html": "Frame from The Silence of the Lambs (1991), from a <a href=\"https://youtu.be/B_ICI0U6NPM?t=70\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:10."
+  "credit_html": "Frame from The Silence of the Lambs (1991), from a <a href=\"https://youtu.be/B_ICI0U6NPM?t=70\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:10.",
+  "clips": [
+   {
+    "video": "B_ICI0U6NPM",
+    "start": 70
+   }
+  ]
  },
  {
   "id": "objectivity-08",
@@ -335,7 +357,8 @@
   "quote": "We’re not hearing her inner thoughts; we don’t have narration and I don’t use any music to say anything specific. […]",
   "image": "assets/stills/objectivity-08.jpg",
   "credit": "Frame from Anora (2024), as reproduced in Salisbury (2025), p. 8.",
-  "credit_html": "Frame from Anora (2024), as reproduced in Salisbury (2025), p. 8."
+  "credit_html": "Frame from Anora (2024), as reproduced in Salisbury (2025), p. 8.",
+  "clips": []
  },
  {
   "id": "objectivity-09",
@@ -375,7 +398,8 @@
   "quote": "In this scene from \"12 Years of Slave\", the static shot holds on Solomon's lynching. […]",
   "image": "assets/stills/objectivity-09.jpg",
   "credit": "Frames from 12 Years a Slave (2013), composed by the authors.",
-  "credit_html": "Frames from 12 Years a Slave (2013), composed by the authors."
+  "credit_html": "Frames from 12 Years a Slave (2013), composed by the authors.",
+  "clips": []
  },
  {
   "id": "objectivity-10",
@@ -415,7 +439,8 @@
   "quote": "Inside the apartment, a close-up of James Stewart's face slides into view; but since he is facing away from the window with his eyes closed in sleep, we understand that the camera's meandering look at the courtyard has been its […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "alternation-01",
@@ -458,7 +483,13 @@
   "quote": "As he moves right and disappears again, the camera tracks right as if to follow but seems to catch unintentionally the exchange between Christine and Saint-Aubin about her being drunk. […]",
   "image": "assets/stills/alternation-01.jpg",
   "credit": "Frame from The Rules of the Game (1939), from a YouTube clip at 65:19.",
-  "credit_html": "Frame from The Rules of the Game (1939), from a <a href=\"https://youtu.be/xL83GHBanCw?t=3919\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 65:19."
+  "credit_html": "Frame from The Rules of the Game (1939), from a <a href=\"https://youtu.be/xL83GHBanCw?t=3919\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 65:19.",
+  "clips": [
+   {
+    "video": "xL83GHBanCw",
+    "start": 3919
+   }
+  ]
  },
  {
   "id": "alternation-02",
@@ -502,7 +533,13 @@
   "quote": "The jousts are handled in a limited and repetitious way, with the sound of the bagpipe coming from offscreen, a cut to the piper, and then a shot or two of the joust itself. ... […]",
   "image": "assets/stills/alternation-02.jpg",
   "credit": "Frames from Lancelot du Lac (1974), from a YouTube clip at 43:20 to 44:20 (four frames, tournament scene).",
-  "credit_html": "Frames from Lancelot du Lac (1974), from a <a href=\"https://youtu.be/Por0JIWxa1E?t=2600\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 43:20 to 44:20 (four frames, tournament scene)."
+  "credit_html": "Frames from Lancelot du Lac (1974), from a <a href=\"https://youtu.be/Por0JIWxa1E?t=2600\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 43:20 to 44:20 (four frames, tournament scene).",
+  "clips": [
+   {
+    "video": "Por0JIWxa1E",
+    "start": 2600
+   }
+  ]
  },
  {
   "id": "alternation-03",
@@ -549,7 +586,8 @@
   "quote": "Given the two contrasting sections of the cue, one might expect that their alternation would fol¬ low the editing, which mixes shots of Doris Day waiting out¬ side the chapel with shots inside revealing the place where the kidnapped boy […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "alternation-04",
@@ -593,7 +631,8 @@
   "quote": "What is important here is the effect of suspension. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "alternation-05",
@@ -641,7 +680,8 @@
   "quote": "Additionally, this scene incorporates several shifts of narrative perspective, alternating between distortion-free shots of Roy (top left, bottom left), and heavily distorted subjective shots of the detectives addressing the camera as if it were Roy (top right, middle right). […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "alternation-06",
@@ -680,7 +720,8 @@
   "quote": "The repeated alternation of these shots builds up considerable expectations about what will happen when one of the men shoots off-screen. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "alternation-07",
@@ -722,7 +763,8 @@
   "quote": "Again she turns back and goes out left (fig. 9.43), toward the offscreen chair. […]",
   "image": "assets/stills/alternation-07.jpg",
   "credit": "Frames from Lady Windermere's Fan (1925), as reproduced in Bordwell (1985), p. 183, figs. 9.43 and 9.44.",
-  "credit_html": "Frames from Lady Windermere&#x27;s Fan (1925), as reproduced in Bordwell (1985), p. 183, figs. 9.43 and 9.44."
+  "credit_html": "Frames from Lady Windermere&#x27;s Fan (1925), as reproduced in Bordwell (1985), p. 183, figs. 9.43 and 9.44.",
+  "clips": []
  },
  {
   "id": "alternation-08",
@@ -765,7 +807,13 @@
   "quote": "I took a flammenwerfer that belched forth clouds of smoke. […]",
   "image": "assets/stills/alternation-08.jpg",
   "credit": "Frame from The End of St. Petersburg (1927), from a YouTube clip at 42:44.",
-  "credit_html": "Frame from The End of St. Petersburg (1927), from a <a href=\"https://youtu.be/n8yJ1bq35VI?t=2564\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 42:44."
+  "credit_html": "Frame from The End of St. Petersburg (1927), from a <a href=\"https://youtu.be/n8yJ1bq35VI?t=2564\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 42:44.",
+  "clips": [
+   {
+    "video": "n8yJ1bq35VI",
+    "start": 2564
+   }
+  ]
  },
  {
   "id": "alternation-09",
@@ -806,7 +854,13 @@
   "quote": "To this the writers add another crosscut, between the mass murders and Michael's renouncing of Satan as he stands as godfather to a child whose father he is about to kill. […]",
   "image": "assets/stills/alternation-09.jpg",
   "credit": "Frame from The Godfather (1972), from a YouTube clip at 0:30.",
-  "credit_html": "Frame from The Godfather (1972), from a <a href=\"https://youtu.be/bkoEALTHQwc?t=30\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:30."
+  "credit_html": "Frame from The Godfather (1972), from a <a href=\"https://youtu.be/bkoEALTHQwc?t=30\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:30.",
+  "clips": [
+   {
+    "video": "bkoEALTHQwc",
+    "start": 30
+   }
+  ]
  },
  {
   "id": "alternation-10",
@@ -845,7 +899,13 @@
   "quote": "If they had been filmed as a continuous scene, the words separating the peak moments of attention would tend to distract the audience, defeating the purpose of relaying to them important facts about the story.",
   "image": "assets/stills/alternation-10.jpg",
   "credit": "Frame from Doctor Zhivago (1965), from a YouTube clip at 3:20.",
-  "credit_html": "Frame from Doctor Zhivago (1965), from a <a href=\"https://youtu.be/T20-IdBC7jw?t=200\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 3:20."
+  "credit_html": "Frame from Doctor Zhivago (1965), from a <a href=\"https://youtu.be/T20-IdBC7jw?t=200\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 3:20.",
+  "clips": [
+   {
+    "video": "T20-IdBC7jw",
+    "start": 200
+   }
+  ]
  },
  {
   "id": "privilege-01",
@@ -889,7 +949,8 @@
   "quote": "Including Lolita's carefully placed photograph (even though slightly out of focus) and Humbert's precisely angled head (even though his face is not visible) make this average love-making shot connote something far more complex and sinister. […]",
   "image": "assets/stills/privilege-01.jpg",
   "credit": "Frame from Lolita (1962), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 200.",
-  "credit_html": "Frame from Lolita (1962), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 200."
+  "credit_html": "Frame from Lolita (1962), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 200.",
+  "clips": []
  },
  {
   "id": "privilege-02",
@@ -936,7 +997,8 @@
   "quote": "We expect that the bomb shown at the beginning will explode at some point, and we wait for that explosion through the long take. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "privilege-03",
@@ -975,7 +1037,8 @@
   "quote": "In one scene, a prisoner is digging in an escape tunnel and tugs a string signaling that he needs to be pulled out (5.170). […]",
   "image": "assets/stills/privilege-03.jpg",
   "credit": "Frame from Grand Illusion (1937), as reproduced in Bordwell et al. (2017), p. 223, fig. 5.171.",
-  "credit_html": "Frame from Grand Illusion (1937), as reproduced in Bordwell et al. (2017), p. 223, fig. 5.171."
+  "credit_html": "Frame from Grand Illusion (1937), as reproduced in Bordwell et al. (2017), p. 223, fig. 5.171.",
+  "clips": []
  },
  {
   "id": "privilege-04",
@@ -1017,7 +1080,8 @@
   "quote": "While this activity remains ambiguous, the large photograph of Chris that is on display confirms to us that Chris is in grave danger. […]",
   "image": "assets/stills/privilege-04.jpg",
   "credit": "Frame from Get Out (2017), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 137, fig. 8-1.",
-  "credit_html": "Frame from Get Out (2017), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 137, fig. 8-1."
+  "credit_html": "Frame from Get Out (2017), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 137, fig. 8-1.",
+  "clips": []
  },
  {
   "id": "privilege-05",
@@ -1062,7 +1126,8 @@
   "quote": "The scene violates one tacit stylistic assumption we have formed since the start—that we will be confined to what can be seen from Jeff’s window. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "privilege-06",
@@ -1111,7 +1176,8 @@
   "quote": "the camera rolls into an inverted shot that places a scepter with a supernatural gem that can control minds in the foreground; the clear implication at this point of the shot is that the Avengers' unusually contentious demeanor is being […]",
   "image": "assets/stills/privilege-06.jpg",
   "credit": "Frame from The Avengers (2012), as reproduced in Mercado (2022), p. 151.",
-  "credit_html": "Frame from The Avengers (2012), as reproduced in Mercado (2022), p. 151."
+  "credit_html": "Frame from The Avengers (2012), as reproduced in Mercado (2022), p. 151.",
+  "clips": []
  },
  {
   "id": "privilege-07",
@@ -1154,7 +1220,8 @@
   "quote": "In the opening scene of \"Inglourious Basterds\", Tarantino uses Hitchcock's theory of suspense. ... […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "privilege-08",
@@ -1191,7 +1258,8 @@
   "quote": "And dimmer in the hallway where Jamie leaves there, cowering. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "privilege-09",
@@ -1233,7 +1301,8 @@
   "quote": "the precise placement of focus on the deputy, who is simply making a phone call, effectively keeps Anton a mystery—though we can see enough of him to know he's maneuvering his handcuffs from behind his back to his front and […]",
   "image": "assets/stills/privilege-09.jpg",
   "credit": "Frame from No Country for Old Men (2007), as reproduced in Hurbis-Cherrier (2018), p. 270, fig. 10-14.",
-  "credit_html": "Frame from No Country for Old Men (2007), as reproduced in Hurbis-Cherrier (2018), p. 270, fig. 10-14."
+  "credit_html": "Frame from No Country for Old Men (2007), as reproduced in Hurbis-Cherrier (2018), p. 270, fig. 10-14.",
+  "clips": []
  },
  {
   "id": "privilege-10",
@@ -1276,7 +1345,8 @@
   "quote": "Charles is playing outside in the snow completely unaware of his fate. […]",
   "image": "assets/stills/privilege-10.jpg",
   "credit": "Frame from Citizen Kane (1941), as reproduced in Frost (2020), p. 109, fig. 18.",
-  "credit_html": "Frame from Citizen Kane (1941), as reproduced in Frost (2020), p. 109, fig. 18."
+  "credit_html": "Frame from Citizen Kane (1941), as reproduced in Frost (2020), p. 109, fig. 18.",
+  "clips": []
  },
  {
   "id": "distraction-01",
@@ -1319,7 +1389,8 @@
   "quote": "The owl flies out of shot eliciting a perceptual inquiry, \"Where is it going?\" Our attention covertly shifts off-screen right but given that our eyes cannot leave the screen they instead rebound and saccade to the screen center ... […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "distraction-02",
@@ -1369,7 +1440,8 @@
   "quote": "Mizoguchi has also divided our attention almost perversely. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "distraction-03",
@@ -1412,7 +1484,8 @@
   "quote": "Kao moves aside to reveal a second woman in the middle ground, stretched out drugged in the bed. […]",
   "image": "assets/stills/distraction-03.jpg",
   "credit": "Frames from Goodbye South, Goodbye (1996), as reproduced in Bordwell (2005), p. 251 (printed p. 235), figs. 5.113 to 5.116.",
-  "credit_html": "Frames from Goodbye South, Goodbye (1996), as reproduced in Bordwell (2005), p. 251 (printed p. 235), figs. 5.113 to 5.116."
+  "credit_html": "Frames from Goodbye South, Goodbye (1996), as reproduced in Bordwell (2005), p. 251 (printed p. 235), figs. 5.113 to 5.116.",
+  "clips": []
  },
  {
   "id": "distraction-04",
@@ -1463,7 +1536,13 @@
   "quote": "Cass, arriving during this break in attention, kneels down by his friend, placing himself between him and the spectator (long shot). […]",
   "image": "assets/stills/distraction-04.jpg",
   "credit": "Frame from Young Mr. Lincoln (1939), from a YouTube clip at 28:23.",
-  "credit_html": "Frame from Young Mr. Lincoln (1939), from a <a href=\"https://youtu.be/2udsbhnyub8?t=1703\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 28:23."
+  "credit_html": "Frame from Young Mr. Lincoln (1939), from a <a href=\"https://youtu.be/2udsbhnyub8?t=1703\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 28:23.",
+  "clips": [
+   {
+    "video": "2udsbhnyub8",
+    "start": 1703
+   }
+  ]
  },
  {
   "id": "distraction-05",
@@ -1509,7 +1588,8 @@
   "quote": "Here the political officer’s chatter provides an auditory continuity that distracts from the shot changes. […]",
   "image": "assets/stills/distraction-05.jpg",
   "credit": "Frame from The Hunt for Red October (1990), as reproduced in Bordwell et al. (2017), p. 293, fig. 7.22.",
-  "credit_html": "Frame from The Hunt for Red October (1990), as reproduced in Bordwell et al. (2017), p. 293, fig. 7.22."
+  "credit_html": "Frame from The Hunt for Red October (1990), as reproduced in Bordwell et al. (2017), p. 293, fig. 7.22.",
+  "clips": []
  },
  {
   "id": "distraction-06",
@@ -1554,7 +1634,8 @@
   "quote": "A thunderclap rings out, and a sustained note on a trumpet begins. […]",
   "image": "assets/stills/distraction-06.jpg",
   "credit": "Frame from Elevator to the Gallows (1958), as reproduced in Chion (2019), p. 58, fig. 2.1.",
-  "credit_html": "Frame from Elevator to the Gallows (1958), as reproduced in Chion (2019), p. 58, fig. 2.1."
+  "credit_html": "Frame from Elevator to the Gallows (1958), as reproduced in Chion (2019), p. 58, fig. 2.1.",
+  "clips": []
  },
  {
   "id": "distraction-07",
@@ -1594,7 +1675,13 @@
   "quote": "Here we might conclude that Ozu is in fact blocking our complete concentration on Noriko in order to prevent our taking this as the emotional climax of the film; indeed, he avoids such cutaways during the packing scene, when we […]",
   "image": "assets/stills/distraction-07.jpg",
   "credit": "Frames from Late Spring (1949), from a YouTube clip at 2:08 and 2:18.",
-  "credit_html": "Frames from Late Spring (1949), from a <a href=\"https://youtu.be/zUdxXzBgZYg?t=128\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:08 and 2:18."
+  "credit_html": "Frames from Late Spring (1949), from a <a href=\"https://youtu.be/zUdxXzBgZYg?t=128\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:08 and 2:18.",
+  "clips": [
+   {
+    "video": "zUdxXzBgZYg",
+    "start": 128
+   }
+  ]
  },
  {
   "id": "distraction-08",
@@ -1633,7 +1720,8 @@
   "quote": "We momentarily lose sight of Grace Kelly and her errand, so it comes as a shock when then we see the suspected killer coming to his flat. […]",
   "image": "assets/stills/distraction-08.jpg",
   "credit": "Frames from Rear Window (1954), composed by the authors.",
-  "credit_html": "Frames from Rear Window (1954), composed by the authors."
+  "credit_html": "Frames from Rear Window (1954), composed by the authors.",
+  "clips": []
  },
  {
   "id": "distraction-09",
@@ -1675,7 +1763,8 @@
   "quote": "In this tour de force one-shot sequence, the camera moves fluidly across the car from front to rear and left to right, easily placing itself between the characters.",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "distraction-10",
@@ -1719,7 +1808,8 @@
   "quote": "The bed was moved, the camera placed where the bed was, and the cutout held above the camera to position it in the foreground of the shot. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "foreshadowing-01",
@@ -1763,7 +1853,8 @@
   "quote": "Towards the end of the film, when Maria meets her demise because of a cigarette, the audience can finally understand that this extreme close-up was actually foreshadowing their fatalistic importance in the story, adding an element of inevitability to the […]",
   "image": "assets/stills/foreshadowing-01.jpg",
   "credit": "Frame from The Marriage of Maria Braun (1979), as reproduced in Mercado (2022), p. 59.",
-  "credit_html": "Frame from The Marriage of Maria Braun (1979), as reproduced in Mercado (2022), p. 59."
+  "credit_html": "Frame from The Marriage of Maria Braun (1979), as reproduced in Mercado (2022), p. 59.",
+  "clips": []
  },
  {
   "id": "foreshadowing-02",
@@ -1803,7 +1894,8 @@
   "quote": "The brutal scene is foreshadowed earlier in the film in a shadow play. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "foreshadowing-03",
@@ -1848,7 +1940,8 @@
   "quote": "At first we see only the clean linear lines of the track. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "foreshadowing-04",
@@ -1889,7 +1982,13 @@
   "quote": "There she finds an old beggar man who suddenly shape-shifts into the terrifying ten-headed green demon Ravana who imprisons her in a green tower covered with spikes. […]",
   "image": "assets/stills/foreshadowing-04.jpg",
   "credit": "Frame from A Little Princess (1995), from a YouTube clip at 2:15.",
-  "credit_html": "Frame from A Little Princess (1995), from a <a href=\"https://youtu.be/X4rUx4Rj1a8?t=135\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:15."
+  "credit_html": "Frame from A Little Princess (1995), from a <a href=\"https://youtu.be/X4rUx4Rj1a8?t=135\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:15.",
+  "clips": [
+   {
+    "video": "X4rUx4Rj1a8",
+    "start": 135
+   }
+  ]
  },
  {
   "id": "foreshadowing-05",
@@ -1928,7 +2027,13 @@
   "quote": "The spectator experiences a vague anxiety about what is going to happen: we will discover that all the man wanted was Cabiria’s money and that he was planning to push her over the cliff to her death. […]",
   "image": "assets/stills/foreshadowing-05.jpg",
   "credit": "Frame from Nights of Cabiria (1957), from a YouTube clip at 0:20.",
-  "credit_html": "Frame from Nights of Cabiria (1957), from a <a href=\"https://youtu.be/vTPbZ8wZjiM?t=20\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:20."
+  "credit_html": "Frame from Nights of Cabiria (1957), from a <a href=\"https://youtu.be/vTPbZ8wZjiM?t=20\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:20.",
+  "clips": [
+   {
+    "video": "vTPbZ8wZjiM",
+    "start": 20
+   }
+  ]
  },
  {
   "id": "foreshadowing-06",
@@ -1969,7 +2074,8 @@
   "quote": "The guitar and harmonica sounds seem an odd choice to accompany shots of New York City. […]",
   "image": "assets/stills/foreshadowing-06.jpg",
   "credit": "Frame from Breakfast at Tiffany's (1961), as reproduced in Bordwell et al. (2017), p. 298, fig. 7.29.",
-  "credit_html": "Frame from Breakfast at Tiffany&#x27;s (1961), as reproduced in Bordwell et al. (2017), p. 298, fig. 7.29."
+  "credit_html": "Frame from Breakfast at Tiffany&#x27;s (1961), as reproduced in Bordwell et al. (2017), p. 298, fig. 7.29.",
+  "clips": []
  },
  {
   "id": "foreshadowing-07",
@@ -2010,7 +2116,8 @@
   "quote": "In a previous scene Gondry has emphasized this by showing Jerry accidentally knocking some of the very same videos he will eventually erase off of their display shelves as he horses around the store with some kids. […]",
   "image": "assets/stills/foreshadowing-07.jpg",
   "credit": "Frame from Be Kind Rewind (2008), as reproduced in Shimamura (2013), p. 273, fig. 13.2 (panel A).",
-  "credit_html": "Frame from Be Kind Rewind (2008), as reproduced in Shimamura (2013), p. 273, fig. 13.2 (panel A)."
+  "credit_html": "Frame from Be Kind Rewind (2008), as reproduced in Shimamura (2013), p. 273, fig. 13.2 (panel A).",
+  "clips": []
  },
  {
   "id": "foreshadowing-08",
@@ -2050,7 +2157,8 @@
   "quote": "Here, in this scene, look at how there is this rack of knives hanging in the background over the boy’s head. . . . […]",
   "image": "assets/stills/foreshadowing-08.jpg",
   "credit": "Frames from The Shining (1980), composed by the authors.",
-  "credit_html": "Frames from The Shining (1980), composed by the authors."
+  "credit_html": "Frames from The Shining (1980), composed by the authors.",
+  "clips": []
  },
  {
   "id": "foreshadowing-09",
@@ -2091,7 +2199,8 @@
   "quote": "while the tilt move seems merely a utilitarian and narratively inconsequential choice at this stage, it gains tremendous relevance and poignancy later in the story, when a character jumps to his death from the top of the tower after a […]",
   "image": "assets/stills/foreshadowing-09.jpg",
   "credit": "Frame from In Bruges (2008), as reproduced in Mercado (2022), p. 189.",
-  "credit_html": "Frame from In Bruges (2008), as reproduced in Mercado (2022), p. 189."
+  "credit_html": "Frame from In Bruges (2008), as reproduced in Mercado (2022), p. 189.",
+  "clips": []
  },
  {
   "id": "foreshadowing-10",
@@ -2135,7 +2244,13 @@
   "quote": "As he plays, the camera dissolves to a soft, dream-like image of a unicorn galloping slowly in a circular path through a warm, misty woods. […]",
   "image": "assets/stills/foreshadowing-10.jpg",
   "credit": "Frame from Blade Runner (1982), from a YouTube clip at 0:47.",
-  "credit_html": "Frame from Blade Runner (1982), from a <a href=\"https://youtu.be/7mD12gDX9U4?t=47\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:47."
+  "credit_html": "Frame from Blade Runner (1982), from a <a href=\"https://youtu.be/7mD12gDX9U4?t=47\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:47.",
+  "clips": [
+   {
+    "video": "7mD12gDX9U4",
+    "start": 47
+   }
+  ]
  },
  {
   "id": "repetition-01",
@@ -2179,7 +2294,8 @@
   "quote": "The audience hears ominous music (the shark’s theme song), a slow moving underwater camera looks for victims (the shark’s-eye view), and the shark devours an innocent swimmer (the shark is a killer). [...] The audience completely associates the music and […]",
   "image": "assets/stills/repetition-01.jpg",
   "credit": "Frames from Jaws (1975), composed by the authors.",
-  "credit_html": "Frames from Jaws (1975), composed by the authors."
+  "credit_html": "Frames from Jaws (1975), composed by the authors.",
+  "clips": []
  },
  {
   "id": "repetition-02",
@@ -2216,7 +2332,8 @@
   "quote": "Afterwards, he regains consciousness on a snowy mountain, shown in a virtually identical composition as before (z). […]",
   "image": "assets/stills/repetition-02.jpg",
   "credit": "Frames from Oldboy (2003), as reproduced in Mercado (2022), p. 31 (printed p. 16), figs. y and z.",
-  "credit_html": "Frames from Oldboy (2003), as reproduced in Mercado (2022), p. 31 (printed p. 16), figs. y and z."
+  "credit_html": "Frames from Oldboy (2003), as reproduced in Mercado (2022), p. 31 (printed p. 16), figs. y and z.",
+  "clips": []
  },
  {
   "id": "repetition-03",
@@ -2252,7 +2369,13 @@
   "quote": "Then somewhere along the line I got the idea of using repetition, of exposing new levels of information not through exposition but by repetition. […]",
   "image": "assets/stills/repetition-03.jpg",
   "credit": "Frame from The Conversation (1974), from a YouTube clip at 1:50.",
-  "credit_html": "Frame from The Conversation (1974), from a <a href=\"https://youtu.be/mlBXlDh3dCg?t=110\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:50."
+  "credit_html": "Frame from The Conversation (1974), from a <a href=\"https://youtu.be/mlBXlDh3dCg?t=110\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:50.",
+  "clips": [
+   {
+    "video": "mlBXlDh3dCg",
+    "start": 110
+   }
+  ]
  },
  {
   "id": "repetition-04",
@@ -2289,7 +2412,13 @@
   "quote": "“The first time,” says Alan Bergman, “you hear it as a proposal of marriage, a real love song. […]",
   "image": "assets/stills/repetition-04.jpg",
   "credit": "Frame from The Happy Ending (1969), from a YouTube clip at 3:00.",
-  "credit_html": "Frame from The Happy Ending (1969), from a <a href=\"https://youtu.be/AyKwJEQrVts?t=180\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 3:00."
+  "credit_html": "Frame from The Happy Ending (1969), from a <a href=\"https://youtu.be/AyKwJEQrVts?t=180\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 3:00.",
+  "clips": [
+   {
+    "video": "AyKwJEQrVts",
+    "start": 180
+   }
+  ]
  },
  {
   "id": "repetition-05",
@@ -2328,7 +2457,13 @@
   "quote": "Later, during sound editorial, we decided to factor the sound into the sequence where Christine backs into her stall and turns off. […]",
   "image": "assets/stills/repetition-05.jpg",
   "credit": "Frame from Christine (1983), from a YouTube clip at 0:55.",
-  "credit_html": "Frame from Christine (1983), from a <a href=\"https://youtu.be/NIfqdLCTDQA?t=55\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:55."
+  "credit_html": "Frame from Christine (1983), from a <a href=\"https://youtu.be/NIfqdLCTDQA?t=55\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:55.",
+  "clips": [
+   {
+    "video": "NIfqdLCTDQA",
+    "start": 55
+   }
+  ]
  },
  {
   "id": "repetition-06",
@@ -2368,7 +2503,8 @@
   "quote": "Another director would vary our views of this locale far more. […]",
   "image": "assets/stills/repetition-06.jpg",
   "credit": "Frames from Pickpocket (1959), as reproduced in Bordwell (1985), pp. 320-321 (printed pp. 302-303), figs. 12.36 to 12.41.",
-  "credit_html": "Frames from Pickpocket (1959), as reproduced in Bordwell (1985), pp. 320-321 (printed pp. 302-303), figs. 12.36 to 12.41."
+  "credit_html": "Frames from Pickpocket (1959), as reproduced in Bordwell (1985), pp. 320-321 (printed pp. 302-303), figs. 12.36 to 12.41.",
+  "clips": []
  },
  {
   "id": "repetition-07",
@@ -2406,7 +2542,13 @@
   "quote": "Bergman strides across the lobby, and as he passes through the revolving door, his movement glides into extreme slow motion. […]",
   "image": "assets/stills/repetition-07.jpg",
   "credit": "Frame from The Insider (1999), from a YouTube clip at 1:20.",
-  "credit_html": "Frame from The Insider (1999), from a <a href=\"https://youtu.be/XtTwh06RE6A?t=80\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:20."
+  "credit_html": "Frame from The Insider (1999), from a <a href=\"https://youtu.be/XtTwh06RE6A?t=80\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:20.",
+  "clips": [
+   {
+    "video": "XtTwh06RE6A",
+    "start": 80
+   }
+  ]
  },
  {
   "id": "repetition-08",
@@ -2448,7 +2590,8 @@
   "quote": "The first time Jules uses the controller to play a video game (with intense concentration and distraction) is when he's on the phone with his mother, \"Hey Mom, did you send the rent?\" It's a great detail that shows him […]",
   "image": "assets/stills/repetition-08.jpg",
   "credit": "Frame from This is It, as reproduced in Hurbis-Cherrier (2018), p. 175.",
-  "credit_html": "Frame from This is It, as reproduced in Hurbis-Cherrier (2018), p. 175."
+  "credit_html": "Frame from This is It, as reproduced in Hurbis-Cherrier (2018), p. 175.",
+  "clips": []
  },
  {
   "id": "repetition-09",
@@ -2488,7 +2631,8 @@
   "quote": "An early scene finds Dr. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "repetition-10",
@@ -2530,7 +2674,13 @@
   "quote": "The connection between this event and the funeral event is not explained, nor are we given any clues. […]",
   "image": "assets/stills/repetition-10.jpg",
   "credit": "Frame from Super 8 (2011), from a YouTube clip at 2:56.",
-  "credit_html": "Frame from Super 8 (2011), from a <a href=\"https://youtu.be/weURJTwh-Ak?t=176\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:56."
+  "credit_html": "Frame from Super 8 (2011), from a <a href=\"https://youtu.be/weURJTwh-Ak?t=176\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:56.",
+  "clips": [
+   {
+    "video": "weURJTwh-Ak",
+    "start": 176
+   }
+  ]
  },
  {
   "id": "concealment-01",
@@ -2574,7 +2724,13 @@
   "quote": "We do not see the photograph she is looking at, only her reaction, but the sound track leaves no doubt as to the gruesomeness of the image and the savagery of Lecter’s actions. ... his voice is recorded oppressively close […]",
   "image": "assets/stills/concealment-01.jpg",
   "credit": "Frame from The Silence of the Lambs (1991), from a YouTube clip at 0:10.",
-  "credit_html": "Frame from The Silence of the Lambs (1991), from a <a href=\"https://youtu.be/WB8NIVqCjio?t=10\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:10."
+  "credit_html": "Frame from The Silence of the Lambs (1991), from a <a href=\"https://youtu.be/WB8NIVqCjio?t=10\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:10.",
+  "clips": [
+   {
+    "video": "WB8NIVqCjio",
+    "start": 10
+   }
+  ]
  },
  {
   "id": "concealment-02",
@@ -2619,7 +2775,8 @@
   "quote": "This image not only subverts the audience’s expectations for this type of shot and moment in the story by not revealing John Doe’s features, but also does it in a way that imbues him with an aura of mystery and […]",
   "image": "assets/stills/concealment-02.jpg",
   "credit": "Frames from Se7en (1995), composed by the authors.",
-  "credit_html": "Frames from Se7en (1995), composed by the authors."
+  "credit_html": "Frames from Se7en (1995), composed by the authors.",
+  "clips": []
  },
  {
   "id": "concealment-03",
@@ -2660,7 +2817,13 @@
   "quote": "Now, however, the low-angle shot of Charfie reading does not reveal the newspaper article that he sees. […]",
   "image": "assets/stills/concealment-03.jpg",
   "credit": "Frame from Shadow of a Doubt (1943), from a YouTube clip at 30:17.",
-  "credit_html": "Frame from Shadow of a Doubt (1943), from a <a href=\"https://youtu.be/aQ7gxNkgOXI?t=1817\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 30:17."
+  "credit_html": "Frame from Shadow of a Doubt (1943), from a <a href=\"https://youtu.be/aQ7gxNkgOXI?t=1817\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 30:17.",
+  "clips": [
+   {
+    "video": "aQ7gxNkgOXI",
+    "start": 1817
+   }
+  ]
  },
  {
   "id": "concealment-04",
@@ -2703,7 +2866,13 @@
   "quote": "And he began to move the camera to the left. […]",
   "image": "assets/stills/concealment-04.jpg",
   "credit": "Frame from Rosemary's Baby (1968), from a YouTube clip at 0:33.",
-  "credit_html": "Frame from Rosemary&#x27;s Baby (1968), from a <a href=\"https://youtu.be/pXaM9sMNs1k?t=33\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:33."
+  "credit_html": "Frame from Rosemary&#x27;s Baby (1968), from a <a href=\"https://youtu.be/pXaM9sMNs1k?t=33\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:33.",
+  "clips": [
+   {
+    "video": "pXaM9sMNs1k",
+    "start": 33
+   }
+  ]
  },
  {
   "id": "concealment-05",
@@ -2744,7 +2913,8 @@
   "quote": "As she searches for her son amid a panicked crowd and police cars, she is stopped cold at the sight of something. […]",
   "image": "assets/stills/concealment-05.jpg",
   "credit": "Frame from We Need to Talk about Kevin (2011), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 205 (printed p. 182), fig. 13-2.",
-  "credit_html": "Frame from We Need to Talk about Kevin (2011), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 205 (printed p. 182), fig. 13-2."
+  "credit_html": "Frame from We Need to Talk about Kevin (2011), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 205 (printed p. 182), fig. 13-2.",
+  "clips": []
  },
  {
   "id": "concealment-06",
@@ -2785,7 +2955,13 @@
   "quote": "One part of a figure may be visible while the rest is hidden in darkness. […]",
   "image": "assets/stills/concealment-06.jpg",
   "credit": "Frame from The Third Man (1949), from a YouTube clip at 0:05.",
-  "credit_html": "Frame from The Third Man (1949), from a <a href=\"https://youtu.be/jeJVNQ4ngfo?t=5\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:05."
+  "credit_html": "Frame from The Third Man (1949), from a <a href=\"https://youtu.be/jeJVNQ4ngfo?t=5\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:05.",
+  "clips": [
+   {
+    "video": "jeJVNQ4ngfo",
+    "start": 5
+   }
+  ]
  },
  {
   "id": "concealment-07",
@@ -2831,7 +3007,13 @@
   "quote": "Jurassic Park might be the most famous example. […]",
   "image": "assets/stills/concealment-07.jpg",
   "credit": "Frame from Jurassic Park, from a YouTube clip at 0:16.",
-  "credit_html": "Frame from Jurassic Park, from a <a href=\"https://youtu.be/E8WaFvwtphY?t=16\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:16."
+  "credit_html": "Frame from Jurassic Park, from a <a href=\"https://youtu.be/E8WaFvwtphY?t=16\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:16.",
+  "clips": [
+   {
+    "video": "E8WaFvwtphY",
+    "start": 16
+   }
+  ]
  },
  {
   "id": "concealment-08",
@@ -2875,7 +3057,8 @@
   "quote": "The director is clearly exploiting and subverting what a close-up is supposed to do, by purposely concealing facial features that would let audiences read this subject’s behavioral and emotional cues. […]",
   "image": "assets/stills/concealment-08.jpg",
   "credit": "Frame from Pulp Fiction (1994), as reproduced in Mercado (2022), p. 68.",
-  "credit_html": "Frame from Pulp Fiction (1994), as reproduced in Mercado (2022), p. 68."
+  "credit_html": "Frame from Pulp Fiction (1994), as reproduced in Mercado (2022), p. 68.",
+  "clips": []
  },
  {
   "id": "concealment-09",
@@ -2916,7 +3099,8 @@
   "quote": "Kiarostami created a staticky sound effect as if there was a bad microphone connection, which allowed him to simply cut the sound intermittently whenever he chose. […]",
   "image": "assets/stills/concealment-09.jpg",
   "credit": "Frame from Close Up (1990), as reproduced in Hurbis-Cherrier (2018), p. 532, fig. 21-4.",
-  "credit_html": "Frame from Close Up (1990), as reproduced in Hurbis-Cherrier (2018), p. 532, fig. 21-4."
+  "credit_html": "Frame from Close Up (1990), as reproduced in Hurbis-Cherrier (2018), p. 532, fig. 21-4.",
+  "clips": []
  },
  {
   "id": "concealment-10",
@@ -2965,7 +3149,8 @@
   "quote": "After a mild squeaking of the door, we see Johan’s face in closeup, as the boy moves silently toward what he sees and what seems to be the source of the sound heard. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "release-01",
@@ -3007,7 +3192,8 @@
   "quote": "By substracting two frames progressively the editor, George Tomasini, created a mounting crescendo leading to the explosion. […]",
   "image": "assets/stills/release-01.jpg",
   "credit": "Frames from The Birds (1963), composed by the authors.",
-  "credit_html": "Frames from The Birds (1963), composed by the authors."
+  "credit_html": "Frames from The Birds (1963), composed by the authors.",
+  "clips": []
  },
  {
   "id": "release-02",
@@ -3051,7 +3237,13 @@
   "quote": "Mrs. […]",
   "image": "assets/stills/release-02.jpg",
   "credit": "Frame from The Graduate (1967), from a YouTube clip at 1:45.",
-  "credit_html": "Frame from The Graduate (1967), from a <a href=\"https://youtu.be/3b0QFSZfkkg?t=105\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:45."
+  "credit_html": "Frame from The Graduate (1967), from a <a href=\"https://youtu.be/3b0QFSZfkkg?t=105\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:45.",
+  "clips": [
+   {
+    "video": "3b0QFSZfkkg",
+    "start": 105
+   }
+  ]
  },
  {
   "id": "release-03",
@@ -3092,7 +3284,8 @@
   "quote": "It begins with the TAPPING of the dance and then, at the end, we hear the couple's HEAVY BREATHING, and finally we hear the director call \"CUT\" and the producer exclaim, \"PERFECT!\" ( Figure 22-5 bottom ). […]",
   "image": "assets/stills/release-03.jpg",
   "credit": "Frame from The Artist (2011), as reproduced in Hurbis-Cherrier (2018), p. 561, fig. 22-5 (lower panel).",
-  "credit_html": "Frame from The Artist (2011), as reproduced in Hurbis-Cherrier (2018), p. 561, fig. 22-5 (lower panel)."
+  "credit_html": "Frame from The Artist (2011), as reproduced in Hurbis-Cherrier (2018), p. 561, fig. 22-5 (lower panel).",
+  "clips": []
  },
  {
   "id": "release-04",
@@ -3137,7 +3330,13 @@
   "quote": "The composer—Shaporin—and I decided to follow another road. […]",
   "image": "assets/stills/release-04.jpg",
   "credit": "Frame from Deserter (1933), from a YouTube clip at 101:40.",
-  "credit_html": "Frame from Deserter (1933), from a <a href=\"https://youtu.be/oS0mMuPY-48?t=6100\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 101:40."
+  "credit_html": "Frame from Deserter (1933), from a <a href=\"https://youtu.be/oS0mMuPY-48?t=6100\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 101:40.",
+  "clips": [
+   {
+    "video": "oS0mMuPY-48",
+    "start": 6100
+   }
+  ]
  },
  {
   "id": "release-05",
@@ -3181,7 +3380,13 @@
   "quote": "until Alice enters the shot in the background from the right, out of focus. […]",
   "image": "assets/stills/release-05.jpg",
   "credit": "Frame from Super 8 (2011), from a YouTube clip at 4:55.",
-  "credit_html": "Frame from Super 8 (2011), from a <a href=\"https://youtu.be/wqQ_SPO1Pf0?t=295\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:55."
+  "credit_html": "Frame from Super 8 (2011), from a <a href=\"https://youtu.be/wqQ_SPO1Pf0?t=295\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:55.",
+  "clips": [
+   {
+    "video": "wqQ_SPO1Pf0",
+    "start": 295
+   }
+  ]
  },
  {
   "id": "release-06",
@@ -3230,7 +3435,8 @@
   "quote": "As Regina sits unmoving, facing the audience, Horace can be glimpsed collapsing on the steps in the background; he is in darkness, and his figure is out of focus (Fig. 3.27). […]",
   "image": "assets/stills/release-06.jpg",
   "credit": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 77, fig. 3.27.",
-  "credit_html": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 77, fig. 3.27."
+  "credit_html": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 77, fig. 3.27.",
+  "clips": []
  },
  {
   "id": "release-07",
@@ -3273,7 +3479,8 @@
   "quote": "The camera briefly leaves them and scans the periphery of the cemetery before returning to the picnic site, only to find Maggie now alone and folding her blanket getting ready to leave. […]",
   "image": "assets/stills/release-07.jpg",
   "credit": "Frame from Nine Lives (Maggie episode) (2005), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 106.",
-  "credit_html": "Frame from Nine Lives (Maggie episode) (2005), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 106."
+  "credit_html": "Frame from Nine Lives (Maggie episode) (2005), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 106.",
+  "clips": []
  },
  {
   "id": "release-08",
@@ -3317,7 +3524,8 @@
   "quote": "A romantic melody comes in but it is unsteady and unsure. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "release-09",
@@ -3362,7 +3570,13 @@
   "quote": "When Tom Hanks is suffering a momentary hearing loss from shell shock, the visuals don’t change much, but we did a radical thing with the sound by shutting down the outside world. […]",
   "image": "assets/stills/release-09.jpg",
   "credit": "Frame from Saving Private Ryan (1998), from a YouTube clip at 5:49.",
-  "credit_html": "Frame from Saving Private Ryan (1998), from a <a href=\"https://youtu.be/XijMMhs55oc?t=349\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 5:49."
+  "credit_html": "Frame from Saving Private Ryan (1998), from a <a href=\"https://youtu.be/XijMMhs55oc?t=349\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 5:49.",
+  "clips": [
+   {
+    "video": "XijMMhs55oc",
+    "start": 349
+   }
+  ]
  },
  {
   "id": "gradation-01",
@@ -3404,7 +3618,8 @@
   "quote": "The result is a sequence that starts in the dark farm, which is lit with fluorescents and sodium-vapor lights, and ends, after a series of dawnlike transitions, with a daytime shot. […]",
   "image": "assets/stills/gradation-01.jpg",
   "credit": "Frame from Children of Men (2006), as reproduced in Benjamin B (2006), p. 18.",
-  "credit_html": "Frame from Children of Men (2006), as reproduced in Benjamin B (2006), p. 18."
+  "credit_html": "Frame from Children of Men (2006), as reproduced in Benjamin B (2006), p. 18.",
+  "clips": []
  },
  {
   "id": "gradation-02",
@@ -3445,7 +3660,8 @@
   "quote": "I also liked developing my own personal mythology by having the first scene in a coffee shop and the second with Jules and Vincent in black suits, like the gangsters in _Reservoir Dogs._ It’s like wearing armor, when you see […]",
   "image": "assets/stills/gradation-02.jpg",
   "credit": "Frames from Pulp Fiction (1994), composed by the authors.",
-  "credit_html": "Frames from Pulp Fiction (1994), composed by the authors."
+  "credit_html": "Frames from Pulp Fiction (1994), composed by the authors.",
+  "clips": []
  },
  {
   "id": "gradation-03",
@@ -3487,7 +3703,8 @@
   "quote": "This transformation is visualized by first showing the hotel in bright sunlight with clear skies, and later blanketed under a cover of snow as the weather turns dark and ominous (opposite page). […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "gradation-04",
@@ -3529,7 +3746,8 @@
   "quote": "the automatic prison bars close behind her with a decisive, resounding, and exaggerated clang, giving her and us the feeling that she is well and good locked in with a madman who eats people’s faces. […]",
   "image": "assets/stills/gradation-04.jpg",
   "credit": "Frame from The Silence of the Lambs (1991), as reproduced in Hurbis-Cherrier (2018), p. 577, fig. 22-28 (lower panel).",
-  "credit_html": "Frame from The Silence of the Lambs (1991), as reproduced in Hurbis-Cherrier (2018), p. 577, fig. 22-28 (lower panel)."
+  "credit_html": "Frame from The Silence of the Lambs (1991), as reproduced in Hurbis-Cherrier (2018), p. 577, fig. 22-28 (lower panel).",
+  "clips": []
  },
  {
   "id": "gradation-05",
@@ -3572,7 +3790,8 @@
   "quote": "As the tension in the scene escalates the lighting grows more dramatic. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "gradation-06",
@@ -3620,7 +3839,8 @@
   "quote": "At first, it's a casual sound, easily overlooked as part of the environment, but then the sound becomes ever more overt, part of the central interaction, a force akin to one character aiming a gun at the other—so that sound […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "gradation-07",
@@ -3665,7 +3885,8 @@
   "quote": "we see him carve extra holes into his belt in increasingly tighter shots of a knife cutting into the leather. […]",
   "image": "assets/stills/gradation-07.jpg",
   "credit": "Frame from Into the Wild (2007), as reproduced in Mercado (2022), p. 169.",
-  "credit_html": "Frame from Into the Wild (2007), as reproduced in Mercado (2022), p. 169."
+  "credit_html": "Frame from Into the Wild (2007), as reproduced in Mercado (2022), p. 169.",
+  "clips": []
  },
  {
   "id": "gradation-08",
@@ -3705,7 +3926,13 @@
   "quote": "A number of religious images, from a magnificent Baroque Christ to an Eskimo idol, were cut together. […]",
   "image": "assets/stills/gradation-08.jpg",
   "credit": "Frames from October (1928), from a YouTube clip between 0:14 and 0:46 (five frames).",
-  "credit_html": "Frames from October (1928), from a <a href=\"https://youtu.be/XPZn6AACmQw?t=14\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> between 0:14 and 0:46 (five frames)."
+  "credit_html": "Frames from October (1928), from a <a href=\"https://youtu.be/XPZn6AACmQw?t=14\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> between 0:14 and 0:46 (five frames).",
+  "clips": [
+   {
+    "video": "XPZn6AACmQw",
+    "start": 14
+   }
+  ]
  },
  {
   "id": "gradation-09",
@@ -3744,7 +3971,8 @@
   "quote": "In \"Do The Right Thing\", director Spike Lee uses dutch angles to intensify the vitriol between embittered characters. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "gradation-10",
@@ -3786,7 +4014,8 @@
   "quote": "The one thing that will help us understand what these guys are feeling inside is the sound of the dosimeter increasing in intensity, the deeper this tremendously contaminated water gets. […]",
   "image": "assets/stills/gradation-10.jpg",
   "credit": "Frame from Chernobyl (TV series, Episodes 2 and 3) (2019), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 176, fig. 10-5.",
-  "credit_html": "Frame from Chernobyl (TV series, Episodes 2 and 3) (2019), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 176, fig. 10-5."
+  "credit_html": "Frame from Chernobyl (TV series, Episodes 2 and 3) (2019), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 176, fig. 10-5.",
+  "clips": []
  },
  {
   "id": "adherence-01",
@@ -3827,7 +4056,8 @@
   "quote": "In Figure 27-4, the backlight is in its traditional position and its supposed source is the door to the church behind Darwin. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "adherence-02",
@@ -3871,7 +4101,8 @@
   "quote": "When Bryant is presented in close-up, viewers fixate his face but covertly shift their gaze to screen right in anticipation of Deckard's appearance. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "adherence-03",
@@ -3912,7 +4143,13 @@
   "quote": "Bicycle Thieves seems to borrow techniques so familiar from classical studio filmmaking that they would seem invisible to most viewers: three-point lighting, the laying of tracks for smooth exterior camera movement, and so on. […]",
   "image": "assets/stills/adherence-03.jpg",
   "credit": "Frame from Bicycle Thieves (1948), from a YouTube clip at 0:50.",
-  "credit_html": "Frame from Bicycle Thieves (1948), from a <a href=\"https://youtu.be/mYAliEGx-eE?t=50\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:50."
+  "credit_html": "Frame from Bicycle Thieves (1948), from a <a href=\"https://youtu.be/mYAliEGx-eE?t=50\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:50.",
+  "clips": [
+   {
+    "video": "mYAliEGx-eE",
+    "start": 50
+   }
+  ]
  },
  {
   "id": "adherence-04",
@@ -3959,7 +4196,13 @@
   "quote": "The scene is thus regulated—with great skill— by the necessity of making the code (the waiting period in which the group communes in silence or song—when words are use¬ less, even improper) responsible for the censorship of any infor¬ mation […]",
   "image": "assets/stills/adherence-04.jpg",
   "credit": "Frame from Young Mr. Lincoln (1939), from a YouTube clip at 84:39.",
-  "credit_html": "Frame from Young Mr. Lincoln (1939), from a <a href=\"https://youtu.be/DLWNP9q4Dys?t=5079\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 84:39."
+  "credit_html": "Frame from Young Mr. Lincoln (1939), from a <a href=\"https://youtu.be/DLWNP9q4Dys?t=5079\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 84:39.",
+  "clips": [
+   {
+    "video": "DLWNP9q4Dys",
+    "start": 5079
+   }
+  ]
  },
  {
   "id": "adherence-05",
@@ -4002,7 +4245,13 @@
   "quote": "He never really wanted to have people just burst into song. […]",
   "image": "assets/stills/adherence-05.jpg",
   "credit": "Frame from Fame (1980), from a YouTube clip at 0:20.",
-  "credit_html": "Frame from Fame (1980), from a <a href=\"https://youtu.be/jitYXN2u8a4?t=20\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:20."
+  "credit_html": "Frame from Fame (1980), from a <a href=\"https://youtu.be/jitYXN2u8a4?t=20\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:20.",
+  "clips": [
+   {
+    "video": "jitYXN2u8a4",
+    "start": 20
+   }
+  ]
  },
  {
   "id": "adherence-06",
@@ -4044,7 +4293,8 @@
   "quote": "The first period it's only two colors. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "adherence-07",
@@ -4089,7 +4339,8 @@
   "quote": "These visual cues, along with the strategic use of a close-up for this particular moment, unmistakably signal to the audience they're watching a key event, even though they are not yet aware of its actual significance. […]",
   "image": "assets/stills/adherence-07.jpg",
   "credit": "Frame from WALL·E (2008), as reproduced in Mercado (2022), p. 63 (printed p. 48).",
-  "credit_html": "Frame from WALL·E (2008), as reproduced in Mercado (2022), p. 63 (printed p. 48)."
+  "credit_html": "Frame from WALL·E (2008), as reproduced in Mercado (2022), p. 63 (printed p. 48).",
+  "clips": []
  },
  {
   "id": "adherence-08",
@@ -4127,7 +4378,13 @@
   "quote": "The lip of that flashlight, when it's held in front of you, is lighting that person's face from underneath. […]",
   "image": "assets/stills/adherence-08.jpg",
   "credit": "Frame from In Cold Blood (1967), from a YouTube clip at 0:20.",
-  "credit_html": "Frame from In Cold Blood (1967), from a <a href=\"https://youtu.be/gHAJY34g-LY?t=20\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:20."
+  "credit_html": "Frame from In Cold Blood (1967), from a <a href=\"https://youtu.be/gHAJY34g-LY?t=20\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:20.",
+  "clips": [
+   {
+    "video": "gHAJY34g-LY",
+    "start": 20
+   }
+  ]
  },
  {
   "id": "similarity-01",
@@ -4172,7 +4429,13 @@
   "quote": "When we see the graybrown adobe bricks that form the house, we know without thinking that they’ve come from the ground on which the house sits. (We’ve seen the dried mud on Munny’s body and it’s the same color.) Munny […]",
   "image": "assets/stills/similarity-01.jpg",
   "credit": "Frame from Unforgiven (1992), from a YouTube clip at 0:40.",
-  "credit_html": "Frame from Unforgiven (1992), from a <a href=\"https://youtu.be/MCcCuRgyguY?t=40\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:40."
+  "credit_html": "Frame from Unforgiven (1992), from a <a href=\"https://youtu.be/MCcCuRgyguY?t=40\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:40.",
+  "clips": [
+   {
+    "video": "MCcCuRgyguY",
+    "start": 40
+   }
+  ]
  },
  {
   "id": "similarity-02",
@@ -4215,7 +4478,8 @@
   "quote": "A thunderclap rings out, and a sustained note on a trumpet begins. […]",
   "image": "assets/stills/similarity-02.jpg",
   "credit": "Frame from Elevator to the Gallows (1958), as reproduced in Chion (2019), p. 58, fig. 2.1.",
-  "credit_html": "Frame from Elevator to the Gallows (1958), as reproduced in Chion (2019), p. 58, fig. 2.1."
+  "credit_html": "Frame from Elevator to the Gallows (1958), as reproduced in Chion (2019), p. 58, fig. 2.1.",
+  "clips": []
  },
  {
   "id": "similarity-03",
@@ -4254,7 +4518,13 @@
   "quote": "Now, in the opening scene when we find the little banjo player, unfortunately it was the beginning of spring and it looked very cheerful with yellows and reds. […]",
   "image": "assets/stills/similarity-03.jpg",
   "credit": "Frame from Deliverance (1972), from a YouTube clip at 2:30.",
-  "credit_html": "Frame from Deliverance (1972), from a <a href=\"https://youtu.be/nyrzIstG3J0?t=150\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:30."
+  "credit_html": "Frame from Deliverance (1972), from a <a href=\"https://youtu.be/nyrzIstG3J0?t=150\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:30.",
+  "clips": [
+   {
+    "video": "nyrzIstG3J0",
+    "start": 150
+   }
+  ]
  },
  {
   "id": "similarity-04",
@@ -4295,7 +4565,8 @@
   "quote": "in this scene from Lord of the Rings: The Two Towers, you will notice that while the two characters are facing each other, they're both getting backlit by the sun. […]",
   "image": "assets/stills/similarity-04.jpg",
   "credit": "Frames from The Lord of the Rings: The Two Towers (2002), composed by the authors.",
-  "credit_html": "Frames from The Lord of the Rings: The Two Towers (2002), composed by the authors."
+  "credit_html": "Frames from The Lord of the Rings: The Two Towers (2002), composed by the authors.",
+  "clips": []
  },
  {
   "id": "similarity-05",
@@ -4333,7 +4604,13 @@
   "quote": "The most famous example is the \"Degradation of the Gods\" sequence in October. […]",
   "image": "assets/stills/similarity-05.jpg",
   "credit": "Frames from October (1928), from a YouTube clip between 0:14 and 0:46 (five frames).",
-  "credit_html": "Frames from October (1928), from a <a href=\"https://youtu.be/XPZn6AACmQw?t=14\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> between 0:14 and 0:46 (five frames)."
+  "credit_html": "Frames from October (1928), from a <a href=\"https://youtu.be/XPZn6AACmQw?t=14\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> between 0:14 and 0:46 (five frames).",
+  "clips": [
+   {
+    "video": "XPZn6AACmQw",
+    "start": 14
+   }
+  ]
  },
  {
   "id": "similarity-06",
@@ -4375,7 +4652,8 @@
   "quote": "Here the echoes underscore the moment-by-moment turns of action. […]",
   "image": "assets/stills/similarity-06.jpg",
   "credit": "Frames from The Virgin Stripped Bare by Her Bachelors (Oh, Su-jeong!) (2000), as reproduced in Bordwell (2005), p. 21, figs. 1.16 and 1.17.",
-  "credit_html": "Frames from The Virgin Stripped Bare by Her Bachelors (Oh, Su-jeong!) (2000), as reproduced in Bordwell (2005), p. 21, figs. 1.16 and 1.17."
+  "credit_html": "Frames from The Virgin Stripped Bare by Her Bachelors (Oh, Su-jeong!) (2000), as reproduced in Bordwell (2005), p. 21, figs. 1.16 and 1.17.",
+  "clips": []
  },
  {
   "id": "similarity-07",
@@ -4412,7 +4690,13 @@
   "quote": "almost identically constructed montages are used to depict Kane’s disintegrating relationship with both his first and second wife. […]",
   "image": "assets/stills/similarity-07.jpg",
   "credit": "Frame from Citizen Kane (1941), from a YouTube clip at 2:37.",
-  "credit_html": "Frame from Citizen Kane (1941), from a <a href=\"https://youtu.be/CMkPIW22bq4?t=157\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:37."
+  "credit_html": "Frame from Citizen Kane (1941), from a <a href=\"https://youtu.be/CMkPIW22bq4?t=157\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:37.",
+  "clips": [
+   {
+    "video": "CMkPIW22bq4",
+    "start": 157
+   }
+  ]
  },
  {
   "id": "similarity-08",
@@ -4454,7 +4738,8 @@
   "quote": "There is a sudden close-up—and it is seen that they both have the same face (both are being played by the same actor). […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "similarity-09",
@@ -4497,7 +4782,13 @@
   "quote": "In this sequence from \"The Royal Tenenbaums\", symmetrical shot types highlight both the similarities and differences of the characters connected by one event. ... […]",
   "image": "assets/stills/similarity-09.jpg",
   "credit": "Frames from The Royal Tenenbaums (2001), from a YouTube clip at 2:38, 2:50 and 2:56.",
-  "credit_html": "Frames from The Royal Tenenbaums (2001), from a <a href=\"https://youtu.be/q-XoLPmZZl4?t=158\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:38, 2:50 and 2:56."
+  "credit_html": "Frames from The Royal Tenenbaums (2001), from a <a href=\"https://youtu.be/q-XoLPmZZl4?t=158\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:38, 2:50 and 2:56.",
+  "clips": [
+   {
+    "video": "q-XoLPmZZl4",
+    "start": 158
+   }
+  ]
  },
  {
   "id": "similarity-10",
@@ -4537,7 +4828,13 @@
   "quote": "If I didn't light Alan Bates and all the people on his side of the table, who were backlit by this very strong sun, you would be crosscutting from someone who is in virtual silhouette to somebody who is lit […]",
   "image": "assets/stills/similarity-10.jpg",
   "credit": "Frames from Women in Love (1969), from a YouTube clip at 0:10 and 1:10.",
-  "credit_html": "Frames from Women in Love (1969), from a <a href=\"https://youtu.be/b3iL8euEvO4?t=10\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:10 and 1:10."
+  "credit_html": "Frames from Women in Love (1969), from a <a href=\"https://youtu.be/b3iL8euEvO4?t=10\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:10 and 1:10.",
+  "clips": [
+   {
+    "video": "b3iL8euEvO4",
+    "start": 10
+   }
+  ]
  },
  {
   "id": "variation-01",
@@ -4585,7 +4882,8 @@
   "quote": "The flare in this shot serves the dual purpose of signaling that the story has come full circle by visually recalling the opening of the film (a point reinforced by the nearly identical location and the repetition of the musical […]",
   "image": "assets/stills/variation-01.jpg",
   "credit": "Frames from Far from the Madding Crowd (2015), composed by the authors.",
-  "credit_html": "Frames from Far from the Madding Crowd (2015), composed by the authors."
+  "credit_html": "Frames from Far from the Madding Crowd (2015), composed by the authors.",
+  "clips": []
  },
  {
   "id": "variation-02",
@@ -4623,7 +4921,8 @@
   "quote": "This difference creates a mystery and gives a form, just as in music in the so- called sonata form, when the development modifies and varies the exposition. […]",
   "image": "assets/stills/variation-02.jpg",
   "credit": "Frame from The Silence (1963), as reproduced in Chion (2019), p. 222, fig. 9.8.",
-  "credit_html": "Frame from The Silence (1963), as reproduced in Chion (2019), p. 222, fig. 9.8."
+  "credit_html": "Frame from The Silence (1963), as reproduced in Chion (2019), p. 222, fig. 9.8.",
+  "clips": []
  },
  {
   "id": "variation-03",
@@ -4667,7 +4966,8 @@
   "quote": "When a bit later she asks him, “You love me?” we _see_ him, again through crosscutting, hesitate before responding; then as he answers “yes,” we cut to Louise and only _hear_ Jimmy, without seeing him, his voice mediated through Louise’s […]",
   "image": "assets/stills/variation-03.jpg",
   "credit": "Frame from Thelma and Louise (1991), as reproduced in Chion (2019), p. 119, fig. 4.6.",
-  "credit_html": "Frame from Thelma and Louise (1991), as reproduced in Chion (2019), p. 119, fig. 4.6."
+  "credit_html": "Frame from Thelma and Louise (1991), as reproduced in Chion (2019), p. 119, fig. 4.6.",
+  "clips": []
  },
  {
   "id": "variation-04",
@@ -4706,7 +5006,8 @@
   "quote": "The slow-moving marchlike quarter-note cadence of the ostinato becomes, in the fight cue, a fast-moving eighth-note pattern (in bar 11). […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "variation-05",
@@ -4755,7 +5056,13 @@
   "quote": "Now we return to the same wide shot that opened the film — the static proscenium arch shot of the dining room table. […]",
   "image": "assets/stills/variation-05.jpg",
   "credit": "Frame from Klute (1971), from a YouTube clip at 0:06.",
-  "credit_html": "Frame from Klute (1971), from a <a href=\"https://youtu.be/dk-iNDzzr5U?t=6\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:06."
+  "credit_html": "Frame from Klute (1971), from a <a href=\"https://youtu.be/dk-iNDzzr5U?t=6\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:06.",
+  "clips": [
+   {
+    "video": "dk-iNDzzr5U",
+    "start": 6
+   }
+  ]
  },
  {
   "id": "variation-06",
@@ -4799,7 +5106,13 @@
   "quote": "He begins to replace Fred in a way by trying to get a very personal relationship with the girl. […]",
   "image": "assets/stills/variation-06.jpg",
   "credit": "Frame from The Conversation (1974), from a YouTube clip at 1:00.",
-  "credit_html": "Frame from The Conversation (1974), from a <a href=\"https://youtu.be/_dseCLYQ_dE?t=60\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:00."
+  "credit_html": "Frame from The Conversation (1974), from a <a href=\"https://youtu.be/_dseCLYQ_dE?t=60\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:00.",
+  "clips": [
+   {
+    "video": "_dseCLYQ_dE",
+    "start": 60
+   }
+  ]
  },
  {
   "id": "variation-07",
@@ -4840,7 +5153,8 @@
   "quote": "Again we remember what it once meant. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "variation-08",
@@ -4882,7 +5196,13 @@
   "quote": "The shot of the hallway _without_ the sewing machine—after Noriko s wedding (Fig. 12.73)—provides the payoff for this structure; it opens the scene of Somiva’s return to the empty house and his loneliness without Noriko. […]",
   "image": "assets/stills/variation-08.jpg",
   "credit": "Frame from Late Spring (1949), from a YouTube clip at 0:20.",
-  "credit_html": "Frame from Late Spring (1949), from a <a href=\"https://youtu.be/SkY6s0A-ys4?t=20\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:20."
+  "credit_html": "Frame from Late Spring (1949), from a <a href=\"https://youtu.be/SkY6s0A-ys4?t=20\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:20.",
+  "clips": [
+   {
+    "video": "SkY6s0A-ys4",
+    "start": 20
+   }
+  ]
  },
  {
   "id": "variation-09",
@@ -4931,7 +5251,8 @@
   "quote": "The last shot of the film shows a completely different woman; she is indoors, lit in a way that flattens her features, which are further distorted by the use of a long telephoto lens that compresses perspective to such degree […]",
   "image": "assets/stills/variation-09.jpg",
   "credit": "Frames from Elizabeth (1998), as reproduced in Mercado (2019), p. 25, figs. (a) and (b).",
-  "credit_html": "Frames from Elizabeth (1998), as reproduced in Mercado (2019), p. 25, figs. (a) and (b)."
+  "credit_html": "Frames from Elizabeth (1998), as reproduced in Mercado (2019), p. 25, figs. (a) and (b).",
+  "clips": []
  },
  {
   "id": "variation-10",
@@ -4974,7 +5295,13 @@
   "quote": "In one striking scene, Spielberg picks out a small girl in the chaos of Krakéw’s ghetto by depicting her red coat in full color against the monochrome background. […]",
   "image": "assets/stills/variation-10.jpg",
   "credit": "Frame from Schindler's List (1993), from a YouTube clip at 1:40.",
-  "credit_html": "Frame from Schindler&#x27;s List (1993), from a <a href=\"https://youtu.be/h0t8hJvgzi0?t=100\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:40."
+  "credit_html": "Frame from Schindler&#x27;s List (1993), from a <a href=\"https://youtu.be/h0t8hJvgzi0?t=100\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:40.",
+  "clips": [
+   {
+    "video": "h0t8hJvgzi0",
+    "start": 100
+   }
+  ]
  },
  {
   "id": "difference-01",
@@ -5019,7 +5346,8 @@
   "quote": "The physical gap between the two characters, which accentuates the rupture of their friendship, is not mollified by the whisky bottle. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "difference-02",
@@ -5063,7 +5391,8 @@
   "quote": "All Hal told me was that all the sequences with Harold in his home should -have a certain sort of sterility; sort of clear, clean, pure, no diffusion. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "difference-03",
@@ -5106,7 +5435,13 @@
   "quote": "When the scene opens peacefully the music is militant ; when the demonstration appears the music carries the spectators right into its ranks. ... […]",
   "image": "assets/stills/difference-03.jpg",
   "credit": "Frame from Deserter (1933), from a YouTube clip at 104:12.",
-  "credit_html": "Frame from Deserter (1933), from a <a href=\"https://youtu.be/oS0mMuPY-48?t=6252\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 104:12."
+  "credit_html": "Frame from Deserter (1933), from a <a href=\"https://youtu.be/oS0mMuPY-48?t=6252\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 104:12.",
+  "clips": [
+   {
+    "video": "oS0mMuPY-48",
+    "start": 6252
+   }
+  ]
  },
  {
   "id": "difference-04",
@@ -5147,7 +5482,8 @@
   "quote": "With no score to distract us, we're focused on the smallest auditory hints. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "difference-05",
@@ -5193,7 +5529,8 @@
   "quote": "the composition of the high-angle shot is designed to minimize depth, and establish both characters as essentially the same size, while the over-the-shoulder shots exaggerate the distance between them, and, by placing one character close to the camera and the […]",
   "image": "assets/stills/difference-05.jpg",
   "credit": "Frames from Me and Earl and the Dying Girl (2015), composed by the authors.",
-  "credit_html": "Frames from Me and Earl and the Dying Girl (2015), composed by the authors."
+  "credit_html": "Frames from Me and Earl and the Dying Girl (2015), composed by the authors.",
+  "clips": []
  },
  {
   "id": "difference-06",
@@ -5233,7 +5570,8 @@
   "quote": "Th ese short shots (ASD = 4.01 seconds) are then quickly replaced with much longer duration shots of Clarice hunting the killer through his basement while the killer also pursues her (ASD = 6.76 seconds). […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "difference-07",
@@ -5277,7 +5615,13 @@
   "quote": "The bike wheel never stops spinning, emphasized by the ticking sound that undergirds the entirety of the scene. […]",
   "image": "assets/stills/difference-07.jpg",
   "credit": "Frame from In the Mouth of Madness (1994), from a YouTube clip at 17:37.",
-  "credit_html": "Frame from In the Mouth of Madness (1994), from a <a href=\"https://youtu.be/TCgZbUwyXWs?t=1057\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 17:37."
+  "credit_html": "Frame from In the Mouth of Madness (1994), from a <a href=\"https://youtu.be/TCgZbUwyXWs?t=1057\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 17:37.",
+  "clips": [
+   {
+    "video": "TCgZbUwyXWs",
+    "start": 1057
+   }
+  ]
  },
  {
   "id": "difference-08",
@@ -5320,7 +5664,13 @@
   "quote": "By the time the first act is over, we are moving in sync with his rhythm. […]",
   "image": "assets/stills/difference-08.jpg",
   "credit": "Frame from Oldboy (2003), from a YouTube clip at 6:25.",
-  "credit_html": "Frame from Oldboy (2003), from a <a href=\"https://youtu.be/AlSvvC74WY4?t=385\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 6:25."
+  "credit_html": "Frame from Oldboy (2003), from a <a href=\"https://youtu.be/AlSvvC74WY4?t=385\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 6:25.",
+  "clips": [
+   {
+    "video": "AlSvvC74WY4",
+    "start": 385
+   }
+  ]
  },
  {
   "id": "difference-09",
@@ -5367,7 +5717,8 @@
   "quote": "Because Francis Ford Coppola chose a wide-shot, we lose some nuances of Pacino’s expression, but we are invited into the inner turbulence of both characters at the same time—via the radical disparity in body language of the two brothers. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "difference-10",
@@ -5408,7 +5759,13 @@
   "quote": "then as he takes his first shot you cut the music suddenly it's real and you're right there for six minutes there's no music it's just the sound of the guns and the ricochets and you feel like you're under […]",
   "image": "assets/stills/difference-10.jpg",
   "credit": "Frame from Heat (1995), from a YouTube clip at 4:38.",
-  "credit_html": "Frame from Heat (1995), from a <a href=\"https://youtu.be/ZL9fnVtz_lc?t=278\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:38."
+  "credit_html": "Frame from Heat (1995), from a <a href=\"https://youtu.be/ZL9fnVtz_lc?t=278\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:38.",
+  "clips": [
+   {
+    "video": "ZL9fnVtz_lc",
+    "start": 278
+   }
+  ]
  },
  {
   "id": "subjectivity-01",
@@ -5447,7 +5804,8 @@
   "quote": "Suddenly, the static framing of the image is affected by Bess’s breathing: it slips slightly out of focus and then recovers composure. […]",
   "image": "assets/stills/subjectivity-01.jpg",
   "credit": "Frames from Breaking the Waves (1996), composed by the authors.",
-  "credit_html": "Frames from Breaking the Waves (1996), composed by the authors."
+  "credit_html": "Frames from Breaking the Waves (1996), composed by the authors.",
+  "clips": []
  },
  {
   "id": "subjectivity-02",
@@ -5493,7 +5851,13 @@
   "quote": "When Tom Hanks is suffering a momentary hearing loss from shell shock, the visuals don’t change much, but we did a radical thing with the sound by shutting down the outside world. […]",
   "image": "assets/stills/subjectivity-02.jpg",
   "credit": "Frame from Saving Private Ryan (1998), from a YouTube clip at 6:00.",
-  "credit_html": "Frame from Saving Private Ryan (1998), from a <a href=\"https://youtu.be/so9CoSC4-J0?t=360\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 6:00."
+  "credit_html": "Frame from Saving Private Ryan (1998), from a <a href=\"https://youtu.be/so9CoSC4-J0?t=360\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 6:00.",
+  "clips": [
+   {
+    "video": "so9CoSC4-J0",
+    "start": 360
+   }
+  ]
  },
  {
   "id": "subjectivity-03",
@@ -5531,7 +5895,8 @@
   "quote": "One of those things was, I felt like we weren't in young Deer Lady's POV enough... […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "subjectivity-04",
@@ -5577,7 +5942,8 @@
   "quote": "In a great moment of character exposition, the camera shoots Frank from behind so we see what he sees. […]",
   "image": "assets/stills/subjectivity-04.jpg",
   "credit": "Frame from Far from Heaven (2001), from FilmGrab.",
-  "credit_html": "Frame from Far from Heaven (2001), from FilmGrab."
+  "credit_html": "Frame from Far from Heaven (2001), from FilmGrab.",
+  "clips": []
  },
  {
   "id": "subjectivity-05",
@@ -5621,7 +5987,13 @@
   "quote": "Among the crowds being herded through the street, he catches sight of a little girl in the crowd whom he sees in color. […]",
   "image": "assets/stills/subjectivity-05.jpg",
   "credit": "Frame from Schindler's List (1993), from a YouTube clip at 1:40.",
-  "credit_html": "Frame from Schindler&#x27;s List (1993), from a <a href=\"https://youtu.be/h0t8hJvgzi0?t=100\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:40."
+  "credit_html": "Frame from Schindler&#x27;s List (1993), from a <a href=\"https://youtu.be/h0t8hJvgzi0?t=100\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:40.",
+  "clips": [
+   {
+    "video": "h0t8hJvgzi0",
+    "start": 100
+   }
+  ]
  },
  {
   "id": "subjectivity-06",
@@ -5663,7 +6035,8 @@
   "quote": "In this scene, tension is built through Brody's face. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "subjectivity-07",
@@ -5704,7 +6077,8 @@
   "quote": "It is breakfast time at the House of Woodcock, and while newcomer Alma innocently butters her toast and pours a tea, the sounds are grating. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "subjectivity-08",
@@ -5743,7 +6117,8 @@
   "quote": "in this latter shot, the voice of Louise is unmediated as it comes through Jimmy’s phone, sounding for him (and for us) as if she’s in the room with him. […]",
   "image": "assets/stills/subjectivity-08.jpg",
   "credit": "Frame from Thelma and Louise (1991), as reproduced in Chion (2019), p. 119, fig. 4.6.",
-  "credit_html": "Frame from Thelma and Louise (1991), as reproduced in Chion (2019), p. 119, fig. 4.6."
+  "credit_html": "Frame from Thelma and Louise (1991), as reproduced in Chion (2019), p. 119, fig. 4.6.",
+  "clips": []
  },
  {
   "id": "attraction-01",
@@ -5787,7 +6162,8 @@
   "quote": "Among the crowds being herded through the street, he catches sight of a little girl in the crowd whom he sees in color. […]",
   "image": "assets/stills/attraction-01.jpg",
   "credit": "Frames from Schindler's List (1993), composed by the authors.",
-  "credit_html": "Frames from Schindler&#x27;s List (1993), composed by the authors."
+  "credit_html": "Frames from Schindler&#x27;s List (1993), composed by the authors.",
+  "clips": []
  },
  {
   "id": "attraction-02",
@@ -5829,7 +6205,8 @@
   "quote": "In the absence of editing, this scene has to rely on the staging of the scene, dialog, and physical exchanges to guide viewer attention. ... […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "attraction-03",
@@ -5871,7 +6248,8 @@
   "quote": "As Elaine turns to acknowledge her mother, there is a rack focus from Elaine in the foreground to her mother in the background that reveals Mrs. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "attraction-04",
@@ -5913,7 +6291,13 @@
   "quote": "Then when Beatty walks down the length of the table, where he was against a totally black spot on the wall, I edge lit him and then when he went back against a light spot on the wall, I silhouetted […]",
   "image": "assets/stills/attraction-04.jpg",
   "credit": "Frame from Network (1976), from a YouTube clip at 4:10.",
-  "credit_html": "Frame from Network (1976), from a <a href=\"https://youtu.be/A64rR5Dp07s?t=250\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:10."
+  "credit_html": "Frame from Network (1976), from a <a href=\"https://youtu.be/A64rR5Dp07s?t=250\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:10.",
+  "clips": [
+   {
+    "video": "A64rR5Dp07s",
+    "start": 250
+   }
+  ]
  },
  {
   "id": "attraction-05",
@@ -5949,7 +6333,13 @@
   "quote": "We're waiting here to see what the audience's reaction is gonna be to Louis B. […]",
   "image": "assets/stills/attraction-05.jpg",
   "credit": "Frame from Mank (2020), from a YouTube clip at 5:06.",
-  "credit_html": "Frame from Mank (2020), from a <a href=\"https://youtu.be/zZn8rnrHih8?t=306\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 5:06."
+  "credit_html": "Frame from Mank (2020), from a <a href=\"https://youtu.be/zZn8rnrHih8?t=306\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 5:06.",
+  "clips": [
+   {
+    "video": "zZn8rnrHih8",
+    "start": 306
+   }
+  ]
  },
  {
   "id": "attraction-06",
@@ -5991,7 +6381,8 @@
   "quote": "Notice how color can draw our eyes and our attention. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "attraction-07",
@@ -6032,7 +6423,13 @@
   "quote": "The director shows the face of the woman : an anxious, trembling smile through tears. […]",
   "image": "assets/stills/attraction-07.jpg",
   "credit": "Frames from Intolerance (1916), from a YouTube clip at 128:27 and 128:30.",
-  "credit_html": "Frames from Intolerance (1916), from a <a href=\"https://youtu.be/QTrBrDWxjg8?t=7707\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 128:27 and 128:30."
+  "credit_html": "Frames from Intolerance (1916), from a <a href=\"https://youtu.be/QTrBrDWxjg8?t=7707\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 128:27 and 128:30.",
+  "clips": [
+   {
+    "video": "QTrBrDWxjg8",
+    "start": 7707
+   }
+  ]
  },
  {
   "id": "attraction-08",
@@ -6072,7 +6469,8 @@
   "quote": "In the script, Jinx (Halle Berry) is a hot tempestuous Cubana who has to appear to be a normal holidaymaker before the audience discovers her true intentions. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "attraction-09",
@@ -6111,7 +6509,8 @@
   "quote": "If the shot had used a depth of field that kept both foreground and background in focus simultaneously, the audience’s attention would have been divided between them, and the visual punchline provided by the rack focus would not have been […]",
   "image": "assets/stills/attraction-09.jpg",
   "credit": "Frame from Election (1999), as reproduced in Mercado (2019), p. 111.",
-  "credit_html": "Frame from Election (1999), as reproduced in Mercado (2019), p. 111."
+  "credit_html": "Frame from Election (1999), as reproduced in Mercado (2019), p. 111.",
+  "clips": []
  },
  {
   "id": "suspension-01",
@@ -6150,7 +6549,8 @@
   "quote": "the extra long focal length (a 600mm telephoto lens) used for this shot not only produced a convincing illusion of closeness between them, but also added tension and suspense by making it look as if the boys were hardly advancing […]",
   "image": "assets/stills/suspension-01.jpg",
   "credit": "Frames from Stand by Me (1986), composed by the authors.",
-  "credit_html": "Frames from Stand by Me (1986), composed by the authors."
+  "credit_html": "Frames from Stand by Me (1986), composed by the authors.",
+  "clips": []
  },
  {
   "id": "suspension-02",
@@ -6194,7 +6594,8 @@
   "quote": "The cinematographer adds that the violence of this lighting was heightened by a camera shutter setting that was slightly out of sync, creating a subtle, slow flicker. […]",
   "image": "assets/stills/suspension-02.jpg",
   "credit": "Frame from Children of Men (2006), as reproduced in Benjamin B (2006), p. 12.",
-  "credit_html": "Frame from Children of Men (2006), as reproduced in Benjamin B (2006), p. 12."
+  "credit_html": "Frame from Children of Men (2006), as reproduced in Benjamin B (2006), p. 12.",
+  "clips": []
  },
  {
   "id": "suspension-03",
@@ -6230,7 +6631,13 @@
   "quote": "We had a couple variations on it—I think we had some where he was really far back, and then some where no one would ever miss him —but we settled on the one where he's there, but not too close. […]",
   "image": "assets/stills/suspension-03.jpg",
   "credit": "Frame from It Follows (2014), from a YouTube clip at 0:30.",
-  "credit_html": "Frame from It Follows (2014), from a <a href=\"https://youtu.be/rHVcpZZjBVc?t=30\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:30."
+  "credit_html": "Frame from It Follows (2014), from a <a href=\"https://youtu.be/rHVcpZZjBVc?t=30\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:30.",
+  "clips": [
+   {
+    "video": "rHVcpZZjBVc",
+    "start": 30
+   }
+  ]
  },
  {
   "id": "suspension-04",
@@ -6267,7 +6674,13 @@
   "quote": "There was the point of view of the man in the phone booth, who was gonna dial the number. […]",
   "image": "assets/stills/suspension-04.jpg",
   "credit": "Frame from Munich (2005), from a YouTube clip at 16:10.",
-  "credit_html": "Frame from Munich (2005), from a <a href=\"https://youtu.be/ZyGCyXeVYYg?t=970\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 16:10."
+  "credit_html": "Frame from Munich (2005), from a <a href=\"https://youtu.be/ZyGCyXeVYYg?t=970\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 16:10.",
+  "clips": [
+   {
+    "video": "ZyGCyXeVYYg",
+    "start": 970
+   }
+  ]
  },
  {
   "id": "suspension-05",
@@ -6308,7 +6721,8 @@
   "quote": "Henry Mancini composed a pedal-point figure for two synthesizers, set in the middle of the orchestra, to convey a feeling of anxiety while Gillian (Julie Andrews) and the audience wait to learn if her biopsy is negative or positive (see […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "suspension-06",
@@ -6353,7 +6767,8 @@
   "quote": "As Regina sits unmoving, facing the audience, Horace can be glimpsed collapsing on the steps in the background; he is in darkness, and his figure is out of focus (Fig. 3.27). […]",
   "image": "assets/stills/suspension-06.jpg",
   "credit": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 77, fig. 3.27.",
-  "credit_html": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 77, fig. 3.27."
+  "credit_html": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 77, fig. 3.27.",
+  "clips": []
  },
  {
   "id": "suspension-07",
@@ -6394,7 +6809,8 @@
   "quote": "As the thieves enter the building, three new sounds join the cacophony. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "abstraction-01",
@@ -6435,7 +6851,8 @@
   "quote": "As Elaine turns to acknowledge her mother, there is a rack focus from Elaine in the foreground to her mother in the background that reveals Mrs. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "abstraction-02",
@@ -6477,7 +6894,13 @@
   "quote": "When the red light floods over Ellen, we’re trapped between the objective and subjective and the specific and abstract, simultaneously. […]",
   "image": "assets/stills/abstraction-02.jpg",
   "credit": "Frame from The Age of Innocence (1993), from a YouTube clip at 0:33.",
-  "credit_html": "Frame from The Age of Innocence (1993), from a <a href=\"https://youtu.be/0uPg36iMlGU?t=33\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:33."
+  "credit_html": "Frame from The Age of Innocence (1993), from a <a href=\"https://youtu.be/0uPg36iMlGU?t=33\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:33.",
+  "clips": [
+   {
+    "video": "0uPg36iMlGU",
+    "start": 33
+   }
+  ]
  },
  {
   "id": "abstraction-03",
@@ -6521,7 +6944,13 @@
   "quote": "The composer—Shaporin—and I decided to follow another road. […]",
   "image": "assets/stills/abstraction-03.jpg",
   "credit": "Frame from Deserter (1933), from a YouTube clip at 103:00.",
-  "credit_html": "Frame from Deserter (1933), from a <a href=\"https://youtu.be/SAWiLJKJihQ?t=6180\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 103:00."
+  "credit_html": "Frame from Deserter (1933), from a <a href=\"https://youtu.be/SAWiLJKJihQ?t=6180\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 103:00.",
+  "clips": [
+   {
+    "video": "SAWiLJKJihQ",
+    "start": 6180
+   }
+  ]
  },
  {
   "id": "abstraction-04",
@@ -6557,7 +6986,8 @@
   "quote": "After she got on top of him, they had a few more lines back and forth, and a final line from him. […]",
   "image": "assets/stills/abstraction-04.jpg",
   "credit": "Frame from Anora (2024), as reproduced in Salisbury (2025), p. 8.",
-  "credit_html": "Frame from Anora (2024), as reproduced in Salisbury (2025), p. 8."
+  "credit_html": "Frame from Anora (2024), as reproduced in Salisbury (2025), p. 8.",
+  "clips": []
  },
  {
   "id": "abstraction-05",
@@ -6599,7 +7029,8 @@
   "quote": "A powerful alchemy occurs because Lang shows the toys that are no longer in Elsie's possession, and the places where Elsie should be, but is not. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "abstraction-06",
@@ -6642,7 +7073,13 @@
   "quote": "It would have been possible for the filmmakers to deliver some of the story information through exposition instead of using the image of the rose petals falling out of Angela’s top. […]",
   "image": "assets/stills/abstraction-06.jpg",
   "credit": "Frame from American Beauty (1999), from a YouTube clip at 2:07.",
-  "credit_html": "Frame from American Beauty (1999), from a <a href=\"https://youtu.be/6u1ADgiz8W8?t=127\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:07."
+  "credit_html": "Frame from American Beauty (1999), from a <a href=\"https://youtu.be/6u1ADgiz8W8?t=127\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:07.",
+  "clips": [
+   {
+    "video": "6u1ADgiz8W8",
+    "start": 127
+   }
+  ]
  },
  {
   "id": "abstraction-07",
@@ -6680,7 +7117,8 @@
   "quote": "I had the chains dressed because the room looked a bit blank and I need the movement in there. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "abstraction-08",
@@ -6719,7 +7157,13 @@
   "quote": "Track left to reveal his leg in a cast. (How did the leg get injured?) Then to a shattered press camera. (He’s a photographer. […]",
   "image": "assets/stills/abstraction-08.jpg",
   "credit": "Frame from Rear Window (1954), from a YouTube clip at 2:32.",
-  "credit_html": "Frame from Rear Window (1954), from a <a href=\"https://youtu.be/I5It0nmoYE4?t=152\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:32."
+  "credit_html": "Frame from Rear Window (1954), from a <a href=\"https://youtu.be/I5It0nmoYE4?t=152\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:32.",
+  "clips": [
+   {
+    "video": "I5It0nmoYE4",
+    "start": 152
+   }
+  ]
  },
  {
   "id": "symbolism-01",
@@ -6760,7 +7204,8 @@
   "quote": "The stylized framing of this shot also functions to briefly illustrate the inner conflict Barry is experiencing at this moment, as he struggles to overcome the crippling insecurities (symbolically represented by the \"exit\" signs) that stand in his way to […]",
   "image": "assets/stills/symbolism-01.jpg",
   "credit": "Frame from Punch-Drunk Love (2002), as reproduced in Mercado (2019), p. 103.",
-  "credit_html": "Frame from Punch-Drunk Love (2002), as reproduced in Mercado (2019), p. 103."
+  "credit_html": "Frame from Punch-Drunk Love (2002), as reproduced in Mercado (2019), p. 103.",
+  "clips": []
  },
  {
   "id": "symbolism-02",
@@ -6800,7 +7245,8 @@
   "quote": "In the thunder of the Potemkin's guns, a marble lion leaps up, in protest against the bloodshed on the Odessa steps (see Figure 8). […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "symbolism-03",
@@ -6844,7 +7290,8 @@
   "quote": "When he steps onto a moving walkway, the camera begins to track alongside at the same pace, which keeps Benjamin's position fixed and isolated to the far right of an otherwise empty screen (Figure 1.1). […]",
   "image": "assets/stills/symbolism-03.jpg",
   "credit": "Frame from The Graduate (1967), as reproduced in Shimamura (2013), p. 18, fig. 1.1.",
-  "credit_html": "Frame from The Graduate (1967), as reproduced in Shimamura (2013), p. 18, fig. 1.1."
+  "credit_html": "Frame from The Graduate (1967), as reproduced in Shimamura (2013), p. 18, fig. 1.1.",
+  "clips": []
  },
  {
   "id": "symbolism-04",
@@ -6883,7 +7330,8 @@
   "quote": "Forrest has run across North America three times already so they were trashed and | thought it was a very ‘Forrest’ thing that he would put in new laces ‘in honor’ of Jenny, which makes them look quirky to say […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "symbolism-05",
@@ -6923,7 +7371,13 @@
   "quote": "Again we remember what it once meant. […]",
   "image": "assets/stills/symbolism-05.jpg",
   "credit": "Frame from Parasite (2019), from a YouTube clip at 6:35.",
-  "credit_html": "Frame from Parasite (2019), from a <a href=\"https://youtu.be/he3x5flTFPg?t=395\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 6:35."
+  "credit_html": "Frame from Parasite (2019), from a <a href=\"https://youtu.be/he3x5flTFPg?t=395\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 6:35.",
+  "clips": [
+   {
+    "video": "he3x5flTFPg",
+    "start": 395
+   }
+  ]
  },
  {
   "id": "symbolism-06",
@@ -6965,7 +7419,13 @@
   "quote": "All at once the heavy iron bars of the grating cover the whole screen—the whole view. […]",
   "image": "assets/stills/symbolism-06.jpg",
   "credit": "Frame from The Ghost That Never Returns (dir. Abram Room) (1930), from a YouTube clip at 34:46.",
-  "credit_html": "Frame from The Ghost That Never Returns (dir. Abram Room) (1930), from a <a href=\"https://youtu.be/5BJolyg6wwI?t=2086\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 34:46."
+  "credit_html": "Frame from The Ghost That Never Returns (dir. Abram Room) (1930), from a <a href=\"https://youtu.be/5BJolyg6wwI?t=2086\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 34:46.",
+  "clips": [
+   {
+    "video": "5BJolyg6wwI",
+    "start": 2086
+   }
+  ]
  },
  {
   "id": "symbolism-07",
@@ -7005,7 +7465,8 @@
   "quote": "An early scene finds Dr. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "symbolism-08",
@@ -7046,7 +7507,17 @@
   "quote": "I wanted to show through light the idea of claustrophobia, of being caged. […]",
   "image": "assets/stills/symbolism-08.jpg",
   "credit": "Frames from The Conformist (1970), from a YouTube clip at 4:22 and a YouTube clip at 1:10.",
-  "credit_html": "Frames from The Conformist (1970), from a <a href=\"https://youtu.be/60tOq0xfSUM?t=262\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:22 and a <a href=\"https://youtu.be/AzHyXhTlT90?t=70\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:10."
+  "credit_html": "Frames from The Conformist (1970), from a <a href=\"https://youtu.be/60tOq0xfSUM?t=262\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:22 and a <a href=\"https://youtu.be/AzHyXhTlT90?t=70\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:10.",
+  "clips": [
+   {
+    "video": "60tOq0xfSUM",
+    "start": 262
+   },
+   {
+    "video": "AzHyXhTlT90",
+    "start": 70
+   }
+  ]
  },
  {
   "id": "symbolism-09",
@@ -7088,7 +7559,8 @@
   "quote": "The last shot of the movie repeats the first. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "deviation-01",
@@ -7132,7 +7604,8 @@
   "quote": "But this choice provided an expressive contrast to the predominantly deep-focus style of the film. […]",
   "image": "assets/stills/deviation-01.jpg",
   "credit": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 293, fig. A.7.",
-  "credit_html": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 293, fig. A.7."
+  "credit_html": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 293, fig. A.7.",
+  "clips": []
  },
  {
   "id": "deviation-02",
@@ -7176,7 +7649,13 @@
   "quote": "The composer—Shaporin—and I decided to follow another road. […]",
   "image": "assets/stills/deviation-02.jpg",
   "credit": "Frame from Deserter (1933), from a YouTube clip at 105:18.",
-  "credit_html": "Frame from Deserter (1933), from a <a href=\"https://youtu.be/SAWiLJKJihQ?t=6318\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 105:18."
+  "credit_html": "Frame from Deserter (1933), from a <a href=\"https://youtu.be/SAWiLJKJihQ?t=6318\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 105:18.",
+  "clips": [
+   {
+    "video": "SAWiLJKJihQ",
+    "start": 6318
+   }
+  ]
  },
  {
   "id": "deviation-03",
@@ -7218,7 +7697,13 @@
   "quote": "By the time the first act is over, we are moving in sync with his rhythm. […]",
   "image": "assets/stills/deviation-03.jpg",
   "credit": "Frame from Oldboy (2003), from a YouTube clip at 6:30.",
-  "credit_html": "Frame from Oldboy (2003), from a <a href=\"https://youtu.be/AlSvvC74WY4?t=390\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 6:30."
+  "credit_html": "Frame from Oldboy (2003), from a <a href=\"https://youtu.be/AlSvvC74WY4?t=390\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 6:30.",
+  "clips": [
+   {
+    "video": "AlSvvC74WY4",
+    "start": 390
+   }
+  ]
  },
  {
   "id": "deviation-04",
@@ -7263,7 +7748,8 @@
   "quote": "I got a lot of criticism because they said, Well, you can't see Brando's eyes. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "deviation-05",
@@ -7306,7 +7792,8 @@
   "quote": "As the conversation shifts to the standing man on the right a cut carries us to a close-up with the man framed in the same screen location and facing the same direction. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "deviation-06",
@@ -7348,7 +7835,13 @@
   "quote": "When the cops are gunned down and Faron runs back to the car, the camera stays behind to film the car speeding away, and then pans to linger on the two dead cops. […]",
   "image": "assets/stills/deviation-06.jpg",
   "credit": "Frame from Children of Men (2006), from a YouTube clip at 4:05.",
-  "credit_html": "Frame from Children of Men (2006), from a <a href=\"https://youtu.be/pOyAXPn1V9k?t=245\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:05."
+  "credit_html": "Frame from Children of Men (2006), from a <a href=\"https://youtu.be/pOyAXPn1V9k?t=245\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:05.",
+  "clips": [
+   {
+    "video": "pOyAXPn1V9k",
+    "start": 245
+   }
+  ]
  },
  {
   "id": "deviation-07",
@@ -7389,7 +7882,13 @@
   "quote": "Dahlaheid's house, the architecture of the whole place, there's nothing symmetrical. […]",
   "image": "assets/stills/deviation-07.jpg",
   "credit": "Frame from Manhunter (1986), from a YouTube clip at 2:35.",
-  "credit_html": "Frame from Manhunter (1986), from a <a href=\"https://youtu.be/HKPN5Es-Ua4?t=155\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:35."
+  "credit_html": "Frame from Manhunter (1986), from a <a href=\"https://youtu.be/HKPN5Es-Ua4?t=155\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:35.",
+  "clips": [
+   {
+    "video": "HKPN5Es-Ua4",
+    "start": 155
+   }
+  ]
  },
  {
   "id": "deviation-08",
@@ -7431,7 +7930,8 @@
   "quote": "In one particular cut (Figure 5, top row) a woman is shown turning around as if something over her shoulder has caught her attention. […]",
   "image": "",
   "credit": "",
-  "credit_html": ""
+  "credit_html": "",
+  "clips": []
  },
  {
   "id": "deviation-09",
@@ -7476,6 +7976,7 @@
   "quote": "A 1930s decoupage-based director would have cut from Kane outside Susan's room, banging on the door, to Susan gasping in bed, and then to the glass and bottle. […]",
   "image": "assets/stills/deviation-09.jpg",
   "credit": "Frame from Citizen Kane (1941), as reproduced in Bordwell (2018), p. 74, fig. 3.21.",
-  "credit_html": "Frame from Citizen Kane (1941), as reproduced in Bordwell (2018), p. 74, fig. 3.21."
+  "credit_html": "Frame from Citizen Kane (1941), as reproduced in Bordwell (2018), p. 74, fig. 3.21.",
+  "clips": []
  }
 ]
