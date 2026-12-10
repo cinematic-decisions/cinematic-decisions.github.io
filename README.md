@@ -17,6 +17,4 @@ Directing decisions from film scenes, each with what was changed and why, coded 
 
 © 2026 Autodesk, Inc. All rights reserved, except where otherwise noted.
 
-Film frames and quoted passages are third-party materials. They belong to their respective copyright holders and are not covered by the project's license. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
-The license of the data and code will be stated here.
+Film frames and quoted passages are third-party materials. They belong to their respective copyright holders and are not covered by the project's copyright. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

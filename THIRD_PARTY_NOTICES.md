@@ -2,13 +2,13 @@
 
 © 2026 Autodesk, Inc. All rights reserved, except where otherwise noted.
 
-This repository contains third-party materials: film frames (`assets/stills/`) and short quoted passages from published works (the `quote` field of `data/decisions.json` and `data/decisions.csv`). They remain the property of their respective copyright holders. They are presented for scholarly research, criticism, and analysis under the fair use provisions of Section 107 of the U.S. Copyright Act. No ownership of third-party materials is claimed, and they are not covered by the project's license.
+This repository contains third-party materials: film frames (`assets/stills/`) and short quoted passages from published works (the `quote` field of `data/decisions.json` and `data/decisions.csv`). They remain the property of their respective copyright holders. They are presented for scholarly research, criticism, and analysis under the fair use provisions of Section 107 of the U.S. Copyright Act. No ownership of third-party materials is claimed, and they are not covered by the project's copyright.
 
 | Material | Rights |
 |---|---|
-| The codebook | © 2026 Autodesk, Inc. |
-| The 177 decisions: their descriptions and codes | © 2026 Autodesk, Inc. |
-| The website code | © 2026 Autodesk, Inc. |
+| The codebook | © 2026 Autodesk, Inc. All rights reserved. |
+| The 177 decisions: their descriptions and codes | © 2026 Autodesk, Inc. All rights reserved. |
+| The website and its code | © 2026 Autodesk, Inc. All rights reserved. |
 | Film frames | The copyright holders of each film |
 | Quoted passages | The copyright holders of each quoted work |
 

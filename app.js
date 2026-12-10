@@ -225,13 +225,12 @@ function downloadView() {
 function copyrightView() {
   $('#copyright-body').innerHTML = `<h1>Copyright and fair use</h1>
     <p>© 2026 Autodesk, Inc. All rights reserved, except where otherwise noted.</p>
-    <p>Third-party materials on this site, the film frames and the quoted passages from published works, remain the property of their respective copyright holders. They are presented for scholarly research, criticism, and analysis under the fair use provisions of Section 107 of the U.S. Copyright Act. No ownership of third-party materials is claimed, and they are not covered by the license of the project's data.</p>
+    <p>Third-party materials on this site, the film frames and the quoted passages from published works, remain the property of their respective copyright holders. They are presented for scholarly research, criticism, and analysis under the fair use provisions of Section 107 of the U.S. Copyright Act. No ownership of third-party materials is claimed, and they are not covered by the project's copyright.</p>
     <h3>Who holds what</h3>
     <table class="rights"><thead><tr><th>Material</th><th>Rights</th></tr></thead><tbody>
-      <tr><td>The codebook (${M.aspects} aspects, ${M.codes} codes)</td><td>© 2026 Autodesk, Inc.</td></tr>
-      <tr><td>The ${M.decisions} decisions: their descriptions and codes</td><td>© 2026 Autodesk, Inc.</td></tr>
-      <tr><td>The website code</td><td>© 2026 Autodesk, Inc. A license will be stated here.</td></tr>
-      <tr><td>The license of the data</td><td>To be stated here.</td></tr>
+      <tr><td>The codebook (${M.aspects} aspects, ${M.codes} codes)</td><td>© 2026 Autodesk, Inc. All rights reserved.</td></tr>
+      <tr><td>The ${M.decisions} decisions: their descriptions and codes</td><td>© 2026 Autodesk, Inc. All rights reserved.</td></tr>
+      <tr><td>The website and its code</td><td>© 2026 Autodesk, Inc. All rights reserved.</td></tr>
       <tr><td>Film frames</td><td>The copyright holders of each film</td></tr>
       <tr><td>Quoted passages</td><td>The copyright holders of each quoted work</td></tr>
     </tbody></table>
