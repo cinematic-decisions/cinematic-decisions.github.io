@@ -568,6 +568,16 @@ function stamp(text) {
 	return parts.reduce(function (a, b) { return a * 60 + b; }, 0);
 }
 
+// "Bordwell, David and Thompson, Kristin. 2017. Film Art ..." -> "Bordwell et al. (2017)"
+function sourceName(one) {
+	var m = /^(.*?)\.\s*(\d{4})\.\s*([^.]*)/.exec(one.ref || "");
+	if (!m) return "Source";
+	var authors = m[1].split(" and ");
+	var last = authors[0].split(",")[0].trim();
+	var who = authors.length > 2 ? last + " et al." : authors.length === 2 ? last + " and " + authors[1].split(",")[0].trim() : last;
+	return who + " (" + m[2] + "), " + m[3].trim();
+}
+
 function sourceBlock(parent, src) {
 	var list = Array.isArray(src) ? src : (src && (src.ref || src.id) ? [src] : []);
 	if (!list.length) return;
@@ -575,7 +585,7 @@ function sourceBlock(parent, src) {
 	var row = h("div", "chiprow", "");
 	list.forEach(function (one) {
 		var at = one.page ? "p. " + one.page : (one.claim_timestamp || "");
-		var label = one.n ? "Source [" + one.n + "]" : (one.id ? "Source" : "Drawn from");
+		var label = one.n ? "Source [" + one.n + "]" : (one.id ? sourceName(one) : "Drawn from");
 		var chip = h("span", "chip src", label);
 		if (one.url) {
 			var a = document.createElement("a");
