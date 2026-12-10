@@ -121,7 +121,7 @@ function spaceView() {
   const A = aspect('craft_approach');
   const ex = (id) => D.filter((d) => d.approach === id).sort((a, b) => (b.image ? 1 : 0) - (a.image ? 1 : 0)).slice(0, 3);
   const n = (id) => D.filter((d) => d.approach === id).length;
-  let html = `<h1>Design space</h1><p>A directing decision is described along ${M.aspects} aspects. <b>Intent</b> is what the director wants, <b>approach</b> the strategy, <b>craft</b> what is operated on, and <b>effect</b> what the viewer experiences. <b>Reach</b> is how far the decision extends, and <b>entry point</b> where it began. The full definitions are in the <a href="#codebook">codebook</a>.</p>
+  let html = `<h1>Design space</h1><p>A directing decision is described along ${M.aspects} aspects. <b>Intent</b> is what the director wants, <b>approach</b> the strategy, <b>craft</b> what is operated on, and <b>effect</b> what the viewer experiences. <b>Reach</b> is how far the decision extends, and <b>entry point</b> where it began. The <a href="#codes">codes of every aspect</a> are listed below the approaches.</p>
     <p>An approach relates one element of the film to a counterpart. The ${A.codes.length} approaches below are grouped by their counterpart and by the question that separates them, each with three decisions that follow it.</p>`;
   for (const cp of A.counterparts) {
     html += `<div class="counterpart"><h2>${esc(cp.label)}</h2><p>${esc(cap(cp.gloss))}.</p>`;
@@ -147,7 +147,7 @@ function spaceView() {
 // ---------- Codebook ----------
 function codebookView() {
   const facet = Object.fromEntries(FACETS.map((f) => [f.id, f]));
-  let html = `<h1>Codebook</h1><p>Each aspect asks one question about a decision, and its codes are the possible answers. A decision can carry several codes in one aspect. The last column counts the decisions that carry each code.</p>`;
+  let html = `<h2 id="codes" style="margin-top:48px">Codes</h2><p>Each aspect asks one question about a decision, and its codes are the possible answers. A decision can carry several codes in one aspect. The last column counts the decisions that carry each code.</p>`;
   for (const a of B) {
     html += `<h3>${esc(a.name)}: ${esc(a.question)}</h3><table><thead><tr><th style="width:150px">Code</th><th>Definition</th><th>Question</th><th class="n">Decisions</th></tr></thead><tbody>`;
     let group = null;

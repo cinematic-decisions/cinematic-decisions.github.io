@@ -19,7 +19,9 @@ button { font: inherit; color: inherit; }
 .top nav a.on { color: var(--ink); border-bottom-color: var(--mark); text-decoration: none; }
 
 .page { display: none; } .page.on { display: block; }
-.wrap { max-width: 1240px; margin: 0 auto; padding: 36px 32px 64px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 36px 32px 64px; }
+.wrap p { max-width: none; }
+.aprow p { max-width: 60ch; }
 h1 { font-size: 34px; line-height: 1.15; margin: 0 0 10px; font-weight: 700; }
 h2 { font-size: 26px; margin: 0 0 12px; }
 h3 { font-size: 19px; margin: 28px 0 6px; }
