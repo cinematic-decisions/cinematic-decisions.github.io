@@ -45,9 +45,10 @@ nav .progress { padding: 4px 14px 10px; color: var(--muted); font-size: 13px; }
 .aspect { margin-bottom: 18px; }
 .aspect h3 { margin: 0; font-size: 13px; display: inline; }
 .aspect .q { color: var(--muted); font-size: 11.5px; margin: 0 0 4px; display: inline; padding-left: 6px; }
-.aspect .g { font-size: 10.5px; color: var(--muted); align-self: center; min-width: 54px; }
-.aspect .row { display: flex; flex-wrap: wrap; gap: 4px; width: 100%; }
-.chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.aspect .g { font-size: 10.5px; color: var(--muted); padding-top: 4px; }
+.aspect .row { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 4px; width: 100%; }
+.aspect .row .set { display: flex; flex-wrap: wrap; gap: 4px; }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; margin: 5px 0 0 14px; }
 .chip { padding: 2px 7px; border: 1px solid var(--c); color: var(--c); background: #fff; border-radius: 3px; font-size: 11.5px; }
 .chip.on { background: var(--c); color: #fff; }
 textarea { width: 100%; min-height: 40px; font: inherit; font-size: 12.5px; border: 1px solid #a9b7c6; border-radius: 3px; padding: 6px; }
@@ -107,7 +108,7 @@ function show() {
     let chips;
     if (grouped) {
       const groups = [...new Set(a.codes.map((c) => c.group))];
-      chips = groups.map((g) => `<div class="row"><span class="g">${esc(cap(g))}</span>${a.codes.filter((c) => c.group === g).map(btn).join('')}</div>`).join('');
+      chips = groups.map((g) => `<div class="row"><span class="g">${esc(cap(g))}</span><span class="set">${a.codes.filter((c) => c.group === g).map(btn).join('')}</span></div>`).join('');
     } else chips = a.codes.map(btn).join('');
     return `<div class="aspect"><h3 style="color:var(--${a.id})">${esc(a.name)}</h3><p class="q">${esc(a.q)}</p><div class="chips">${chips}</div></div>`;
   }).join('') + `<div class="aspect"><h3>Notes</h3><textarea id="note" placeholder="Anything unclear about this decision">${esc(S.notes[cur] || '')}</textarea></div>`;
