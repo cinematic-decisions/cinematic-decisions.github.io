@@ -38,6 +38,11 @@ nav .progress { padding: 4px 14px 10px; color: var(--muted); font-size: 13px; }
 .case dd { margin: 0; }
 .case blockquote { margin: 0; font-style: italic; }
 .kind { display: inline-block; margin-right: 8px; padding: 0 6px; border: 1px solid #a9b7c6; border-radius: 3px; font-size: 11.5px; color: var(--muted); }
+.ko { margin: 14px 0 0; padding: 12px 14px; background: #f5f7fa; border-radius: 4px; white-space: pre-line; line-height: 1.7; font-size: 13px; }
+.ko h3 { margin: 0 0 4px; font-size: 13px; }
+#lock { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: #fff; }
+#lock input { font: inherit; padding: 6px 10px; border: 1px solid #a9b7c6; border-radius: 3px; width: 240px; }
+#lock p { color: #e01e8c; min-height: 1.4em; margin: 8px 0 0; }
 .samplenote { margin: 0 0 10px; padding: 6px 10px; background: #fde6f1; border-radius: 3px; font-size: 12.5px; }
 .srclink { display: inline-block; margin-top: 4px; font-size: 12.5px; }
 .filmnote { margin: 0; color: var(--muted); font-size: 12.5px; }
@@ -95,7 +100,7 @@ function list() {
 function show() {
   const i = ITEMS.find((x) => x.n === cur);
   document.getElementById('case').innerHTML = `
-    ${i.sample ? '<p class="samplenote">Sample, already coded. It shows how a decision is coded and is not part of your 36.</p>' : ''}
+    ${i.sample && !i.ko ? '<p class="samplenote">Sample, already coded. It shows how a decision is coded and is not part of your 36.</p>' : ''}
     <div class="frame">${i.img ? `<img src="${i.img}" alt="${esc(i.film)}">` : '<span class="none">No frame for this decision</span>'}</div>
     ${i.clips.length ? `<div class="plays">${i.clips.map((c, k) => `<button class="btn light play" data-v="${c.video}" data-s="${c.start}">▶ Play the scene${i.clips.length > 1 ? ` (clip ${k + 1})` : ''}</button><a href="https://youtu.be/${c.video}?t=${c.start}" target="_blank" rel="noopener">Open on YouTube at ${Math.floor(c.start / 60)}:${String(c.start % 60).padStart(2, '0')}</a>`).join('')}</div>` : ''}
     ${i.credit ? `<p class="credit">${esc(i.credit)}</p>` : '<p class="credit"></p>'}
@@ -107,6 +112,7 @@ function show() {
       <dt>Decision</dt><dd>${esc(i.decision)}</dd>
       <dt>Effect</dt><dd>${esc(i.effect)}</dd>
     </dl>
+    ${i.ko ? `<div class="ko"><h3>코딩 근거</h3>${esc(i.ko)}</div>` : ''}
     <div class="nextrow"><button class="btn light" id="prev" ${cur === 0 ? 'disabled' : ''}>Previous</button><button class="btn" id="next">${cur === ITEMS.length - 1 ? 'Finish' : cur === 0 ? 'Start coding' : 'Next'}</button></div>`;
   const cur_ = ITEMS.find((x) => x.n === cur);
   const mine = cur_.sample || S.codes[cur] || {};
@@ -143,7 +149,8 @@ document.getElementById('download').onclick = () => {
   a.download = `cinematic-decisions-coding-${(S.coder || 'coder').replace(/\W+/g, '-').toLowerCase()}.json`;
   a.click();
 };
-show();
+if (typeof BLOB === 'undefined') show();
+
 </script>
 </body>
 </html>
