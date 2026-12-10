@@ -1,0 +1,135 @@
+{
+ "similarity": {
+  "id": "similarity-04",
+  "film": "The Lord of the Rings: The Two Towers",
+  "year": "2002",
+  "image": "assets/codebook/similarity.jpg",
+  "credit": "Frames from The Lord of the Rings: The Two Towers (2002), composed by the authors."
+ },
+ "difference": {
+  "id": "difference-05",
+  "film": "Me and Earl and the Dying Girl",
+  "year": "2015",
+  "image": "assets/codebook/difference.jpg",
+  "credit": "Frames from Me and Earl and the Dying Girl (2015), composed by the authors."
+ },
+ "repetition": {
+  "id": "repetition-01",
+  "film": "Jaws",
+  "year": "1975",
+  "image": "assets/codebook/repetition.jpg",
+  "credit": "Frames from Jaws (1975), composed by the authors."
+ },
+ "variation": {
+  "id": "variation-01",
+  "film": "Far from the Madding Crowd",
+  "year": "2015",
+  "image": "assets/codebook/variation.jpg",
+  "credit": "Frames from Far from the Madding Crowd (2015), composed by the authors."
+ },
+ "alternation": {
+  "id": "alternation-06",
+  "film": "Last Year in Marienbad",
+  "year": "1961",
+  "image": "assets/codebook/alternation.jpg",
+  "credit": ""
+ },
+ "gradation": {
+  "id": "gradation-02",
+  "film": "Pulp Fiction",
+  "year": "1994",
+  "image": "assets/codebook/gradation.jpg",
+  "credit": "Frames from Pulp Fiction (1994), composed by the authors."
+ },
+ "concealment": {
+  "id": "concealment-02",
+  "film": "Se7en",
+  "year": "1995",
+  "image": "assets/codebook/concealment.jpg",
+  "credit": "Frames from Se7en (1995), composed by the authors."
+ },
+ "privilege": {
+  "id": "privilege-08",
+  "film": "Halloween",
+  "year": "1978",
+  "image": "assets/codebook/privilege.jpg",
+  "credit": ""
+ },
+ "subjectivity": {
+  "id": "subjectivity-01",
+  "film": "Breaking the Waves",
+  "year": "1996",
+  "image": "assets/codebook/subjectivity.jpg",
+  "credit": "Frames from Breaking the Waves (1996), composed by the authors."
+ },
+ "objectivity": {
+  "id": "objectivity-09",
+  "film": "12 Years a Slave",
+  "year": "2013",
+  "image": "assets/codebook/objectivity.jpg",
+  "credit": "Frames from 12 Years a Slave (2013), composed by the authors."
+ },
+ "attraction": {
+  "id": "attraction-01",
+  "film": "Schindler's List",
+  "year": "1993",
+  "image": "assets/codebook/attraction.jpg",
+  "credit": "Frames from Schindler's List (1993), composed by the authors."
+ },
+ "distraction": {
+  "id": "distraction-08",
+  "film": "Rear Window",
+  "year": "1954",
+  "image": "assets/codebook/distraction.jpg",
+  "credit": "Frames from Rear Window (1954), composed by the authors."
+ },
+ "suspension": {
+  "id": "suspension-01",
+  "film": "Stand by Me",
+  "year": "1986",
+  "image": "assets/codebook/suspension.jpg",
+  "credit": "Frames from Stand by Me (1986), composed by the authors."
+ },
+ "release": {
+  "id": "release-01",
+  "film": "The Birds",
+  "year": "1963",
+  "image": "assets/codebook/release.jpg",
+  "credit": "Frames from The Birds (1963), composed by the authors."
+ },
+ "foreshadowing": {
+  "id": "foreshadowing-08",
+  "film": "The Shining",
+  "year": "1980",
+  "image": "assets/codebook/foreshadowing.jpg",
+  "credit": "Frames from The Shining (1980), composed by the authors."
+ },
+ "abstraction": {
+  "id": "abstraction-05",
+  "film": "M",
+  "year": "1931",
+  "image": "assets/codebook/abstraction.jpg",
+  "credit": ""
+ },
+ "symbolism": {
+  "id": "symbolism-09",
+  "film": "The Searchers",
+  "year": "1956",
+  "image": "assets/codebook/symbolism.jpg",
+  "credit": ""
+ },
+ "adherence": {
+  "id": "adherence-01",
+  "film": "Creation",
+  "year": "2009",
+  "image": "",
+  "credit": ""
+ },
+ "deviation": {
+  "id": "deviation-04",
+  "film": "The Godfather",
+  "year": "1972",
+  "image": "assets/codebook/deviation.jpg",
+  "credit": ""
+ }
+}

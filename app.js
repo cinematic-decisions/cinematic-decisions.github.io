@@ -1,3 +1,4 @@
+let EX = {};
 // Cinematic Decisions: reads data/*.json and fills the pages. One page at a time, switched by the URL hash.
 const $ = (s, el = document) => el.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -16,7 +17,8 @@ const FACETS = [
 let M, D, B, S, CS;
 const sel = {};
 
-Promise.all(['meta', 'decisions', 'codebook', 'sources', 'codebook_sources'].map((n) => fetch(`data/${n}.json`).then((r) => r.json()))).then(([m, d, b, s, cs]) => {
+Promise.all(['meta', 'decisions', 'codebook', 'sources', 'codebook_sources', 'examples'].map((n) => fetch(`data/${n}.json`).then((r) => r.json()))).then(([m, d, b, s, cs, ex]) => {
+  EX = ex;
   M = m; D = d; B = b; S = s; CS = cs;
   facetsView(); drawGrid(); spaceView(); codebookView(); sourcesView(); codebookSourcesView(); aboutView(); downloadView(); copyrightView(); route();
 });
@@ -104,8 +106,9 @@ function openDetail(id) {
     ${(d.clips || []).length ? `<div class="plays">${d.clips.map((c, k) => `<button type="button" class="play" data-v="${c.video}" data-s="${c.start}">▶ Play the scene${d.clips.length > 1 ? ` (clip ${k + 1})` : ''}</button>`).join('')}</div>` : ''}</div>
     <div class="info">
       <h2><i>${esc(d.film)}</i>${d.year ? ` (${d.year})` : ''}</h2>${d.film_note ? `<p class="filmnote">${esc(d.film_note)}</p>` : ''}
-      <p class="film">${esc(d.scene)}</p>
       <dl>
+        ${row('Film', d.plot ? `${esc(d.plot)} <span class="tmdb">(${d.tmdb ? `<a href="https://www.themoviedb.org/${d.tmdb}" target="_blank" rel="noopener">TMDB</a>` : 'TMDB'})</span>` : '')}
+        ${row('Scene', esc(d.scene))}
         ${row('Decision', esc(d.decision))}
         ${row('Effect', esc(d.effect))}
         ${row('Intent', tag('intent', d.intent))}
@@ -138,7 +141,8 @@ function spaceView() {
     for (const dim of A.dimensions.filter((x) => x.group === cp.id)) {
       html += `<div class="dim"><h4>${esc(dim.label)} <span class="dq">${esc(dim.question)}</span></h4>`;
       for (const c of A.codes.filter((x) => x.subgroup === dim.id)) {
-        html += `<div class="aprow"><div class="name">${ic('approach', c.id)}${cap(c.id)}</div><div><p>${esc(cap(c.definition))}.</p><p class="q">${esc(c.question)}</p></div></div>`;
+        const ex = EX[c.id];
+        html += `<div class="aprow"><div class="name">${ic('approach', c.id)}${cap(c.id)}</div><div><p>${esc(cap(c.definition))}.</p><p class="q">${esc(c.question)}</p>${ex ? `<a class="ex" href="#decisions/${ex.id}"><img src="${ex.image}" alt="${esc(ex.film)}" loading="lazy"><span><i>${esc(ex.film)}</i>${ex.year ? ` (${ex.year})` : ''}</span></a>` : ''}</div></div>`;
       }
       html += '</div>';
     }
@@ -199,9 +203,11 @@ function codebookSourcesView() {
 // ---------- About and data ----------
 function aboutView() {
   $('#about-body').innerHTML = `<h1>About</h1>
-    <p>Cinematic Decisions is the companion dataset of <i>Towards Cinematic-Driven Design: Operationalizing Film Directing Decisions</i>, by Hye-Young Jo (University of Colorado Boulder), David Ledo, Hilmar Koch, George Fitzmaurice, and Frederik Brudy (Autodesk Research).</p>
+    <p>Cinematic Decisions is the companion dataset of <i>Towards Cinematic-Driven Design: A Design Space of Cinematic Decisions for Video Authoring</i>, by Hye-Young Jo (University of Colorado Boulder), David Ledo, Hilmar Koch, George Fitzmaurice, and Frederik Brudy (Autodesk Research).</p>
     <h3>How it was made</h3>
-    <p>We drew on ${M.codebook_works} sources, from filmmaking manuals and film theory to film psychology, practitioner interviews, and film analysis, to build a design space for directing. We wrote it down as a codebook of ${M.aspects} aspects and ${M.codes} codes. We then went back to the sources and collected the decisions they analyse in a specific film scene, keeping only those that say both what was changed and why. In all, ${M.decision_works} of the sources gave ${M.decisions} such decisions. We coded each one with the codebook, and a second, independent pass checked every code.</p>
+    <p>We drew on ${M.codebook_works} sources, from filmmaking manuals and film theory to film psychology, practitioner interviews, and film analysis, to build a design space for directing. We wrote it down as a codebook of ${M.aspects} aspects and ${M.codes} codes. We then went back to the sources and collected the decisions they analyse in a specific film scene, keeping only those that say both what was changed and why. In all, ${M.decision_works} sources gave ${M.decisions} such decisions, and we coded each one with the codebook.</p>
+    <h3>Film descriptions</h3>
+    <p>The one-paragraph description of each film comes from The Movie Database (TMDB). This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
     <h3>Film frames and quotes</h3>
     <p>Frames and quotes are reproduced for scholarly analysis, and we kept them to what the analysis needs. Each frame sits next to the analysis of the decision in that scene and names where it was taken from. Only frames from the films are shown. We left out figures and annotations made by the sources' authors, and images carrying a channel's logo or captions, so ${D.length - D.filter((d) => d.image).length} decisions have no frame for now. Frames are reduced to at most 640 pixels wide. Quotes are cut to one short sentence, with the location of the full passage. See <a href="#copyright">Copyright and fair use</a>.</p>
 `;

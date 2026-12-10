@@ -132,3 +132,7 @@ h3 .dq { font-family: var(--serif); font-size: 16px; }
 .chip .ic { height: 1.2em; }
 .aprow .name .ic { height: 1em; margin-right: 6px; }
 .filmnote { margin: 0; color: var(--muted); font-size: 14px; }
+
+.aprow .ex { display: inline-flex; flex-direction: column; gap: 4px; margin: 6px 0 10px; max-width: 420px; color: var(--muted); font: 12.5px var(--sans); text-decoration: none; }
+.aprow .ex img { width: auto; max-width: 100%; max-height: 220px; align-self: flex-start; border-radius: 3px; }
+.detail .tmdb, .detail .tmdb a { color: var(--muted); font: 12px var(--sans); }
