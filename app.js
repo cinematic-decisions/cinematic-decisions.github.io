@@ -23,10 +23,13 @@ Promise.all(['meta', 'decisions', 'codebook', 'sources'].map((n) => fetch(`data/
 
 function route() {
   const [id, arg] = (location.hash.slice(1) || 'gallery').split('/');
-  const page = document.getElementById(id)?.classList.contains('page') ? id : 'gallery';
+  const target = document.getElementById(id);
+  const page = target?.classList.contains('page') ? id : target?.closest('.page')?.id || 'gallery';
   document.querySelectorAll('.page').forEach((p) => p.classList.toggle('on', p.id === page));
   document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + page));
-  if (page === 'gallery' && arg) openDetail(arg); else window.scrollTo(0, 0);
+  if (page === 'gallery' && arg) openDetail(arg);
+  else if (target && page !== id) target.scrollIntoView();
+  else window.scrollTo(0, 0);
 }
 addEventListener('hashchange', route);
 
