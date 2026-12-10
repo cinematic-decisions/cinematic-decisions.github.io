@@ -108,3 +108,4 @@ td.n { text-align: right; font-variant-numeric: tabular-nums; width: 80px; }
   .aprow { grid-template-columns: minmax(0, 1fr); }
   .wrap { padding: 24px 16px 48px; }
 }
+[id] { scroll-margin-top: 70px; }
