@@ -3,10 +3,10 @@
 <head>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Explore — Cinematic Decisions</title>
+	<title>Flow of decisions — Cinematic Decisions</title>
 	<link rel="icon" href="data:,">
 	<link rel="stylesheet" href="style.css" />
-	<link rel="stylesheet" href="explore.css" />
+	<link rel="stylesheet" href="flow.css" />
 	<script src="data.js"></script>
 	<script src="space-shim.js"></script>
 	<script src="sankey.js"></script>
@@ -17,8 +17,7 @@
 	<header id="head">
 		<nav class="site">
 			<a class="brand" href="../#decisions">Cinematic Decisions</a>
-			<a href="../#decisions">Decisions</a>
-			<a class="on" href="./">Explore</a>
+			<a class="on" href="../#decisions">Decisions</a>
 			<a href="../#decision-sources">Decision sources</a>
 			<a href="../#codebook">Codebook</a>
 			<a href="../#codebook-sources">Codebook sources</a>
@@ -27,6 +26,7 @@
 		</nav>
 		<h1><span id="count"></span></h1>
 		<nav id="controls">
+			<span class="views"><a href="../#decisions">Gallery</a><a class="on" href="./">Flow</a></span>
 			<button id="all" onclick="selectAll()">select all</button>
 			<button id="counts" onclick="toggleCounts()">show numbers</button>
 			<button id="details" onclick="toggleDetails()">hide details</button>
