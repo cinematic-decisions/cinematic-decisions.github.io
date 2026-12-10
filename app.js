@@ -13,21 +13,21 @@ const FACETS = [
   { id: 'reach', field: (d) => d.reach, cls: 'reach' },
   { id: 'entry_point', field: (d) => d.entry_point, cls: 'entry' },
 ];
-let M, D, B, S;
+let M, D, B, S, CS;
 const sel = {};
 
-Promise.all(['meta', 'decisions', 'codebook', 'sources'].map((n) => fetch(`data/${n}.json`).then((r) => r.json()))).then(([m, d, b, s]) => {
-  M = m; D = d; B = b; S = s;
-  facetsView(); drawGrid(); spaceView(); codebookView(); sourcesView(); aboutView(); route();
+Promise.all(['meta', 'decisions', 'codebook', 'sources', 'codebook_sources'].map((n) => fetch(`data/${n}.json`).then((r) => r.json()))).then(([m, d, b, s, cs]) => {
+  M = m; D = d; B = b; S = s; CS = cs;
+  facetsView(); drawGrid(); spaceView(); codebookView(); sourcesView(); codebookSourcesView(); aboutView(); route();
 });
 
 function route() {
-  const [id, arg] = (location.hash.slice(1) || 'gallery').split('/');
+  const [id, arg] = (location.hash.slice(1) || 'decisions').split('/');
   const target = document.getElementById(id);
-  const page = target?.classList.contains('page') ? id : target?.closest('.page')?.id || 'gallery';
+  const page = target?.classList.contains('page') ? id : target?.closest('.page')?.id || 'decisions';
   document.querySelectorAll('.page').forEach((p) => p.classList.toggle('on', p.id === page));
   document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + page));
-  if (page === 'gallery' && arg) openDetail(arg);
+  if (page === 'decisions' && arg) openDetail(arg);
   else if (target && page !== id) target.scrollIntoView();
   else window.scrollTo(0, 0);
 }
@@ -86,7 +86,7 @@ function drawGrid() {
   $('#grid').innerHTML = rows.map((d) => `<button type="button" class="card" data-id="${d.id}">${frame(d)}<p class="why">${esc(d.decision)}</p><span class="film"><i>${esc(d.film)}</i>${d.year ? ` (${d.year})` : ''}</span>${chips(d)}</button>`).join('') ||
     '<p class="muted">No decision matches these filters. Clear one to see more.</p>';
 }
-$('#grid').addEventListener('click', (e) => { const c = e.target.closest('.card'); if (c) location.hash = `gallery/${c.dataset.id}`; });
+$('#grid').addEventListener('click', (e) => { const c = e.target.closest('.card'); if (c) location.hash = `decisions/${c.dataset.id}`; });
 
 // ---------- Detail ----------
 const dlg = $('#detail');
@@ -116,7 +116,7 @@ function openDetail(id) {
   if (!dlg.open) dlg.showModal();
   $('.close', dlg).addEventListener('click', () => dlg.close());
 }
-dlg.addEventListener('close', () => { if (location.hash.startsWith('#gallery/')) history.replaceState(null, '', '#gallery'); });
+dlg.addEventListener('close', () => { if (location.hash.startsWith('#decisions/')) history.replaceState(null, '', '#decisions'); });
 dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
 
 // ---------- Design space ----------
@@ -124,14 +124,14 @@ function spaceView() {
   const A = aspect('craft_approach');
   const ex = (id) => D.filter((d) => d.approach === id).sort((a, b) => (b.image ? 1 : 0) - (a.image ? 1 : 0)).slice(0, 3);
   const n = (id) => D.filter((d) => d.approach === id).length;
-  let html = `<h1>Design space</h1><p>A directing decision is described along ${M.aspects} aspects. <b>Intent</b> is what the director wants, <b>approach</b> the strategy, <b>craft</b> what is operated on, and <b>effect</b> what the viewer experiences. <b>Reach</b> is how far the decision extends, and <b>entry point</b> where it began. The <a href="#codes">codes of every aspect</a> are listed below the approaches.</p>
+  let html = `<h1>Codebook</h1><p>The codebook describes a directing decision along ${M.aspects} aspects. <b>Intent</b> is what the director wants, <b>approach</b> the strategy, <b>craft</b> what is operated on, and <b>effect</b> what the viewer experiences. <b>Reach</b> is how far the decision extends, and <b>entry point</b> where it began. The <a href="#codes">codes of every aspect</a> are listed below the approaches.</p>
     <p>An approach relates one element of the film to a counterpart. The ${A.codes.length} approaches below are grouped by their counterpart and by the question that separates them, each with three decisions that follow it.</p>`;
   for (const cp of A.counterparts) {
     html += `<div class="counterpart"><h2>${esc(cp.label)}</h2><p>${esc(cap(cp.gloss))}.</p>`;
     for (const dim of A.dimensions.filter((x) => x.group === cp.id)) {
       html += `<div class="dim"><h4>${esc(dim.label)}: ${esc(dim.question)}</h4>`;
       for (const c of A.codes.filter((x) => x.subgroup === dim.id)) {
-        html += `<div class="aprow"><div><div class="name">${cap(c.id)}</div><p>${esc(cap(c.definition))}.</p><p class="q">${esc(c.question)}</p><a class="more" href="#gallery" data-approach="${c.id}">All ${n(c.id)} decisions</a></div>
+        html += `<div class="aprow"><div><div class="name">${cap(c.id)}</div><p>${esc(cap(c.definition))}.</p><p class="q">${esc(c.question)}</p><a class="more" href="#decisions" data-approach="${c.id}">All ${n(c.id)} decisions</a></div>
           <div class="thumbs">${ex(c.id).map((d) => `<button type="button" data-id="${d.id}">${frame(d)}<i>${esc(d.film)}</i>${d.year ? ` (${d.year})` : ''}</button>`).join('')}</div></div>`;
       }
       html += '</div>';
@@ -141,9 +141,9 @@ function spaceView() {
   const el = $('#space-body');
   el.innerHTML = html;
   el.addEventListener('click', (e) => {
-    const t = e.target.closest('button[data-id]'); if (t) { location.hash = `gallery/${t.dataset.id}`; return; }
+    const t = e.target.closest('button[data-id]'); if (t) { location.hash = `decisions/${t.dataset.id}`; return; }
     const m = e.target.closest('a[data-approach]');
-    if (m) { e.preventDefault(); const b = $(`#facets button[data-f="craft_approach"][data-c="${m.dataset.approach}"]`); Object.keys(sel).forEach((k) => (sel[k] = '')); document.querySelectorAll('#facets button.on').forEach((x) => x.classList.remove('on')); b.click(); location.hash = 'gallery'; }
+    if (m) { e.preventDefault(); const b = $(`#facets button[data-f="craft_approach"][data-c="${m.dataset.approach}"]`); Object.keys(sel).forEach((k) => (sel[k] = '')); document.querySelectorAll('#facets button.on').forEach((x) => x.classList.remove('on')); b.click(); location.hash = 'decisions'; }
   });
 }
 
@@ -162,7 +162,7 @@ function codebookView() {
     }
     html += '</tbody></table>';
   }
-  $('#codebook-body').innerHTML = html;
+  $('#codes-body').innerHTML = html;
 }
 
 // ---------- Sources ----------
@@ -171,9 +171,22 @@ function sourcesView() {
   for (const [k, s] of Object.entries(S)) (works[s.work] ||= []).push(k);
   const n = (k) => D.filter((d) => d.source === k).length;
   const rows = Object.values(works).map((ks) => ks.map((k) => ({ k, s: S[k] }))).sort((x, y) => author(x[0].s).localeCompare(author(y[0].s)));
-  $('#sources-body').innerHTML = `<h1>Sources</h1><p>The ${M.decision_works} works the ${M.decisions} decisions come from. Editions and collected essays of one work are listed together.</p>
+  $('#sources-body').innerHTML = `<h1>Decision sources</h1><p>The ${M.decision_works} works the ${M.decisions} <a href="#decisions">decisions</a> come from, each analysing directing decisions in named film scenes. Editions and collected essays of one work are listed together.</p>
     <table><thead><tr><th>Author</th><th>Title</th><th>Year</th><th>Type</th><th class="n">Decisions</th></tr></thead><tbody>${rows.map((w) => w.map(({ k, s }, i) =>
       `<tr><td>${i ? '' : esc(author(s))}</td><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : `<i>${esc(s.title)}</i>`}</td><td>${esc(s.year)}</td><td>${cap(s.type)}</td><td class="n">${n(k)}</td></tr>`).join('')).join('')}</tbody></table>`;
+}
+
+// ---------- Codebook sources ----------
+function codebookSourcesView() {
+  const ROLES = ['Craft vocabulary', 'Approach definitions', 'Approach induction'];
+  const GLOSS = { 'Craft vocabulary': 'the parameters and presets under each craft', 'Approach definitions': 'the definitions the approaches build on', 'Approach induction': 'decision-effect excerpts from which the approaches were grouped' };
+  const rows = Object.values(CS).sort((x, y) => author(x).localeCompare(author(y)) || String(x.year).localeCompare(String(y.year)));
+  const n = (r) => rows.filter((x) => x.roles.includes(r)).length;
+  $('#cbsources-body').innerHTML = `<h1>Codebook sources</h1>
+    <p>The ${M.codebook_works} works the <a href="#codebook">codebook</a> was built from: filmmaking manuals, film theory, film psychology, practitioner interviews, and film analysis. The design space was developed from the directing decisions stated across all of them. Some also gave a specific part of the codebook:</p>
+    <ul>${ROLES.map((r) => `<li><b>${r}</b> (${n(r)}): ${GLOSS[r]}.</li>`).join('')}</ul>
+    <table><thead><tr><th>Author</th><th>Title</th><th>Year</th><th>Type</th><th>Also gave</th></tr></thead><tbody>${rows.map((s) =>
+      `<tr><td>${esc(author(s))}</td><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : `<i>${esc(s.title)}</i>`}</td><td>${esc(s.year)}</td><td>${cap(s.type)}</td><td>${s.roles.filter((r) => ROLES.includes(r)).join(', ')}</td></tr>`).join('')}</tbody></table>`;
 }
 
 // ---------- About and data ----------
@@ -186,7 +199,8 @@ function aboutView() {
     <ul>
       <li><a href="data/decisions.csv">decisions.csv</a> and <a href="data/decisions.json">decisions.json</a>: the ${M.decisions} decisions with their codes, source, location, and a short quote.</li>
       <li><a href="data/codebook.json">codebook.json</a>: the ${M.aspects} aspects and their codes.</li>
-      <li><a href="data/sources.json">sources.json</a>: the sources the decisions come from.</li>
+      <li><a href="data/sources.json">sources.json</a>: the ${M.decision_works} works the decisions come from.</li>
+      <li><a href="data/codebook_sources.json">codebook_sources.json</a>: the ${M.codebook_works} works the codebook was built from.</li>
     </ul>
     <h3>Film frames and quotes</h3>
     <p>Film frames are reproduced for scholarly analysis of the directing decisions they show, and each names where it was taken from. They remain the property of their rights holders and are not covered by the license of the data. Only frames from the films are shown; figures and annotations made by the authors of the sources are not. Quotes are kept to one short sentence, with the location of the full passage.</p>
