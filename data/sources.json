@@ -6,6 +6,7 @@
   "venue": "Focal Press (Butterworth Group)",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "work": "arijon1976grammar"
  },
  "arnheim1957filmasart": {
@@ -15,6 +16,7 @@
   "venue": "University of California Press",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "work": "arnheim1957filmasart"
  },
  "arnheim1974art": {
@@ -24,6 +26,7 @@
   "venue": "University of California Press",
   "type": "book",
   "url": "",
+  "category": "film-psychology",
   "work": "arnheim1974art"
  },
  "baker2024": {
@@ -33,6 +36,7 @@
   "venue": "Screen International",
   "type": "article",
   "url": "https://www.screendaily.com/features/sean-baker-breaks-down-four-key-scenes-from-anora-i-always-encourage-my-actors-to-improvise/5201265.article",
+  "category": "practitioner-interview",
   "work": "baker2024"
  },
  "bellantoni2005purple": {
@@ -42,6 +46,7 @@
   "venue": "Focal Press",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "work": "bellantoni2005purple"
  },
  "benjaminb2006childrenofmen": {
@@ -51,6 +56,7 @@
   "venue": "American Cinematographer (ASC)",
   "type": "article",
   "url": "https://theasc.com/article/children-of-men-humanitys-last-hope/",
+  "category": "practitioner-interview",
   "work": "benjaminb2006childrenofmen"
  },
  "block2008visual": {
@@ -60,6 +66,7 @@
   "venue": "Focal Press (Elsevier)",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "work": "block2008visual"
  },
  "bordwell1985narration": {
@@ -69,6 +76,7 @@
   "venue": "University of Wisconsin Press",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "work": "bordwell1985narration"
  },
  "bordwell2005figures": {
@@ -78,6 +86,7 @@
   "venue": "University of California Press",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "work": "bordwell2005figures"
  },
  "bordwell2017filmart": {
@@ -87,6 +96,7 @@
   "venue": "McGraw-Hill Education",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "work": "bordwell2017filmart"
  },
  "bordwell2018style": {
@@ -96,6 +106,7 @@
   "venue": "Irvington Way Institute Press",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "work": "bordwell2018style"
  },
  "brunick2013low": {
@@ -105,6 +116,7 @@
   "venue": "Psychocinematics: Exploring Cognition at the Movies (ed. Shimamura), Oxford University Press, ch. 7",
   "type": "chapter",
   "url": "",
+  "category": "film-psychology",
   "work": "brunick2013low"
  },
  "chatman1978story": {
@@ -114,6 +126,7 @@
   "venue": "Cornell University Press",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "work": "chatman1978story"
  },
  "chatman1990coming": {
@@ -123,6 +136,7 @@
   "venue": "Cornell University Press",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "work": "chatman1990coming"
  },
  "chion2019audiovision": {
@@ -132,6 +146,7 @@
   "venue": "Columbia University Press",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "work": "chion2019audiovision"
  },
  "coppola1974theconversation": {
@@ -141,6 +156,7 @@
   "venue": "Filmmakers Newsletter, Vol. 7 No. 7 (int. Brian De Palma), repr. Scraps from the Loft",
   "type": "article",
   "url": "https://scrapsfromtheloft.com/movies/the-making-of-the-conversation-an-interview-with-francis-ford-coppola/",
+  "category": "practitioner-interview",
   "work": "coppola1974theconversation"
  },
  "directorschair2019carpenter": {
@@ -150,6 +166,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "work": "directorschair2019carpenter"
  },
  "directorschair2019mann": {
@@ -159,6 +176,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "work": "directorschair2019mann"
  },
  "eisenstein1949filmform": {
@@ -168,6 +186,7 @@
   "venue": "Harcourt, Brace & World (ed./trans. Jay Leyda)",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "work": "eisenstein1949filmform"
  },
  "frost2020cinematography": {
@@ -177,6 +196,7 @@
   "venue": "Michael Wiese Productions",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "work": "frost2020cinematography"
  },
  "hurbischerrier2018voice": {
@@ -186,6 +206,7 @@
   "venue": "Routledge",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "work": "hurbischerrier2018voice"
  },
  "justonemorething2025breakingrules": {
@@ -195,6 +216,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "work": "justonemorething2025breakingrules"
  },
  "karlin2013track": {
@@ -204,6 +226,7 @@
   "venue": "Routledge",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "work": "karlin2013track"
  },
  "landis2012filmcraft": {
@@ -213,6 +236,7 @@
   "venue": "Focal Press",
   "type": "book",
   "url": "",
+  "category": "practitioner-interview",
   "work": "landis2012filmcraft"
  },
  "lfts2020parasite": {
@@ -222,6 +246,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "work": "lfts2020parasite"
  },
  "mast1985filmtheory": {
@@ -231,6 +256,7 @@
   "venue": "Oxford University Press",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "work": "mast1985filmtheory"
  },
  "mcclean2007digital": {
@@ -240,6 +266,7 @@
   "venue": "The MIT Press",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "work": "mcclean2007digital"
  },
  "mercado2011eye": {
@@ -249,6 +276,7 @@
   "venue": "Routledge",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "work": "mercado2011eye"
  },
  "mercado2019language": {
@@ -258,6 +286,7 @@
   "venue": "Routledge",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "work": "mercado2019language"
  },
  "mitchell2015itfollows": {
@@ -267,6 +296,7 @@
   "venue": "Slate (int. Kyle Buchanan)",
   "type": "article",
   "url": "https://slate.com/culture/2015/03/it-follows-spoiler-interview-with-director-david-robert-mitchell.html",
+  "category": "practitioner-interview",
   "work": "mitchell2015itfollows"
  },
  "moviesexplained2025signatureshot": {
@@ -276,6 +306,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "work": "moviesexplained2025signatureshot"
  },
  "nagib2009realism": {
@@ -285,6 +316,7 @@
   "venue": "Palgrave Macmillan",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "work": "nagib2009realism"
  },
  "pudovkin1926editing": {
@@ -294,6 +326,7 @@
   "venue": "in Pudovkin, Film Technique and Film Acting (Vision Press, 1949), the \"relational editing\" section",
   "type": "chapter",
   "url": "",
+  "category": "filmmaking-manual",
   "work": "pudovkin1949film"
  },
  "pudovkin1929asynchronism": {
@@ -303,6 +336,7 @@
   "venue": "in Pudovkin, Film Technique and Film Acting (Vision Press, 1949), pp.155-165",
   "type": "chapter",
   "url": "",
+  "category": "filmmaking-manual",
   "work": "pudovkin1949film"
  },
  "rabiger2013directing": {
@@ -312,6 +346,7 @@
   "venue": "Focal Press",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "work": "rabiger2020directing"
  },
  "rabiger2020directing": {
@@ -321,6 +356,7 @@
   "venue": "Routledge",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "work": "rabiger2020directing"
  },
  "schaefer1984masters": {
@@ -330,6 +366,7 @@
   "venue": "University of California Press",
   "type": "book",
   "url": "",
+  "category": "practitioner-interview",
   "work": "schaefer1984masters"
  },
  "shimamura2013psychocinematics": {
@@ -339,6 +376,7 @@
   "venue": "Oxford University Press",
   "type": "book",
   "url": "",
+  "category": "film-psychology",
   "work": "shimamura2013psychocinematics"
  },
  "smith2012attentional": {
@@ -348,6 +386,7 @@
   "venue": "Projections (Berghahn Journals)",
   "type": "paper",
   "url": "",
+  "category": "film-psychology",
   "work": "smith2012attentional"
  },
  "sonnenschein2001sound": {
@@ -357,6 +396,7 @@
   "venue": "Michael Wiese Productions",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "work": "sonnenschein2001sound"
  },
  "studiobinder2019fincher": {
@@ -366,6 +406,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "work": "studiobinder2019fincher"
  },
  "studiobinder2020cameraangles": {
@@ -375,6 +416,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "work": "studiobinder2020cameraangles"
  },
  "studiobinder2020cameramovement": {
@@ -384,6 +426,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "work": "studiobinder2020cameramovement"
  },
  "studiobinder2020camerarigs": {
@@ -393,6 +436,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "work": "studiobinder2020camerarigs"
  },
  "studiobinder2020kubrick": {
@@ -402,6 +446,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "work": "studiobinder2020kubrick"
  },
  "studiobinder2021refn": {
@@ -411,6 +456,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "work": "studiobinder2021refn"
  },
  "studiobinder2021shyamalan": {
@@ -420,6 +466,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "work": "studiobinder2021shyamalan"
  },
  "studiobinder2022ptalater": {
@@ -429,6 +476,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "work": "studiobinder2022ptalater"
  },
  "studiobinder2022spielberg": {
@@ -438,6 +486,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "work": "studiobinder2022spielberg"
  },
  "studiobinder2022wesandersonediting": {
@@ -447,6 +496,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "work": "studiobinder2022wesandersonediting"
  },
  "studiobinder2023lightingpt2": {
@@ -456,6 +506,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "work": "studiobinder2023lightingpt2"
  },
  "studiobinder2024ffcoppola": {
@@ -465,6 +516,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "work": "studiobinder2024ffcoppola"
  },
  "studiobinder2025carpenter": {
@@ -474,6 +526,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "work": "studiobinder2025carpenter"
  },
  "studiobinder2025productiondesign": {
@@ -483,6 +536,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "work": "studiobinder2025productiondesign"
  },
  "studiobinder2026ridleyscott": {
@@ -492,6 +546,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "work": "studiobinder2026ridleyscott"
  },
  "tarantino1994positif": {
@@ -501,6 +556,7 @@
   "venue": "Positif, Issue 405, Nov. 1994 (int. Michel Ciment and Hubert Niogret, Cannes), repr. Scraps from the Loft",
   "type": "article",
   "url": "https://scrapsfromtheloft.com/movies/tarantino-interview-cannes-1994/",
+  "category": "practitioner-interview",
   "work": "tarantino1994positif"
  },
  "tgeatwork2022insler": {
@@ -510,6 +566,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "work": "tgeatwork2022insler"
  },
  "tgeatwork2024resdogs": {
@@ -519,6 +576,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "work": "tgeatwork2024resdogs"
  },
  "thompson1988glassarmor": {
@@ -528,6 +586,7 @@
   "venue": "Princeton University Press",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "work": "thompson1988glassarmor"
  },
  "truby2007anatomy": {
@@ -537,6 +596,7 @@
   "venue": "Farrar, Straus and Giroux",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "work": "truby2007anatomy"
  },
  "ung2025lighting": {
@@ -546,6 +606,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "work": "ung2025lighting"
  },
  "vansijll2005cinematic": {
@@ -555,6 +616,7 @@
   "venue": "Michael Wiese Productions",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "work": "vansijll2005cinematic"
  },
  "weston2021directing": {
@@ -564,6 +626,7 @@
   "venue": "Michael Wiese Productions",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "work": "weston2021directing"
  },
  "yewdall2012practical": {
@@ -573,6 +636,7 @@
   "venue": "Focal Press",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "work": "yewdall2012practical"
  }
 }

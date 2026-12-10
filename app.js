@@ -165,15 +165,23 @@ function codebookView() {
   $('#codes-body').innerHTML = html;
 }
 
+// Kinds of source, as the paper names them; counted per work.
+const KINDS = [['filmmaking-manual', 'filmmaking manual', 'filmmaking manuals'], ['film-theory', 'film theory work', 'film theory works'],
+  ['film-psychology', 'film psychology work', 'film psychology works'], ['practitioner-interview', 'practitioner interview', 'practitioner interviews'],
+  ['film-analysis', 'film analysis', 'film analyses']];
+const kindLabel = (c) => cap((KINDS.find((k) => k[0] === c) || [c, c])[1]);
+const kindLine = (works) => KINDS.map(([id, one, many]) => [works.filter((w) => w.category === id).length, one, many])
+  .filter(([n]) => n).sort((a, b) => b[0] - a[0]).map(([n, one, many]) => `${n} ${n === 1 ? one : many}`).join(', ').replace(/, ([^,]*)$/, ', and $1');
+
 // ---------- Sources ----------
 function sourcesView() {
   const works = {};
   for (const [k, s] of Object.entries(S)) (works[s.work] ||= []).push(k);
   const n = (k) => D.filter((d) => d.source === k).length;
   const rows = Object.values(works).map((ks) => ks.map((k) => ({ k, s: S[k] }))).sort((x, y) => author(x[0].s).localeCompare(author(y[0].s)));
-  $('#sources-body').innerHTML = `<h1>Decision sources</h1><p>The ${M.decision_works} works the ${M.decisions} <a href="#decisions">decisions</a> come from, each analysing directing decisions in named film scenes. Editions and collected essays of one work are listed together.</p>
-    <table><thead><tr><th>Author</th><th>Title</th><th>Year</th><th>Type</th><th class="n">Decisions</th></tr></thead><tbody>${rows.map((w) => w.map(({ k, s }, i) =>
-      `<tr><td>${i ? '' : esc(author(s))}</td><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : `<i>${esc(s.title)}</i>`}</td><td>${esc(s.year)}</td><td>${cap(s.type)}</td><td class="n">${n(k)}</td></tr>`).join('')).join('')}</tbody></table>`;
+  $('#sources-body').innerHTML = `<h1>Decision sources</h1><p>The ${M.decision_works} works the ${M.decisions} <a href="#decisions">decisions</a> come from: ${kindLine(rows.map((w) => w[0].s))}. Each analyses directing decisions in named film scenes. Editions and collected essays of one work are listed together.</p>
+    <table><thead><tr><th>Author</th><th>Title</th><th>Year</th><th>Kind</th><th>Format</th><th class="n">Decisions</th></tr></thead><tbody>${rows.map((w) => w.map(({ k, s }, i) =>
+      `<tr><td>${i ? '' : esc(author(s))}</td><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : `<i>${esc(s.title)}</i>`}</td><td>${esc(s.year)}</td><td>${i ? '' : kindLabel(s.category)}</td><td>${cap(s.type)}</td><td class="n">${n(k)}</td></tr>`).join('')).join('')}</tbody></table>`;
 }
 
 // ---------- Codebook sources ----------
@@ -183,10 +191,10 @@ function codebookSourcesView() {
   const rows = Object.values(CS).sort((x, y) => author(x).localeCompare(author(y)) || String(x.year).localeCompare(String(y.year)));
   const n = (r) => rows.filter((x) => x.roles.includes(r)).length;
   $('#cbsources-body').innerHTML = `<h1>Codebook sources</h1>
-    <p>The ${M.codebook_works} works the <a href="#codebook">codebook</a> was built from: filmmaking manuals, film theory, film psychology, practitioner interviews, and film analysis. The design space was developed from the directing decisions stated across all of them. Some also gave a specific part of the codebook:</p>
+    <p>The ${M.codebook_works} works the <a href="#codebook">codebook</a> was built from: ${kindLine(rows)}. The design space was developed from the directing decisions stated across all of them. Some also gave a specific part of the codebook:</p>
     <ul>${ROLES.map((r) => `<li><b>${r}</b> (${n(r)}): ${GLOSS[r]}.</li>`).join('')}</ul>
-    <table><thead><tr><th>Author</th><th>Title</th><th>Year</th><th>Type</th><th>Also gave</th></tr></thead><tbody>${rows.map((s) =>
-      `<tr><td>${esc(author(s))}</td><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : `<i>${esc(s.title)}</i>`}</td><td>${esc(s.year)}</td><td>${cap(s.type)}</td><td>${s.roles.filter((r) => ROLES.includes(r)).join(', ')}</td></tr>`).join('')}</tbody></table>`;
+    <table><thead><tr><th>Author</th><th>Title</th><th>Year</th><th>Kind</th><th>Format</th><th>Also gave</th></tr></thead><tbody>${rows.map((s) =>
+      `<tr><td>${esc(author(s))}</td><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : `<i>${esc(s.title)}</i>`}</td><td>${esc(s.year)}</td><td>${kindLabel(s.category)}</td><td>${cap(s.type)}</td><td>${s.roles.filter((r) => ROLES.includes(r)).join(', ')}</td></tr>`).join('')}</tbody></table>`;
 }
 
 // ---------- About and data ----------

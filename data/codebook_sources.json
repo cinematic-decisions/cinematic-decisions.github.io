@@ -6,6 +6,7 @@
   "venue": "University of California Press",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Craft vocabulary",
    "Approach induction",
@@ -19,6 +20,7 @@
   "venue": "Focal Press (Butterworth Group)",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Craft vocabulary",
    "Approach induction",
@@ -32,6 +34,7 @@
   "venue": "Focal Press (Elsevier)",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Craft vocabulary",
    "Approach definitions",
@@ -46,6 +49,7 @@
   "venue": "McGraw-Hill Education",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "roles": [
    "Craft vocabulary",
    "Approach definitions",
@@ -60,6 +64,7 @@
   "venue": "Psychocinematics: Exploring Cognition at the Movies (ed. Shimamura), Oxford University Press, ch. 7",
   "type": "chapter",
   "url": "",
+  "category": "film-psychology",
   "roles": [
    "Craft vocabulary",
    "Approach induction",
@@ -73,6 +78,7 @@
   "venue": "Columbia University Press",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "roles": [
    "Craft vocabulary",
    "Approach induction",
@@ -86,6 +92,7 @@
   "venue": "Michael Wiese Productions",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Craft vocabulary",
    "Decision statements"
@@ -98,6 +105,7 @@
   "venue": "Routledge",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Craft vocabulary",
    "Decision statements"
@@ -110,6 +118,7 @@
   "venue": "Michael Wiese Productions",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Craft vocabulary",
    "Approach induction",
@@ -123,6 +132,7 @@
   "venue": "Allworth Press",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Craft vocabulary",
    "Approach induction",
@@ -136,6 +146,7 @@
   "venue": "Cine/Grafic Publications",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Craft vocabulary",
    "Approach induction",
@@ -149,6 +160,7 @@
   "venue": "Routledge",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Craft vocabulary",
    "Approach induction",
@@ -162,6 +174,7 @@
   "venue": "Silman-James Press",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Craft vocabulary",
    "Approach induction",
@@ -175,6 +188,7 @@
   "venue": "Routledge",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Craft vocabulary",
    "Approach induction",
@@ -188,6 +202,7 @@
   "venue": "Michael Wiese Productions",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Craft vocabulary",
    "Decision statements"
@@ -200,6 +215,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Craft vocabulary",
    "Decision statements"
@@ -212,6 +228,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Craft vocabulary",
    "Decision statements"
@@ -224,6 +241,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Craft vocabulary",
    "Decision statements"
@@ -236,6 +254,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Craft vocabulary",
    "Decision statements"
@@ -248,6 +267,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Craft vocabulary",
    "Decision statements"
@@ -260,6 +280,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Craft vocabulary",
    "Approach induction",
@@ -273,6 +294,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Craft vocabulary",
    "Approach induction",
@@ -286,6 +308,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Craft vocabulary",
    "Decision statements"
@@ -298,6 +321,7 @@
   "venue": "VIDART",
   "type": "book",
   "url": "https://www.amazon.com/dp/B0DBQCV4Y4",
+  "category": "filmmaking-manual",
   "roles": [
    "Craft vocabulary",
    "Approach induction",
@@ -311,6 +335,7 @@
   "venue": "Princeton University Press",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "roles": [
    "Craft vocabulary",
    "Approach induction",
@@ -324,6 +349,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Craft vocabulary",
    "Approach induction",
@@ -337,6 +363,7 @@
   "venue": "Michael Wiese Productions",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Craft vocabulary",
    "Approach induction",
@@ -350,6 +377,7 @@
   "venue": "University of California Press",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "roles": [
    "Approach definitions",
    "Approach induction",
@@ -363,6 +391,7 @@
   "venue": "University of California Press",
   "type": "book",
   "url": "",
+  "category": "film-psychology",
   "roles": [
    "Approach definitions",
    "Approach induction",
@@ -376,6 +405,7 @@
   "venue": "Harcourt, Brace & World (ed./trans. Jay Leyda)",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "roles": [
    "Approach definitions",
    "Approach induction",
@@ -389,6 +419,7 @@
   "venue": "Bonanza Books",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Approach definitions",
    "Approach induction",
@@ -402,6 +433,7 @@
   "venue": "Michael Wiese Productions",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Approach definitions",
    "Approach induction",
@@ -415,6 +447,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -427,6 +460,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -439,6 +473,7 @@
   "venue": "Focal Press",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -451,6 +486,7 @@
   "venue": "Irvington Way Institute Press",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -463,6 +499,7 @@
   "venue": "Cornell University Press",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -475,6 +512,7 @@
   "venue": "Cornell University Press",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -487,6 +525,7 @@
   "venue": "CINECATic",
   "type": "blog",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -499,6 +538,7 @@
   "venue": "Filmmakers Newsletter, Vol. 7 No. 7 (int. Brian De Palma), repr. Scraps from the Loft",
   "type": "article",
   "url": "https://scrapsfromtheloft.com/movies/the-making-of-the-conversation-an-interview-with-francis-ford-coppola/",
+  "category": "practitioner-interview",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -511,6 +551,7 @@
   "venue": "Cambridge University Press",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -523,6 +564,7 @@
   "venue": "Psychonomic Bulletin & Review",
   "type": "paper",
   "url": "",
+  "category": "film-psychology",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -535,6 +577,7 @@
   "venue": "Routledge",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -547,6 +590,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -559,6 +603,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -571,6 +616,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -583,6 +629,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -595,6 +642,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -607,6 +655,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -619,6 +668,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -631,6 +681,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -643,6 +694,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -655,6 +707,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -667,6 +720,7 @@
   "venue": "Filmmaker Magazine",
   "type": "article",
   "url": "https://filmmakermagazine.com/archives/issues/winter2004/features/exterminating_angel.php",
+  "category": "practitioner-interview",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -679,6 +733,7 @@
   "venue": "Psychological Research (Springer)",
   "type": "paper",
   "url": "",
+  "category": "film-psychology",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -691,6 +746,7 @@
   "venue": "Projections (Berghahn Journals)",
   "type": "paper",
   "url": "",
+  "category": "film-psychology",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -703,6 +759,7 @@
   "venue": "Cinema: Journal of Philosophy and the Moving Image, no. 3",
   "type": "paper",
   "url": "",
+  "category": "film-theory",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -715,6 +772,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -727,6 +785,7 @@
   "venue": "The MIT Press",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -739,6 +798,7 @@
   "venue": "Slate (int. Kyle Buchanan)",
   "type": "article",
   "url": "https://slate.com/culture/2015/03/it-follows-spoiler-interview-with-director-david-robert-mitchell.html",
+  "category": "practitioner-interview",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -751,6 +811,7 @@
   "venue": "University of California Press",
   "type": "book",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -763,6 +824,7 @@
   "venue": "Oxford University Press",
   "type": "book",
   "url": "",
+  "category": "film-psychology",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -775,6 +837,7 @@
   "venue": "Projections (Berghahn Journals)",
   "type": "paper",
   "url": "",
+  "category": "film-psychology",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -787,6 +850,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -799,6 +863,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -811,6 +876,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -823,6 +889,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -835,6 +902,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -847,6 +915,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -859,6 +928,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -871,6 +941,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -883,6 +954,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -895,6 +967,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -907,6 +980,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -919,6 +993,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -931,6 +1006,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -943,6 +1019,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -955,6 +1032,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -967,6 +1045,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -979,6 +1058,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -991,6 +1071,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -1003,6 +1084,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -1015,6 +1097,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -1027,6 +1110,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -1039,6 +1123,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -1051,6 +1136,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -1063,6 +1149,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -1075,6 +1162,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -1087,6 +1175,7 @@
   "venue": "Farrar, Straus and Giroux",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -1099,6 +1188,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Approach induction",
    "Decision statements"
@@ -1111,6 +1201,7 @@
   "venue": "Screen International",
   "type": "article",
   "url": "https://www.screendaily.com/features/sean-baker-breaks-down-four-key-scenes-from-anora-i-always-encourage-my-actors-to-improvise/5201265.article",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1122,6 +1213,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1133,6 +1225,7 @@
   "venue": "American Cinematographer (ASC)",
   "type": "article",
   "url": "https://theasc.com/article/children-of-men-humanitys-last-hope/",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1144,6 +1237,7 @@
   "venue": "University of Wisconsin Press",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "roles": [
    "Decision statements"
   ]
@@ -1155,6 +1249,7 @@
   "venue": "University of California Press",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "roles": [
    "Decision statements"
   ]
@@ -1166,6 +1261,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1177,6 +1273,7 @@
   "venue": "Praeger",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "roles": [
    "Decision statements"
   ]
@@ -1188,6 +1285,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1199,6 +1297,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1210,6 +1309,7 @@
   "venue": "Crown",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Decision statements"
   ]
@@ -1221,6 +1321,7 @@
   "venue": "Focal Press",
   "type": "book",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1232,6 +1333,7 @@
   "venue": "BFI (int. Sandra Hebron)",
   "type": "article",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1243,6 +1345,7 @@
   "venue": "Oxford University Press",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "roles": [
    "Decision statements"
   ]
@@ -1254,6 +1357,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1265,6 +1369,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1276,6 +1381,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1287,6 +1393,7 @@
   "venue": "Palgrave Macmillan",
   "type": "book",
   "url": "",
+  "category": "film-theory",
   "roles": [
    "Decision statements"
   ]
@@ -1298,6 +1405,7 @@
   "venue": "American Cinematographer (ASC)",
   "type": "article",
   "url": "https://theasc.com/article/saving-private-ryan-cinematography-kaminski/",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1309,6 +1417,7 @@
   "venue": "Focal Press",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Decision statements"
   ]
@@ -1320,6 +1429,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1331,6 +1441,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1342,6 +1453,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1353,6 +1465,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1364,6 +1477,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1375,6 +1489,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1386,6 +1501,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1397,6 +1513,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1408,6 +1525,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1419,6 +1537,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1430,6 +1549,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1441,6 +1561,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1452,6 +1573,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1463,6 +1585,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1474,6 +1597,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1485,6 +1609,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1496,6 +1621,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1507,6 +1633,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1518,6 +1645,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1529,6 +1657,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1540,6 +1669,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1551,6 +1681,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1562,6 +1693,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1573,6 +1705,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1584,6 +1717,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1595,6 +1729,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1606,6 +1741,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1617,6 +1753,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "film-analysis",
   "roles": [
    "Decision statements"
   ]
@@ -1628,6 +1765,7 @@
   "venue": "Palgrave Communications (Springer Nature)",
   "type": "paper",
   "url": "",
+  "category": "film-psychology",
   "roles": [
    "Decision statements"
   ]
@@ -1639,6 +1777,7 @@
   "venue": "Positif, Issue 405, Nov. 1994 (int. Michel Ciment and Hubert Niogret, Cannes), repr. Scraps from the Loft",
   "type": "article",
   "url": "https://scrapsfromtheloft.com/movies/tarantino-interview-cannes-1994/",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1650,6 +1789,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1661,6 +1801,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1672,6 +1813,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1683,6 +1825,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1694,6 +1837,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1705,6 +1849,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1716,6 +1861,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1727,6 +1873,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1738,6 +1885,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1749,6 +1897,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1760,6 +1909,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1771,6 +1921,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1782,6 +1933,7 @@
   "venue": "YouTube",
   "type": "video",
   "url": "",
+  "category": "practitioner-interview",
   "roles": [
    "Decision statements"
   ]
@@ -1793,6 +1945,7 @@
   "venue": "Russian Formalist Criticism: Four Essays (ed. Lemon & Reis), University of Nebraska Press, pp.61-95",
   "type": "chapter",
   "url": "",
+  "category": "film-theory",
   "roles": [
    "Decision statements"
   ]
@@ -1804,6 +1957,7 @@
   "venue": "Focal Press",
   "type": "book",
   "url": "",
+  "category": "filmmaking-manual",
   "roles": [
    "Decision statements"
   ]
