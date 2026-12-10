@@ -19,7 +19,7 @@ button { font: inherit; color: inherit; }
 .top nav a.on { color: var(--ink); border-bottom-color: var(--mark); text-decoration: none; }
 
 .page { display: none; } .page.on { display: block; }
-.wrap { max-width: 1040px; padding: 36px 28px 64px; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 36px 32px 64px; }
 h1 { font-size: 34px; line-height: 1.15; margin: 0 0 10px; font-weight: 700; }
 h2 { font-size: 26px; margin: 0 0 12px; }
 h3 { font-size: 19px; margin: 28px 0 6px; }
@@ -81,9 +81,10 @@ dialog::backdrop { background: rgba(20, 30, 45, .5); }
 .counterpart > p { color: var(--muted); }
 .dim { margin: 16px 0 0; }
 .dim h4 { margin: 0 0 2px; font: 600 15px var(--sans); color: var(--muted); }
-.aprow { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 18px; padding: 14px 0; border-top: 1px solid var(--head); }
+.aprow { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 28px; padding: 14px 0; border-top: 1px solid var(--head); }
 .aprow .name { font-size: 20px; font-weight: 700; color: var(--approach); }
-.aprow .q { color: var(--muted); font-size: 15px; margin-top: 4px; }
+.aprow p { font-size: 15.5px; line-height: 1.45; margin: 4px 0 6px; }
+.aprow .q { color: var(--muted); font-size: 14.5px; }
 .aprow .more { font: 13.5px var(--sans); }
 .thumbs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 8px; }
 .thumbs button { border: 0; padding: 0; background: none; cursor: pointer; text-align: left; font-size: 14px; color: var(--muted); }
