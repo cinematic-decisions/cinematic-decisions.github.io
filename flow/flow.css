@@ -14,3 +14,5 @@ nav.site { flex-basis: 100%; }
 figure.still { margin: 8px 0 12px; }
 figure.still img { width: 100%; height: auto; display: block; }
 figure.still figcaption { font-size: 11.5px; color: #6e7f91; margin-top: 4px; }
+#tip { position: absolute; z-index: 40; max-width: 320px; padding: 6px 9px; background: #1f2730; color: #fff; border-radius: 3px; line-height: 1.4; pointer-events: none; box-shadow: 0 2px 10px rgba(20, 30, 45, .25); }
+#tip[hidden] { display: none; }
