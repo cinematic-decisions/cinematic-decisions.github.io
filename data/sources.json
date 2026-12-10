@@ -409,6 +409,16 @@
   "category": "film-analysis",
   "work": "studiobinder2019fincher"
  },
+ "studiobinder2019inglourious": {
+  "title": "Inglourious Basterds — How Tarantino Keeps You Hooked",
+  "author": "StudioBinder",
+  "year": "2019",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "https://www.youtube.com/watch?v=DB5DN-nV1PM",
+  "category": "film-analysis",
+  "work": "studiobinder2019inglourious"
+ },
  "studiobinder2020cameraangles": {
   "title": "Ultimate Guide to Camera Angles: Every Camera Shot Explained [Shot List, Ep. 3]",
   "author": "StudioBinder",
@@ -558,6 +568,16 @@
   "url": "https://scrapsfromtheloft.com/movies/tarantino-interview-cannes-1994/",
   "category": "practitioner-interview",
   "work": "tarantino1994positif"
+ },
+ "tarantino2010pipe": {
+  "title": "Quentin Tarantino Explains the Pipe Scene in Inglorious Basterds",
+  "author": "Tarantino, Quentin",
+  "year": "2010",
+  "venue": "YouTube",
+  "type": "video",
+  "url": "https://www.youtube.com/watch?v=q_g7O7W-IUg",
+  "category": "practitioner-interview",
+  "work": "tarantino2010pipe"
  },
  "tgeatwork2022insler": {
   "title": "David Fincher’s 1st Assistant Editor Knows",
