@@ -38,7 +38,8 @@ p { margin: 0 0 12px; max-width: 74ch; }
 .facet h4 { margin: 0 0 6px; font: 600 14px var(--sans); }
 .facet button { display: grid; grid-template-columns: minmax(0, 1fr) 54px 26px; align-items: center; gap: 6px; width: 100%; padding: 2px 4px; border: 0; background: none; text-align: left; cursor: pointer; border-radius: 2px; }
 .facet button:hover { background: var(--panel); }
-.facet button.on { background: var(--panel); box-shadow: inset 2px 0 0 var(--mark); font-weight: 600; }
+.facet button.on { background: color-mix(in srgb, currentColor 12%, white); font-weight: 600; }
+.facet button.on .bar { opacity: 1; }
 .facet button .bar { height: 6px; background: currentColor; opacity: .55; justify-self: start; }
 .facet button .lab { color: var(--ink); }
 .facet button .n { color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
