@@ -1,7 +1,7 @@
 /* Cinematic Decisions. Colours follow the paper: one ink per aspect, magenta for selection as in the paper's figure overlays. */
 :root {
   --ink: #1f2730; --muted: #6e7f91; --rule: #a9b7c6; --panel: #f5f7fa; --head: #dde4ec; --link: #1341ad; --mark: #e01e8c;
-  --intent: #078b8a; --approach: #1341ad; --craft: #2291da; --effect: #a72d8d; --reach: #d45713; --entry: #b07a06;
+  --intent: #078b8a; --approach: #1341ad; --craft: #2291da; --effect: #6f42b0; --reach: #d45713; --entry: #b07a06;
   --serif: "Libertinus Serif", "Linux Libertine O", "Linux Libertine", Georgia, "Times New Roman", serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
 }
