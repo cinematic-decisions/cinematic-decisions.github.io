@@ -2313,7 +2313,10 @@
    "Setting ▸ Type",
    "Camera ▸ Subject position"
   ],
-  "preset": [],
+  "preset": [
+   "Setting ▸ Type ▸ Knife rack",
+   "Camera ▸ Subject position ▸ Above character's head"
+  ],
   "effect_type": [
    "cognitive"
   ],
@@ -4325,14 +4328,23 @@
    "narrative"
   ],
   "craft": [
-   "sound-effects"
+   "sound-effects",
+   "music"
   ],
   "parameter": [
    "Sound effects ▸ Type",
    "Sound ▸ Prominence",
-   "Sound ▸ Pace"
+   "Sound ▸ Rhythm"
   ],
-  "preset": [],
+  "preset": [
+   "Sound effects ▸ Type ▸ Dosimeter crackling",
+   "Sound effects ▸ Type ▸ Flashlight whirring",
+   "Sound effects ▸ Type ▸ Labored breathing",
+   "Sound effects ▸ Type ▸ Splashing boots",
+   "Sound ▸ Prominence ▸ Foreground",
+   "Sound ▸ Prominence ▸ Background",
+   "Sound ▸ Rhythm ▸ Irregular"
+  ],
   "effect_type": [
    "affective",
    "cognitive"
