@@ -2299,7 +2299,8 @@
   "approach": "foreshadowing",
   "also": [
    "adherence",
-   "symbolism"
+   "symbolism",
+   "repetition"
   ],
   "intent": [
    "narrative"
@@ -2317,7 +2318,8 @@
    "cognitive"
   ],
   "reach": [
-   "between-sequences"
+   "between-sequences",
+   "frame"
   ],
   "entry_point": [
    "goal"
