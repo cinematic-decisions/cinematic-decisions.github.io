@@ -5041,7 +5041,11 @@
   "decision": "A secondary couple in the foreground, seen from behind, mirrors the main action. The woman's head turn copies Su-jeong's. She slides aside as Su-jeong takes Jae-hoon's place. The boy restraining her drinking echoes Yeong-su pressing Su-jeong to drink. The film keeps all of it in one distant take and never cuts to the couple.",
   "effect": "The bodily echoes underline each turn of the main action. They form a subdued counterpoint, a 'gradation of emphasis'. This would be lost if the couple were given their own shots.",
   "approach": "similarity",
-  "also": [],
+  "also": [
+   "difference",
+   "attraction",
+   "adherence"
+  ],
   "intent": [
    "narrative",
    "aesthetic"
@@ -5056,14 +5060,24 @@
    "Character ▸ Depth",
    "Character ▸ Body orientation",
    "Editing ▸ Duration",
-   "Camera ▸ Shot size"
+   "Camera ▸ Shot size",
+   "Camera ▸ Distance"
   ],
-  "preset": [],
+  "preset": [
+   "Character ▸ Movement ▸ Mirrored head turns and lateral movements",
+   "Character ▸ Depth ▸ Staggered",
+   "Character ▸ Body orientation ▸ Back (foreground couple)",
+   "Camera ▸ Shot size ▸ Group framing",
+   "Camera ▸ Distance ▸ Middle distance",
+   "Editing ▸ Duration ▸ Long"
+  ],
   "effect_type": [
-   "perceptual"
+   "perceptual",
+   "cognitive"
   ],
   "reach": [
-   "frame"
+   "frame",
+   "shot"
   ],
   "entry_point": [
    "unknown"
@@ -5073,9 +5087,14 @@
   "location": "Staging and Style, opening dinner-table discussion",
   "quote": "Here the echoes underscore the moment-by-moment turns of action. […]",
   "image": "assets/stills/similarity-06.jpg",
-  "credit": "Frames from The Virgin Stripped Bare by Her Bachelors (Oh, Su-jeong!) (2000), as reproduced in Bordwell (2005), p. 21, figs. 1.16 and 1.17.",
-  "credit_html": "Frames from The Virgin Stripped Bare by Her Bachelors (Oh, Su-jeong!) (2000), as reproduced in Bordwell (2005), p. 21, figs. 1.16 and 1.17.",
-  "clips": [],
+  "credit": "Frames from The Virgin Stripped Bare by Her Bachelors (Oh, Su-jeong!) (2000), as reproduced in Bordwell (2005), p. 21, figs. 1.16 and 1.17. Scene from a YouTube clip at 4:40.",
+  "credit_html": "Frames from The Virgin Stripped Bare by Her Bachelors (Oh, Su-jeong!) (2000), as reproduced in Bordwell (2005), p. 21, figs. 1.16 and 1.17. Scene from a <a href=\"https://youtu.be/TvGVlspxW98?t=280\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:40.",
+  "clips": [
+   {
+    "video": "TvGVlspxW98",
+    "start": 280
+   }
+  ],
   "plot": "When filmmaker Young-soo introduces writer Soo-jung to his friend Jae-hoon, he unintentionally creates a love triangle. While Jae-hoon pursues Soo-jung, Young-soo clashes with his crew. Yet, just as the story appears to end, it starts all over again, this time with plenty of variations.",
   "tmdb": "movie/54690"
  },
