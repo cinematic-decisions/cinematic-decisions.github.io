@@ -5679,11 +5679,11 @@
   "effect": "The pair of bookend images charts her transformation. An innocent, playful girl becomes a distant, unapproachable embodiment of the nation, a symbol of self-sacrifice.",
   "approach": "variation",
   "also": [
-   "symbolism"
+   "symbolism",
+   "attraction"
   ],
   "intent": [
    "narrative",
-   "affective",
    "thematic"
   ],
   "craft": [
@@ -5696,18 +5696,25 @@
    "Camera ▸ Field of view",
    "Camera ▸ Depth of field",
    "Lighting ▸ Direction",
-   "Character ▸ Silhouette",
    "Character ▸ Intensity",
+   "Character ▸ Arc",
    "Setting ▸ Location type"
   ],
   "preset": [
-   "Camera ▸ Field of view ▸ Narrow"
+   "Setting ▸ Location type ▸ Exterior → Interior",
+   "Character ▸ Intensity ▸ Restrained (closing shot)",
+   "Character ▸ Arc ▸ Innocent and playful → Distant and emotionless",
+   "Lighting ▸ Direction ▸ Back (opening shot)",
+   "Camera ▸ Field of view ▸ Normal/slightly narrow → Narrow",
+   "Camera ▸ Depth of field ▸ Shallow (opening shot)"
   ],
   "effect_type": [
-   "cognitive"
+   "cognitive",
+   "perceptual"
   ],
   "reach": [
-   "between-sequences"
+   "between-sequences",
+   "frame"
   ],
   "entry_point": [
    "unknown"
