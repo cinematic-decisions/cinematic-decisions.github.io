@@ -7876,7 +7876,10 @@
    "Editing ▸ Order",
    "Editing ▸ Duration"
   ],
-  "preset": [],
+  "preset": [
+   "Editing ▸ Order ▸ Sleeping → Awakening → Rising",
+   "Editing ▸ Duration ▸ Second shot timed to establish the intermediate pose"
+  ],
   "effect_type": [
    "perceptual",
    "cognitive"
@@ -7891,10 +7894,15 @@
   "source_also": "",
   "location": "A Dialectic Approach to Film Form, II.B Illogical, Example 3",
   "quote": "In the thunder of the Potemkin's guns, a marble lion leaps up, in protest against the bloodshed on the Odessa steps (see Figure 8). […]",
-  "image": "",
-  "credit": "",
-  "credit_html": "",
-  "clips": [],
+  "image": "assets/stills/symbolism-02.jpg",
+  "credit": "Frames from Battleship Potemkin (1925), from a YouTube clip at 0:07 and 0:08. Scene from a YouTube clip at 0:00.",
+  "credit_html": "Frames from Battleship Potemkin (1925), from a <a href=\"https://youtu.be/eIpP7mpnoWM?t=7\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:07 and 0:08. Scene from a <a href=\"https://youtu.be/eIpP7mpnoWM?t=0\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:00.",
+  "clips": [
+   {
+    "video": "eIpP7mpnoWM",
+    "start": 0
+   }
+  ],
   "plot": "In the midst of the Russian Revolution of 1905, the crew of the battleship Potemkin revolt against the brutal, tyrannical regime of the vessel's officers. The resulting street demonstration in Odessa brings on a police massacre.",
   "tmdb": "movie/643"
  },
