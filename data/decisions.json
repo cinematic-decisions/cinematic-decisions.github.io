@@ -4348,9 +4348,14 @@
   "location": "Chapter 10, Psychoacoustics and Sound's Narrative Contribution",
   "quote": "The one thing that will help us understand what these guys are feeling inside is the sound of the dosimeter increasing in intensity, the deeper this tremendously contaminated water gets. […]",
   "image": "assets/stills/gradation-10.jpg",
-  "credit": "Frame from Chernobyl (TV series, Episodes 2 and 3) (2019), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 176, fig. 10-5.",
-  "credit_html": "Frame from Chernobyl (TV series, Episodes 2 and 3) (2019), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 176, fig. 10-5.",
-  "clips": [],
+  "credit": "Frame from Chernobyl (TV series, Episodes 2 and 3) (2019), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 176, fig. 10-5. Scene from a YouTube clip at 0:48.",
+  "credit_html": "Frame from Chernobyl (TV series, Episodes 2 and 3) (2019), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 176, fig. 10-5. Scene from a <a href=\"https://youtu.be/aqSzh3ceays?t=48\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:48.",
+  "clips": [
+   {
+    "video": "aqSzh3ceays",
+    "start": 48
+   }
+  ],
   "plot": "The true story of one of the worst man-made catastrophes in history: the catastrophic nuclear accident at Chernobyl. A tale of the brave men and women who sacrificed to save Europe from unimaginable disaster.",
   "tmdb": "tv/87108"
  },
