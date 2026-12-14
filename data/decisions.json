@@ -4247,7 +4247,10 @@
    "Editing ▸ Order",
    "Setting ▸ Type"
   ],
-  "preset": [],
+  "preset": [
+   "Setting ▸ Type ▸ Religious statues / idols",
+   "Editing ▸ Order ▸ Increasing discrepancy from the concept of God"
+  ],
   "effect_type": [
    "cognitive"
   ],
@@ -8065,12 +8068,12 @@
   "location": "Section on artistic use of projection upon a plane surface, 'a notable example'",
   "quote": "All at once the heavy iron bars of the grating cover the whole screen—the whole view. […]",
   "image": "assets/stills/symbolism-06.jpg",
-  "credit": "Frame from The Ghost That Never Returns (dir. Abram Room) (1930), from a YouTube clip at 34:46.",
-  "credit_html": "Frame from The Ghost That Never Returns (dir. Abram Room) (1930), from a <a href=\"https://youtu.be/5BJolyg6wwI?t=2086\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 34:46.",
+  "credit": "Frame from The Ghost That Never Returns (dir. Abram Room) (1930), from a YouTube clip at 34:46. Scene from a YouTube clip at 34:20.",
+  "credit_html": "Frame from The Ghost That Never Returns (dir. Abram Room) (1930), from a <a href=\"https://youtu.be/5BJolyg6wwI?t=2086\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 34:46. Scene from a <a href=\"https://youtu.be/5BJolyg6wwI?t=2060\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 34:20.",
   "clips": [
    {
     "video": "5BJolyg6wwI",
-    "start": 2086
+    "start": 2060
    }
   ],
   "plot": "The rebel leader Jose Real is allowed to leave prison for one day to visit his family. But it is a ruse to make him reveal the whereabouts of his rebel gang. This existential drama disguised as a saga about the proletarian struggle presents a lonely and insecure individual who is challenged to act more heroically than he is prepared to, but who constantly questions his confidence and loyalties.",
