@@ -166,7 +166,7 @@ function codebookView() {
     html += '</tbody></table>';
   }
   const areas = [...new Set(PR.map((p) => p.area))];
-  html += `<h2 id="parameters" style="margin-top:48px">Craft parameters</h2><p>Under the nine craft subareas, ${PR.length} parameters name what a director can set, each with a question and preset values. The sound parameters apply to voice, music, and sound effects alike.</p>`;
+  html += `<h2 id="parameters" style="margin-top:48px">Craft parameters</h2><p>Under the nine craft subareas, ${PR.length} parameters name what a director can set, each with a question and preset values. The sound parameters apply to voice, music, and sound effects alike, and a decision names the one it uses them for, as in Music ▸ Prominence.</p>`;
   for (const ar of areas) {
     html += `<h3>${esc(ar)}</h3><table><thead><tr><th style="width:170px">Parameter</th><th>Question</th><th>Presets</th></tr></thead><tbody>`;
     let sub_ = null;

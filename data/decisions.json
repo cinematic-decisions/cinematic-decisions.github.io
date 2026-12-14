@@ -81,7 +81,7 @@
    "Camera ▸ Camera movement",
    "Editing ▸ Duration",
    "Character ▸ Depth",
-   "Sound ▸ Prominence"
+   "Voice ▸ Prominence"
   ],
   "preset": [
    "Camera ▸ Depth of field ▸ Deep",
@@ -132,7 +132,7 @@
    "Camera ▸ Camera movement",
    "Character ▸ Movement",
    "Character ▸ Depth",
-   "Sound ▸ Screen presence",
+   "Voice ▸ Screen presence",
    "Editing ▸ Duration"
   ],
   "preset": [
@@ -265,9 +265,9 @@
   ],
   "parameter": [
    "Sound effects ▸ Type",
-   "Sound ▸ Prominence",
-   "Sound ▸ Temporal shape",
-   "Sound ▸ Screen presence"
+   "Sound effects ▸ Prominence",
+   "Sound effects ▸ Temporal shape",
+   "Sound effects ▸ Screen presence"
   ],
   "preset": [],
   "effect_type": [
@@ -315,7 +315,7 @@
   "parameter": [
    "Music ▸ Mood",
    "Music ▸ Style",
-   "Sound ▸ Diegesis"
+   "Music ▸ Diegesis"
   ],
   "preset": [],
   "effect_type": [
@@ -364,7 +364,8 @@
    "music"
   ],
   "parameter": [
-   "Sound ▸ Diegesis",
+   "Voice ▸ Diegesis",
+   "Music ▸ Diegesis",
    "Music ▸ Mood"
   ],
   "preset": [],
@@ -555,7 +556,7 @@
    "Editing ▸ Order",
    "Editing ▸ Cutting rate",
    "Camera ▸ Shot size",
-   "Sound ▸ Screen presence"
+   "Music ▸ Screen presence"
   ],
   "preset": [],
   "effect_type": [
@@ -605,9 +606,9 @@
    "editing"
   ],
   "parameter": [
-   "Sound ▸ Rhythm",
-   "Sound ▸ Pitch",
-   "Sound ▸ Temporal shape",
+   "Music ▸ Rhythm",
+   "Music ▸ Pitch",
+   "Music ▸ Temporal shape",
    "Editing ▸ Order"
   ],
   "preset": [
@@ -654,8 +655,9 @@
    "sound-effects"
   ],
   "parameter": [
-   "Sound ▸ Prominence",
-   "Sound ▸ Diegesis",
+   "Music ▸ Prominence",
+   "Sound effects ▸ Prominence",
+   "Music ▸ Diegesis",
    "Music ▸ Mood",
    "Sound effects ▸ Type"
   ],
@@ -709,7 +711,7 @@
    "Editing ▸ Transition",
    "Camera ▸ Focus",
    "Character ▸ Gaze direction",
-   "Sound ▸ Reverb"
+   "Voice ▸ Reverb"
   ],
   "preset": [],
   "effect_type": [
@@ -1050,7 +1052,7 @@
    "Camera ▸ Camera movement",
    "Editing ▸ Duration",
    "Editing ▸ Transition",
-   "Sound ▸ Screen presence"
+   "Sound effects ▸ Screen presence"
   ],
   "preset": [
    "Editing ▸ Duration ▸ Long"
@@ -1530,7 +1532,8 @@
    "Character ▸ Gaze direction",
    "Character ▸ Movement",
    "Camera ▸ Distance",
-   "Sound ▸ Screen presence",
+   "Voice ▸ Screen presence",
+   "Sound effects ▸ Screen presence",
    "Sound effects ▸ Type"
   ],
   "preset": [],
@@ -1685,7 +1688,8 @@
    "sound-effects"
   ],
   "parameter": [
-   "Sound ▸ Screen presence",
+   "Voice ▸ Screen presence",
+   "Sound effects ▸ Screen presence",
    "Editing ▸ Transition",
    "Camera ▸ Shot size",
    "Sound effects ▸ Type"
@@ -1733,14 +1737,14 @@
    "sound-effects"
   ],
   "parameter": [
-   "Sound ▸ Timbre",
-   "Sound ▸ Temporal shape",
-   "Sound ▸ Diegesis",
+   "Music ▸ Timbre",
+   "Music ▸ Temporal shape",
+   "Music ▸ Diegesis",
    "Sound effects ▸ Type",
-   "Sound ▸ Prominence"
+   "Sound effects ▸ Prominence"
   ],
   "preset": [
-   "Sound ▸ Temporal shape ▸ Sustained"
+   "Music ▸ Temporal shape ▸ Sustained"
   ],
   "effect_type": [
    "perceptual",
@@ -2219,7 +2223,7 @@
    "music"
   ],
   "parameter": [
-   "Sound ▸ Timbre",
+   "Music ▸ Timbre",
    "Music ▸ Style",
    "Music ▸ Mood"
   ],
@@ -2590,7 +2594,7 @@
    "music"
   ],
   "parameter": [
-   "Sound ▸ Diegesis",
+   "Music ▸ Diegesis",
    "Music ▸ Mood"
   ],
   "preset": [],
@@ -2640,7 +2644,7 @@
   ],
   "parameter": [
    "Sound effects ▸ Type",
-   "Sound ▸ Timbre"
+   "Sound effects ▸ Timbre"
   ],
   "preset": [],
   "effect_type": [
@@ -2928,9 +2932,9 @@
    "sound-effects"
   ],
   "parameter": [
-   "Sound ▸ Prominence",
+   "Voice ▸ Prominence",
    "Sound effects ▸ Type",
-   "Sound ▸ Pitch"
+   "Sound effects ▸ Pitch"
   ],
   "preset": [],
   "effect_type": [
@@ -3083,7 +3087,7 @@
   ],
   "parameter": [
    "Camera ▸ Position",
-   "Sound ▸ Screen presence"
+   "Voice ▸ Screen presence"
   ],
   "preset": [],
   "effect_type": [
@@ -3134,7 +3138,7 @@
   ],
   "parameter": [
    "Sound effects ▸ Type",
-   "Sound ▸ Screen presence"
+   "Sound effects ▸ Screen presence"
   ],
   "preset": [],
   "effect_type": [
@@ -3336,7 +3340,7 @@
   "parameter": [
    "Sound effects ▸ Type",
    "Voice ▸ Intelligibility",
-   "Sound ▸ Screen presence"
+   "Voice ▸ Screen presence"
   ],
   "preset": [],
   "effect_type": [
@@ -3382,15 +3386,15 @@
    "editing"
   ],
   "parameter": [
-   "Sound ▸ Screen presence",
+   "Sound effects ▸ Screen presence",
    "Sound effects ▸ Type",
-   "Sound ▸ Rhythm",
+   "Sound effects ▸ Rhythm",
    "Camera ▸ Shot size",
    "Camera ▸ Camera movement",
    "Editing ▸ Order"
   ],
   "preset": [
-   "Sound ▸ Screen presence ▸ Offscreen"
+   "Sound effects ▸ Screen presence ▸ Offscreen"
   ],
   "effect_type": [
    "cognitive",
@@ -3539,7 +3543,8 @@
   ],
   "parameter": [
    "Sound effects ▸ Type",
-   "Sound ▸ Diegesis"
+   "Voice ▸ Diegesis",
+   "Sound effects ▸ Diegesis"
   ],
   "preset": [],
   "effect_type": [
@@ -3587,7 +3592,7 @@
   "parameter": [
    "Music ▸ Style",
    "Music ▸ Mood",
-   "Sound ▸ Prominence"
+   "Music ▸ Prominence"
   ],
   "preset": [],
   "effect_type": [
@@ -3795,8 +3800,8 @@
   ],
   "parameter": [
    "Music ▸ Mood",
-   "Sound ▸ Rhythm",
-   "Sound ▸ Prominence",
+   "Music ▸ Rhythm",
+   "Music ▸ Prominence",
    "Camera ▸ Time scale"
   ],
   "preset": [],
@@ -3845,8 +3850,8 @@
   ],
   "parameter": [
    "Sound effects ▸ Type",
-   "Sound ▸ Prominence",
-   "Sound ▸ Pitch",
+   "Sound effects ▸ Prominence",
+   "Sound effects ▸ Pitch",
    "Voice ▸ Intelligibility"
   ],
   "preset": [],
@@ -4037,10 +4042,10 @@
    "sound-effects"
   ],
   "parameter": [
-   "Sound ▸ Pitch",
-   "Sound ▸ Pace",
+   "Music ▸ Pitch",
+   "Music ▸ Pace",
    "Music ▸ Mood",
-   "Sound ▸ Prominence"
+   "Sound effects ▸ Prominence"
   ],
   "preset": [],
   "effect_type": [
@@ -4135,7 +4140,7 @@
    "editing"
   ],
   "parameter": [
-   "Sound ▸ Prominence",
+   "Sound effects ▸ Prominence",
    "Sound effects ▸ Type",
    "Camera ▸ Shot size",
    "Editing ▸ Order"
@@ -4333,17 +4338,18 @@
   ],
   "parameter": [
    "Sound effects ▸ Type",
-   "Sound ▸ Prominence",
-   "Sound ▸ Rhythm"
+   "Sound effects ▸ Prominence",
+   "Music ▸ Prominence",
+   "Sound effects ▸ Rhythm"
   ],
   "preset": [
    "Sound effects ▸ Type ▸ Dosimeter crackling",
    "Sound effects ▸ Type ▸ Flashlight whirring",
    "Sound effects ▸ Type ▸ Labored breathing",
    "Sound effects ▸ Type ▸ Splashing boots",
-   "Sound ▸ Prominence ▸ Foreground",
-   "Sound ▸ Prominence ▸ Background",
-   "Sound ▸ Rhythm ▸ Irregular"
+   "Sound effects ▸ Prominence ▸ Foreground",
+   "Music ▸ Prominence ▸ Background",
+   "Sound effects ▸ Rhythm ▸ Irregular"
   ],
   "effect_type": [
    "affective",
@@ -4543,7 +4549,7 @@
    "Character ▸ Body orientation",
    "Camera ▸ Camera movement",
    "Lighting ▸ Intensity ratio",
-   "Sound ▸ Diegesis"
+   "Music ▸ Diegesis"
   ],
   "preset": [],
   "effect_type": [
@@ -4592,9 +4598,9 @@
    "music"
   ],
   "parameter": [
-   "Sound ▸ Diegesis",
-   "Sound ▸ Screen presence",
-   "Sound ▸ Pace",
+   "Music ▸ Diegesis",
+   "Music ▸ Screen presence",
+   "Music ▸ Pace",
    "Music ▸ Style"
   ],
   "preset": [],
@@ -4845,10 +4851,10 @@
    "sound-effects"
   ],
   "parameter": [
-   "Sound ▸ Timbre",
-   "Sound ▸ Temporal shape",
-   "Sound ▸ Prominence",
-   "Sound ▸ Diegesis",
+   "Music ▸ Timbre",
+   "Music ▸ Temporal shape",
+   "Sound effects ▸ Prominence",
+   "Music ▸ Diegesis",
    "Sound effects ▸ Type"
   ],
   "preset": [],
@@ -5330,10 +5336,10 @@
    "sound-effects"
   ],
   "parameter": [
-   "Sound ▸ Timbre",
-   "Sound ▸ Pitch",
-   "Sound ▸ Temporal shape",
-   "Sound ▸ Rhythm"
+   "Sound effects ▸ Timbre",
+   "Sound effects ▸ Pitch",
+   "Sound effects ▸ Temporal shape",
+   "Sound effects ▸ Rhythm"
   ],
   "preset": [],
   "effect_type": [
@@ -5377,8 +5383,8 @@
    "editing"
   ],
   "parameter": [
-   "Sound ▸ Screen presence",
-   "Sound ▸ Timbre",
+   "Voice ▸ Screen presence",
+   "Voice ▸ Timbre",
    "Editing ▸ Order"
   ],
   "preset": [
@@ -5423,8 +5429,8 @@
   ],
   "parameter": [
    "Music ▸ Style",
-   "Sound ▸ Pace",
-   "Sound ▸ Pitch"
+   "Music ▸ Pace",
+   "Music ▸ Pitch"
   ],
   "preset": [],
   "effect_type": [
@@ -5886,7 +5892,7 @@
   ],
   "parameter": [
    "Music ▸ Mood",
-   "Sound ▸ Prominence"
+   "Music ▸ Prominence"
   ],
   "preset": [],
   "effect_type": [
@@ -5938,7 +5944,7 @@
    "sound-effects"
   ],
   "parameter": [
-   "Sound ▸ Prominence",
+   "Sound effects ▸ Prominence",
    "Sound effects ▸ Type"
   ],
   "preset": [],
@@ -6080,11 +6086,11 @@
    "sound-effects"
   ],
   "parameter": [
-   "Sound ▸ Pitch",
-   "Sound ▸ Timbre",
+   "Voice ▸ Pitch",
+   "Voice ▸ Timbre",
    "Sound effects ▸ Type",
-   "Sound ▸ Rhythm",
-   "Sound ▸ Diegesis"
+   "Sound effects ▸ Rhythm",
+   "Sound effects ▸ Diegesis"
   ],
   "preset": [],
   "effect_type": [
@@ -6237,7 +6243,8 @@
    "sound-effects"
   ],
   "parameter": [
-   "Sound ▸ Prominence",
+   "Music ▸ Prominence",
+   "Sound effects ▸ Prominence",
    "Music ▸ Style",
    "Sound effects ▸ Type"
   ],
@@ -6332,10 +6339,10 @@
    "voice"
   ],
   "parameter": [
-   "Sound ▸ Prominence",
+   "Sound effects ▸ Prominence",
    "Sound effects ▸ Type",
-   "Sound ▸ Timbre",
-   "Sound ▸ Pitch",
+   "Sound effects ▸ Timbre",
+   "Sound effects ▸ Pitch",
    "Voice ▸ Intelligibility"
   ],
   "preset": [],
@@ -6580,7 +6587,7 @@
    "sound-effects"
   ],
   "parameter": [
-   "Sound ▸ Prominence",
+   "Sound effects ▸ Prominence",
    "Sound effects ▸ Type"
   ],
   "preset": [],
@@ -6625,8 +6632,8 @@
    "voice"
   ],
   "parameter": [
-   "Sound ▸ Timbre",
-   "Sound ▸ Screen presence"
+   "Voice ▸ Timbre",
+   "Voice ▸ Screen presence"
   ],
   "preset": [],
   "effect_type": [
@@ -7276,13 +7283,13 @@
    "music"
   ],
   "parameter": [
-   "Sound ▸ Pitch",
-   "Sound ▸ Timbre",
-   "Sound ▸ Rhythm"
+   "Music ▸ Pitch",
+   "Music ▸ Timbre",
+   "Music ▸ Rhythm"
   ],
   "preset": [
-   "Sound ▸ Pitch ▸ Middle",
-   "Sound ▸ Rhythm ▸ Regular"
+   "Music ▸ Pitch ▸ Middle",
+   "Music ▸ Rhythm ▸ Regular"
   ],
   "effect_type": [
    "affective"
@@ -7376,7 +7383,7 @@
   ],
   "parameter": [
    "Sound effects ▸ Type",
-   "Sound ▸ Prominence"
+   "Sound effects ▸ Prominence"
   ],
   "preset": [],
   "effect_type": [
@@ -7524,7 +7531,7 @@
   "parameter": [
    "Music ▸ Style",
    "Music ▸ Mood",
-   "Sound ▸ Prominence"
+   "Music ▸ Prominence"
   ],
   "preset": [],
   "effect_type": [
@@ -7899,7 +7906,7 @@
    "Camera ▸ Camera movement speed",
    "Camera ▸ Subject position",
    "Music ▸ Mood",
-   "Sound ▸ Screen presence"
+   "Voice ▸ Screen presence"
   ],
   "preset": [],
   "effect_type": [
@@ -8334,7 +8341,7 @@
   "parameter": [
    "Music ▸ Mood",
    "Music ▸ Style",
-   "Sound ▸ Prominence"
+   "Music ▸ Prominence"
   ],
   "preset": [],
   "effect_type": [
