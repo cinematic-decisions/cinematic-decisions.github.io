@@ -2510,7 +2510,10 @@
    "Camera ▸ Camera angle",
    "Camera ▸ Camera height"
   ],
-  "preset": [],
+  "preset": [
+   "Camera ▸ Camera angle ▸ Overhead",
+   "Camera ▸ Camera height ▸ Above eye level"
+  ],
   "effect_type": [
    "cognitive"
   ],
