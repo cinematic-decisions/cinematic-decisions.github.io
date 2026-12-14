@@ -8038,27 +8038,36 @@
   "effect": "The object of his anger enters 'as if it were one of the actors'. The gigantic bars against the small man symbolise the power he threatens impotently. That power still oppresses him. The shots guide the viewer's attention and interpretation.",
   "approach": "symbolism",
   "also": [
-   "difference"
+   "difference",
+   "attraction"
   ],
   "intent": [
    "thematic",
    "narrative"
   ],
   "craft": [
-   "camera"
+   "camera",
+   "editing"
   ],
   "parameter": [
    "Camera ▸ Distance",
    "Camera ▸ Position",
-   "Camera ▸ Shot size"
+   "Camera ▸ Shot size",
+   "Editing ▸ Order"
   ],
-  "preset": [],
+  "preset": [
+   "Camera ▸ Distance ▸ Near the bars, far from the man",
+   "Camera ▸ Position ▸ Behind the prison bars",
+   "Camera ▸ Shot size ▸ Long shot",
+   "Editing ▸ Order ▸ Without bars → With bars"
+  ],
   "effect_type": [
    "perceptual",
    "cognitive"
   ],
   "reach": [
-   "frame"
+   "frame",
+   "between-shots"
   ],
   "entry_point": [
    "unknown"
