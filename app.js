@@ -14,11 +14,11 @@ const FACETS = [
   { id: 'reach', field: (d) => d.reach, cls: 'reach' },
   { id: 'entry_point', field: (d) => d.entry_point, cls: 'entry' },
 ];
-let M, D, B, S, CS;
+let M, D, B, S, CS, PR;
 const sel = {};
 
-Promise.all(['meta', 'decisions', 'codebook', 'sources', 'codebook_sources', 'examples'].map((n) => fetch(`data/${n}.json`).then((r) => r.json()))).then(([m, d, b, s, cs, ex]) => {
-  EX = ex;
+Promise.all(['meta', 'decisions', 'codebook', 'sources', 'codebook_sources', 'examples', 'parameters'].map((n) => fetch(`data/${n}.json`).then((r) => r.json()))).then(([m, d, b, s, cs, ex, pr]) => {
+  EX = ex; PR = pr;
   M = m; D = d; B = b; S = s; CS = cs;
   facetsView(); drawGrid(); spaceView(); codebookView(); sourcesView(); codebookSourcesView(); aboutView(); downloadView(); copyrightView(); route();
 });
@@ -113,7 +113,7 @@ function openDetail(id) {
         ${row('Effect', esc(d.effect))}
         ${row('Intent', tag('intent', d.intent))}
         ${row('Approach', tag('approach', [d.approach, ...d.also]))}
-        ${row('Craft', `${tag('craft', d.craft)}${d.parameter.length ? `<div class="muted" style="font-size:14px;margin-top:3px">${esc(d.parameter.join(', '))}${d.preset.length ? `; ${esc(d.preset.join(', '))}` : ''}</div>` : ''}`)}
+        ${row('Craft', `${tag('craft', d.craft)}${d.parameter.length ? `<div class="muted" style="font-size:14px;margin-top:3px">${esc(d.parameter.map((p) => { const v = d.preset.filter((x) => x.startsWith(p + ' ▸ ')).map((x) => x.slice(p.length + 3)); return v.length ? `${p}: ${v.join(' and ')}` : p; }).join(', '))}</div>` : ''}`)}
         ${row('Effect type', tag('effect', d.effect_type))}
         ${row('Reach', tag('reach', d.reach))}
         ${row('Entry point', tag('entry', d.entry_point))}
@@ -162,6 +162,17 @@ function codebookView() {
       const g = a.id === 'craft_approach' || a.id === 'craft' ? c.group : null;
       if (g && g !== group) { group = g; html += `<tr class="cat"><td colspan="3">${esc(a.id === 'craft_approach' ? (a.counterparts.find((x) => x.id === g) || {}).label : g)}</td></tr>`; }
       html += `<tr><td>${ic(ICON_SET[a.id] || '', c.id)}${cap(c.id)}</td><td>${esc(c.definition)}</td><td>${esc(c.question)}</td></tr>`;
+    }
+    html += '</tbody></table>';
+  }
+  const areas = [...new Set(PR.map((p) => p.area))];
+  html += `<h2 id="parameters" style="margin-top:48px">Craft parameters</h2><p>Under the nine craft subareas, ${PR.length} parameters name what a director can set, each with a question and preset values. The sound parameters apply to voice, music, and sound effects alike.</p>`;
+  for (const ar of areas) {
+    html += `<h3>${esc(ar)}</h3><table><thead><tr><th style="width:170px">Parameter</th><th>Question</th><th>Presets</th></tr></thead><tbody>`;
+    let sub_ = null;
+    for (const p of PR.filter((x) => x.area === ar)) {
+      if (p.subarea !== sub_) { sub_ = p.subarea; html += `<tr class="cat"><td colspan="3">${esc(sub_)}</td></tr>`; }
+      html += `<tr><td>${esc(p.name)}${p.group ? `<div class="muted" style="font-size:12px">${esc(p.group)}</div>` : ''}</td><td>${esc(p.question)}</td><td>${p.presets.map((v) => p.operation[v] ? `<span title="${esc(p.operation[v])}" style="text-decoration:underline dotted">${esc(v)}</span>` : esc(v)).join(', ')}</td></tr>`;
     }
     html += '</tbody></table>';
   }

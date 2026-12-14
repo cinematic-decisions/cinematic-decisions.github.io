@@ -1,0 +1,1178 @@
+[
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Setting",
+  "group": "World",
+  "name": "Period",
+  "question": "When is the world set?",
+  "presets": [
+   "Past",
+   "Present",
+   "Future"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Setting",
+  "group": "World",
+  "name": "Time of day",
+  "question": "What time of day is it?",
+  "presets": [
+   "Dawn",
+   "Day",
+   "Dusk",
+   "Night"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Setting",
+  "group": "World",
+  "name": "Weather",
+  "question": "What is the weather like?",
+  "presets": [
+   "Clear",
+   "Cloudy",
+   "Rainy",
+   "Snowy",
+   "Foggy",
+   "Stormy"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Setting",
+  "group": "Space",
+  "name": "Location type",
+  "question": "Is the location interior or exterior?",
+  "presets": [
+   "Interior",
+   "Exterior"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Setting",
+  "group": "Space",
+  "name": "Enclosure",
+  "question": "How enclosed is the space?",
+  "presets": [
+   "Open",
+   "Semi-enclosed",
+   "Enclosed"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Setting",
+  "group": "Space",
+  "name": "Color",
+  "question": "What color dominates the space?",
+  "presets": [],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Setting",
+  "group": "Space",
+  "name": "Texture",
+  "question": "What is the surface texture?",
+  "presets": [
+   "Smooth",
+   "Rough"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Setting",
+  "group": "Space",
+  "name": "Condition",
+  "question": "How worn is the space?",
+  "presets": [
+   "New",
+   "Lived-in",
+   "Worn",
+   "Dilapidated"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Setting",
+  "group": "Prop",
+  "name": "Type",
+  "question": "What kind of object is it?",
+  "presets": [],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Setting",
+  "group": "Prop",
+  "name": "Quantity",
+  "question": "How many of the object are there?",
+  "presets": [
+   "One",
+   "Few",
+   "Many"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Setting",
+  "group": "Prop",
+  "name": "Scale",
+  "question": "How large is the object?",
+  "presets": [
+   "Small",
+   "Medium",
+   "Large"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Setting",
+  "group": "Prop",
+  "name": "Shape",
+  "question": "What shape is the object?",
+  "presets": [
+   "Circular",
+   "Curved",
+   "Square",
+   "Angular"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Setting",
+  "group": "Prop",
+  "name": "Color",
+  "question": "What color is the object?",
+  "presets": [],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Character",
+  "group": "Appearance",
+  "name": "Silhouette",
+  "question": "What shape does the figure create through the body and clothing together?",
+  "presets": [
+   "Compact",
+   "Elongated",
+   "Broad",
+   "Angular",
+   "Rounded"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Character",
+  "group": "Appearance",
+  "name": "Color",
+  "question": "What color dominates the character's costume?",
+  "presets": [],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Character",
+  "group": "Appearance",
+  "name": "Pattern",
+  "question": "What pattern does the costume have?",
+  "presets": [
+   "Plain",
+   "Dotted",
+   "Striped",
+   "Geometric"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Character",
+  "group": "Appearance",
+  "name": "Condition",
+  "question": "How worn is the costume?",
+  "presets": [
+   "New",
+   "Worn",
+   "Distressed"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Character",
+  "group": "Cast",
+  "name": "Quantity",
+  "question": "How many characters are present?",
+  "presets": [
+   "One",
+   "Two",
+   "Three",
+   "Crowd"
+  ],
+  "operation": {
+   "Crowd": "when more than two characters are present, staging may simplify them into two main groups when defining relational formations"
+  }
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Character",
+  "group": "Staging",
+  "name": "Formation",
+  "question": "How are the characters arranged relative to one another?",
+  "presets": [
+   "A",
+   "I",
+   "L"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Character",
+  "group": "Staging",
+  "name": "Gaze direction",
+  "question": "Where does the character look?",
+  "presets": [
+   "At camera",
+   "Off-camera"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Character",
+  "group": "Staging",
+  "name": "Gaze relation",
+  "question": "How are the characters' gazes oriented relative to one another?",
+  "presets": [
+   "Mutual",
+   "One-sided",
+   "Aligned",
+   "Divergent",
+   "Opposed"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Character",
+  "group": "Staging",
+  "name": "Body orientation",
+  "question": "How is the character's body oriented to the camera?",
+  "presets": [
+   "Front",
+   "Three-quarter",
+   "Profile",
+   "Back"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Character",
+  "group": "Staging",
+  "name": "Body relation",
+  "question": "How are the characters' bodies oriented relative to one another?",
+  "presets": [
+   "Facing",
+   "Angled",
+   "Turned away"
+  ],
+  "operation": {
+   "Angled": "roughly 45° to 90°"
+  }
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Character",
+  "group": "Staging",
+  "name": "Distance",
+  "question": "How far apart are the characters?",
+  "presets": [
+   "Close",
+   "Medium",
+   "Far"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Character",
+  "group": "Staging",
+  "name": "Depth",
+  "question": "How are the characters positioned relative to one another in depth?",
+  "presets": [
+   "Same depth",
+   "Staggered"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Character",
+  "group": "Staging",
+  "name": "Height",
+  "question": "How are the characters positioned relative to one another in height?",
+  "presets": [
+   "Higher",
+   "Same level",
+   "Lower"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Character",
+  "group": "Staging",
+  "name": "Movement",
+  "question": "How does the character move through the scene?",
+  "presets": [
+   "Left to right",
+   "Right to left",
+   "Toward camera",
+   "Away from camera",
+   "Still"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Character",
+  "group": "Staging",
+  "name": "Movement speed",
+  "question": "How fast does the character move?",
+  "presets": [
+   "Slow",
+   "Medium",
+   "Fast"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Character",
+  "group": "Performance",
+  "name": "Intensity",
+  "question": "How strongly does the character perform the action?",
+  "presets": [
+   "Restrained",
+   "Naturalistic",
+   "Exaggerated"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Character",
+  "group": "Performance",
+  "name": "Spine",
+  "question": "What enduring drive should organize the character's performance across the film?",
+  "presets": [
+   "to gain control",
+   "to be accepted",
+   "to protect others",
+   "to prove oneself",
+   "to rock the boat",
+   "to avoid vulnerability"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Character",
+  "group": "Performance",
+  "name": "Arc",
+  "question": "How does the character's performance develop as events unfold in the film world?",
+  "presets": [
+   "no substantial change",
+   "self-centered → considerate",
+   "fearful → courageous",
+   "dependent → independent",
+   "naive → disillusioned",
+   "isolated → connected",
+   "rigid → accepting"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Lighting",
+  "group": "Source",
+  "name": "Source type",
+  "question": "What kind of source produces the light?",
+  "presets": [
+   "Natural",
+   "Artificial"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Lighting",
+  "group": "Source",
+  "name": "Screen presence",
+  "question": "Is the light source visible in the frame?",
+  "presets": [
+   "Onscreen",
+   "Offscreen"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Lighting",
+  "group": "Form",
+  "name": "Direction",
+  "question": "Where does the light come from relative to the subject?",
+  "presets": [
+   "Front",
+   "Side",
+   "Back",
+   "Top",
+   "Under"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Lighting",
+  "group": "Form",
+  "name": "Quality",
+  "question": "How sharp are the shadow edges?",
+  "presets": [
+   "Hard",
+   "Soft"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Lighting",
+  "group": "Color",
+  "name": "Hue",
+  "question": "What color is the light?",
+  "presets": [
+   "Red",
+   "Orange",
+   "Yellow",
+   "Green",
+   "Blue",
+   "Purple"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Lighting",
+  "group": "Color",
+  "name": "Color temperature",
+  "question": "How warm or cool is the light?",
+  "presets": [
+   "Warm",
+   "Neutral",
+   "Cool"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Lighting",
+  "group": "Level",
+  "name": "Intensity",
+  "question": "How much light falls on the subject?",
+  "presets": [
+   "Low",
+   "Medium",
+   "High"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Lighting",
+  "group": "Level",
+  "name": "Intensity ratio",
+  "question": "How strong is the key light relative to the fill light?",
+  "presets": [
+   "Low",
+   "Medium",
+   "High"
+  ],
+  "operation": {
+   "High": "e.g., 2:1 / 4:1 / 8:1–16:1"
+  }
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Lighting",
+  "group": "Form",
+  "name": "Shape",
+  "question": "How is the light shaped?",
+  "presets": [
+   "Slash",
+   "Window bars",
+   "Shaft"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Camera",
+  "group": "Placement",
+  "name": "Distance",
+  "question": "How close is the camera to the subject?",
+  "presets": [
+   "Intimate",
+   "Personal",
+   "Social",
+   "Public"
+  ],
+  "operation": {
+   "Intimate": "operation value: 0–45 cm",
+   "Personal": "operation value: 45–120 cm",
+   "Social": "operation value: 1.2–3.7 m",
+   "Public": "operation value: 3.7 m+"
+  }
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Camera",
+  "group": "Placement",
+  "name": "Position",
+  "question": "Where is the camera positioned relative to the line of action?",
+  "presets": [
+   "Apex",
+   "External reverse",
+   "Parallel",
+   "Internal reverse"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Camera",
+  "group": "Placement",
+  "name": "Camera angle",
+  "question": "At what vertical angle does the camera view the subject?",
+  "presets": [
+   "Overhead",
+   "High",
+   "Straight-on",
+   "Low",
+   "Extreme low"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Camera",
+  "group": "Placement",
+  "name": "Camera height",
+  "question": "Where is the camera positioned vertically relative to the subject?",
+  "presets": [
+   "Above eye level",
+   "At eye level",
+   "Below eye level"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Camera",
+  "group": "Placement",
+  "name": "Level",
+  "question": "Is the camera level or tilted sideways?",
+  "presets": [
+   "Level",
+   "Canted"
+  ],
+  "operation": {
+   "Canted": "named preset: Dutch tilt"
+  }
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Camera",
+  "group": "Framing",
+  "name": "Aspect ratio",
+  "question": "What shape is the frame?",
+  "presets": [
+   "1.33:1",
+   "1.37:1",
+   "1.85:1",
+   "2.35:1",
+   "2.39:1"
+  ],
+  "operation": {
+   "1.37:1": "named preset: Academy",
+   "1.85:1": "named preset: Flat",
+   "2.39:1": "named preset: Scope"
+  }
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Camera",
+  "group": "Framing",
+  "name": "Shot size",
+  "question": "How much of the subject is included in the frame?",
+  "presets": [
+   "Extreme close-up",
+   "Medium close-up",
+   "Full close-up",
+   "Wide close-up",
+   "Close shot",
+   "Medium close shot",
+   "Medium shot",
+   "Medium full shot",
+   "Full shot",
+   "Wide shot",
+   "Long shot"
+  ],
+  "operation": {
+   "Extreme close-up": "ECU) (operation value: eyes to forehead, cutting just above or below the eyes",
+   "Medium close-up": "MCU) (operation value: just below the chin",
+   "Full close-up": "operation value: neck",
+   "Wide close-up": "operation value: above the shoulders",
+   "Close shot": "operation value: chest/shoulders",
+   "Medium close shot": "MCS) (operation value: waist/belt",
+   "Medium shot": "MS) (operation value: hips",
+   "Medium full shot": "MFS) (operation value: thighs/knees",
+   "Wide shot": "FS / WS) (operation value: full body",
+   "Long shot": "LS) (operation value: full body plus surrounding space"
+  }
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Camera",
+  "group": "Framing",
+  "name": "Subject position",
+  "question": "Where is the subject positioned within the frame?",
+  "presets": [
+   "Centered",
+   "Off-center"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Camera",
+  "group": "Optics",
+  "name": "Field of view",
+  "question": "How wide or narrow is the field of view?",
+  "presets": [
+   "Wide",
+   "Normal",
+   "Narrow"
+  ],
+  "operation": {
+   "Wide": "operation value: 24–25 mm",
+   "Normal": "operation value: 50 mm",
+   "Narrow": "operation value: 75–100 mm"
+  }
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Camera",
+  "group": "Optics",
+  "name": "Focus",
+  "question": "Which depth plane is in focus?",
+  "presets": [
+   "Foreground",
+   "Midground",
+   "Background"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Camera",
+  "group": "Optics",
+  "name": "Depth of field",
+  "question": "How much of the depth is in focus?",
+  "presets": [
+   "Shallow",
+   "Deep"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Camera",
+  "group": "Optics",
+  "name": "Exposure",
+  "question": "How bright or dark is the image as captured?",
+  "presets": [
+   "Underexposed",
+   "Normal",
+   "Overexposed"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Camera",
+  "group": "Optics",
+  "name": "White balance",
+  "question": "How warm or cool does the camera render the scene?",
+  "presets": [
+   "Warm",
+   "Neutral",
+   "Cool"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Camera",
+  "group": "Time",
+  "name": "Camera movement",
+  "question": "How does the camera move?",
+  "presets": [
+   "Static",
+   "Pan",
+   "Tilt",
+   "Track",
+   "Rise",
+   "Descend"
+  ],
+  "operation": {
+   "Static": "operation: no translation or rotation",
+   "Pan": "operation: horizontal rotation",
+   "Tilt": "operation: vertical rotation",
+   "Track": "operation: forward, backward, or lateral translation",
+   "Rise": "operation: upward translation",
+   "Descend": "operation: downward translation"
+  }
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Camera",
+  "group": "Time",
+  "name": "Camera movement speed",
+  "question": "How fast does the camera move?",
+  "presets": [
+   "Slow",
+   "Medium",
+   "Fast"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Camera",
+  "group": "Time",
+  "name": "Time scale",
+  "question": "How fast does time appear to pass relative to real time?",
+  "presets": [
+   "Slow motion",
+   "Real time",
+   "Fast motion"
+  ],
+  "operation": {
+   "Slow motion": "operation value: capture frame rate higher than playback frame rate",
+   "Real time": "operation value: capture and playback frame rates matched",
+   "Fast motion": "operation value: capture frame rate lower than playback frame rate or playback sped up"
+  }
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Camera",
+  "group": "Time",
+  "name": "Motion blur",
+  "question": "How much motion blur does movement have?",
+  "presets": [
+   "Blurred",
+   "Natural",
+   "Crisp"
+  ],
+  "operation": {
+   "Blurred": "operation value: wide shutter angle",
+   "Natural": "operation value: approximately 180° shutter angle",
+   "Crisp": "operation value: narrow shutter angle"
+  }
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Camera",
+  "group": "Time",
+  "name": "Stabilization",
+  "question": "How stable is the camera?",
+  "presets": [
+   "Locked",
+   "Stabilized",
+   "Unstabilized"
+  ],
+  "operation": {
+   "Locked": "operation value: locked tripod or fixed support",
+   "Stabilized": "operation value: tripod head / dolly / Steadicam / gimbal",
+   "Unstabilized": "operation value: handheld / shoulder-mounted"
+  }
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Grading",
+  "group": "Color",
+  "name": "Color temperature",
+  "question": "How warm or cool is the finished image?",
+  "presets": [
+   "Warm",
+   "Neutral",
+   "Cool"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Grading",
+  "group": "Color",
+  "name": "Color scheme",
+  "question": "How are colors organized across hues?",
+  "presets": [
+   "Monochromatic",
+   "Polychromatic"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Grading",
+  "group": "Range",
+  "name": "Contrast",
+  "question": "How strong is the difference between light and dark values in the finished image?",
+  "presets": [
+   "Low",
+   "Medium",
+   "High"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Grading",
+  "group": "Range",
+  "name": "Saturation",
+  "question": "How saturated are the colors in the finished image?",
+  "presets": [
+   "Desaturated",
+   "Neutral",
+   "Saturated"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Grading",
+  "group": "Grain",
+  "name": "Grain amount",
+  "question": "How much grain is visible in the image?",
+  "presets": [
+   "Low",
+   "Medium",
+   "High"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Cinematography",
+  "subarea": "Grading",
+  "group": "Grain",
+  "name": "Grain size",
+  "question": "How large is the visible grain?",
+  "presets": [
+   "Fine",
+   "Medium",
+   "Coarse"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Editing",
+  "subarea": "Editing",
+  "group": "Arrangement",
+  "name": "Order",
+  "question": "In what order are the shots presented?",
+  "presets": [
+   "Chronological",
+   "Reverse",
+   "Intercut"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Editing",
+  "subarea": "Editing",
+  "group": "Arrangement",
+  "name": "Transition",
+  "question": "How does one image transition to the next?",
+  "presets": [
+   "Cut",
+   "Dissolve",
+   "Fade",
+   "Wipe"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Editing",
+  "subarea": "Editing",
+  "group": "Timing",
+  "name": "Cutting rate",
+  "question": "How fast does the cutting proceed?",
+  "presets": [
+   "Slow",
+   "Medium",
+   "Fast"
+  ],
+  "operation": {
+   "Fast": "operation value: average shot length in seconds or cuts per minute"
+  }
+ },
+ {
+  "area": "Editing",
+  "subarea": "Editing",
+  "group": "Timing",
+  "name": "Pacing pattern",
+  "question": "How does the cutting rate change over a sequence?",
+  "presets": [
+   "Steady",
+   "Accelerating",
+   "Decelerating",
+   "Irregular"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Editing",
+  "subarea": "Editing",
+  "group": "Timing",
+  "name": "Duration",
+  "question": "How long does the shot stay on screen before the next cut?",
+  "presets": [
+   "Extremely short",
+   "Short",
+   "Medium",
+   "Long"
+  ],
+  "operation": {
+   "Long": "operation value: duration in frames or seconds"
+  }
+ },
+ {
+  "area": "Sound",
+  "subarea": "Voice",
+  "group": "Delivery",
+  "name": "Overlap",
+  "question": "Do the lines overlap?",
+  "presets": [
+   "Non-overlapping",
+   "Overlapping"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Sound",
+  "subarea": "Voice",
+  "group": "Delivery",
+  "name": "Intelligibility",
+  "question": "How clearly can the words be made out?",
+  "presets": [
+   "Clear",
+   "Partially obscured",
+   "Obscured"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Sound",
+  "subarea": "Music",
+  "group": "Content",
+  "name": "Style",
+  "question": "What kind of musical style is used?",
+  "presets": [
+   "Gregorian chant",
+   "Baroque",
+   "Classical",
+   "Romantic",
+   "Impressionist",
+   "Jazz",
+   "Blues",
+   "Latin",
+   "Big band",
+   "Country",
+   "Rock",
+   "Heavy metal",
+   "Hip hop",
+   "New Age"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Sound",
+  "subarea": "Music",
+  "group": "Content",
+  "name": "Mood",
+  "question": "What emotional character does the music have?",
+  "presets": [
+   "Cheerful",
+   "Tender",
+   "Mournful",
+   "Ominous",
+   "Triumphant"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Sound",
+  "subarea": "Sound effects",
+  "group": "Content",
+  "name": "Type",
+  "question": "What sound is used?",
+  "presets": [
+   "Footsteps",
+   "Door",
+   "Horn",
+   "Traffic",
+   "Crowd",
+   "Café ambience",
+   "Car interior ambience",
+   "Wind",
+   "Rain"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Sound",
+  "subarea": "Sound",
+  "group": "Source",
+  "name": "Diegesis",
+  "question": "Does the sound exist within the world of the film?",
+  "presets": [
+   "Diegetic",
+   "Nondiegetic"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Sound",
+  "subarea": "Sound",
+  "group": "Source",
+  "name": "Screen presence",
+  "question": "Is the sound source visible in the frame?",
+  "presets": [
+   "Onscreen",
+   "Offscreen"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Sound",
+  "subarea": "Sound",
+  "group": "Quality",
+  "name": "Prominence",
+  "question": "How much does the sound stand out from the rest of the soundtrack?",
+  "presets": [
+   "Background",
+   "Balanced",
+   "Foreground"
+  ],
+  "operation": {
+   "Foreground": "operation value: relative level or gain in dB"
+  }
+ },
+ {
+  "area": "Sound",
+  "subarea": "Sound",
+  "group": "Quality",
+  "name": "Pitch",
+  "question": "How high or low does the sound appear?",
+  "presets": [
+   "Low",
+   "Middle",
+   "High"
+  ],
+  "operation": {
+   "High": "operation value: frequency or frequency range in Hz"
+  }
+ },
+ {
+  "area": "Sound",
+  "subarea": "Sound",
+  "group": "Quality",
+  "name": "Timbre",
+  "question": "What tonal quality does the sound have?",
+  "presets": [
+   "Pure",
+   "Harmonic",
+   "Noisy"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Sound",
+  "subarea": "Sound",
+  "group": "Quality",
+  "name": "Reverb",
+  "question": "How much reverberation does the sound have?",
+  "presets": [
+   "Dry",
+   "Moderate",
+   "Reverberant"
+  ],
+  "operation": {
+   "Reverberant": "operation value: wet/dry ratio, reverb level, or decay time"
+  }
+ },
+ {
+  "area": "Sound",
+  "subarea": "Sound",
+  "group": "Time",
+  "name": "Temporal shape",
+  "question": "How does the sound unfold over time?",
+  "presets": [
+   "Impulsive",
+   "Sustained"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Sound",
+  "subarea": "Sound",
+  "group": "Time",
+  "name": "Rhythm",
+  "question": "How regularly does the sound repeat?",
+  "presets": [
+   "Regular",
+   "Irregular"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Sound",
+  "subarea": "Sound",
+  "group": "Time",
+  "name": "Pace",
+  "question": "How quickly does the sound repeat?",
+  "presets": [
+   "Slow",
+   "Medium",
+   "Fast"
+  ],
+  "operation": {
+   "Fast": "operation value: events per second or beats per minute when applicable"
+  }
+ }
+]

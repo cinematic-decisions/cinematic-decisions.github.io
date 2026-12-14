@@ -84,8 +84,8 @@
    "Sound ▸ Prominence"
   ],
   "preset": [
-   "Deep focus",
-   "Long take"
+   "Camera ▸ Depth of field ▸ Deep",
+   "Editing ▸ Duration ▸ Long"
   ],
   "effect_type": [
    "cognitive"
@@ -136,7 +136,7 @@
    "Editing ▸ Duration"
   ],
   "preset": [
-   "Static shot"
+   "Camera ▸ Camera movement ▸ Static"
   ],
   "effect_type": [
    "perceptual",
@@ -411,7 +411,7 @@
    "Editing ▸ Duration"
   ],
   "preset": [
-   "Static shot"
+   "Camera ▸ Camera movement ▸ Static"
   ],
   "effect_type": [
    "affective",
@@ -611,7 +611,7 @@
    "Editing ▸ Order"
   ],
   "preset": [
-   "Cross-cutting"
+   "Editing ▸ Order ▸ Intercut"
   ],
   "effect_type": [
    "affective",
@@ -898,7 +898,7 @@
    "Editing ▸ Order"
   ],
   "preset": [
-   "Cross-cutting"
+   "Editing ▸ Order ▸ Intercut"
   ],
   "effect_type": [
    "cognitive"
@@ -1053,7 +1053,7 @@
    "Sound ▸ Screen presence"
   ],
   "preset": [
-   "Long take"
+   "Editing ▸ Duration ▸ Long"
   ],
   "effect_type": [
    "cognitive"
@@ -1191,8 +1191,8 @@
    "Editing ▸ Order"
   ],
   "preset": [
-   "Medium shot",
-   "Low"
+   "Camera ▸ Shot size ▸ Medium shot",
+   "Camera ▸ Camera angle ▸ Low"
   ],
   "effect_type": [
    "cognitive",
@@ -1243,8 +1243,8 @@
    "Camera ▸ Field of view"
   ],
   "preset": [
-   "Shallow",
-   "Wide"
+   "Camera ▸ Depth of field ▸ Shallow",
+   "Camera ▸ Field of view ▸ Wide"
   ],
   "effect_type": [
    "cognitive",
@@ -1292,8 +1292,8 @@
    "Camera ▸ Camera movement speed"
   ],
   "preset": [
-   "Descend",
-   "Slow"
+   "Camera ▸ Camera movement ▸ Descend",
+   "Camera ▸ Camera movement speed ▸ Slow"
   ],
   "effect_type": [
    "affective",
@@ -1431,7 +1431,7 @@
    "Character ▸ Depth"
   ],
   "preset": [
-   "Wide"
+   "Camera ▸ Field of view ▸ Wide"
   ],
   "effect_type": [
    "cognitive"
@@ -1478,7 +1478,7 @@
    "Character ▸ Movement"
   ],
   "preset": [
-   "Cut"
+   "Editing ▸ Transition ▸ Cut"
   ],
   "effect_type": [
    "perceptual",
@@ -1634,7 +1634,7 @@
    "Sound effects ▸ Type"
   ],
   "preset": [
-   "Long shot"
+   "Camera ▸ Shot size ▸ Long shot"
   ],
   "effect_type": [
    "perceptual",
@@ -1691,7 +1691,7 @@
    "Sound effects ▸ Type"
   ],
   "preset": [
-   "Medium close-up"
+   "Camera ▸ Shot size ▸ Medium close-up"
   ],
   "effect_type": [
    "perceptual"
@@ -1740,7 +1740,7 @@
    "Sound ▸ Prominence"
   ],
   "preset": [
-   "Sustained"
+   "Sound ▸ Temporal shape ▸ Sustained"
   ],
   "effect_type": [
    "perceptual",
@@ -3385,7 +3385,7 @@
    "Editing ▸ Order"
   ],
   "preset": [
-   "Acousmatic"
+   "Sound ▸ Screen presence ▸ Offscreen"
   ],
   "effect_type": [
    "cognitive",
@@ -3481,7 +3481,9 @@
    "Camera ▸ Depth of field"
   ],
   "preset": [
-   "Rack focus"
+   "Camera ▸ Focus ▸ Background",
+   "Camera ▸ Focus ▸ Foreground",
+   "Camera ▸ Depth of field ▸ Shallow"
   ],
   "effect_type": [
    "perceptual",
@@ -3695,7 +3697,8 @@
    "Character ▸ Body orientation"
   ],
   "preset": [
-   "Rack focus"
+   "Camera ▸ Focus ▸ Foreground",
+   "Camera ▸ Focus ▸ Background"
   ],
   "effect_type": [
    "affective",
@@ -4079,8 +4082,8 @@
    "Lighting ▸ Intensity ratio"
   ],
   "preset": [
-   "Top light",
-   "Backlight"
+   "Lighting ▸ Direction ▸ Top",
+   "Lighting ▸ Direction ▸ Back"
   ],
   "effect_type": [
    "affective",
@@ -4133,7 +4136,7 @@
    "Editing ▸ Order"
   ],
   "preset": [
-   "Close-up"
+   "Camera ▸ Shot size ▸ Full close-up"
   ],
   "effect_type": [
    "perceptual",
@@ -4184,7 +4187,7 @@
    "Editing ▸ Duration"
   ],
   "preset": [
-   "Macro shot"
+   "Camera ▸ Shot size ▸ Extreme close-up"
   ],
   "effect_type": [
    "cognitive",
@@ -4280,7 +4283,7 @@
    "Camera ▸ Level"
   ],
   "preset": [
-   "Dutch angle"
+   "Camera ▸ Level ▸ Canted"
   ],
   "effect_type": [
    "affective"
@@ -4373,7 +4376,7 @@
    "Lighting ▸ Intensity ratio"
   ],
   "preset": [
-   "Backlight"
+   "Lighting ▸ Direction ▸ Back"
   ],
   "effect_type": [
    "perceptual"
@@ -4419,7 +4422,7 @@
    "Editing ▸ Order"
   ],
   "preset": [
-   "Close-up"
+   "Camera ▸ Shot size ▸ Full close-up"
   ],
   "effect_type": [
    "perceptual",
@@ -4676,7 +4679,8 @@
    "Camera ▸ Subject position"
   ],
   "preset": [
-   "Close-up"
+   "Camera ▸ Shot size ▸ Full close-up",
+   "Camera ▸ Depth of field ▸ Shallow"
   ],
   "effect_type": [
    "perceptual",
@@ -4922,7 +4926,7 @@
    "Lighting ▸ Direction"
   ],
   "preset": [
-   "Backlight"
+   "Lighting ▸ Direction ▸ Back"
   ],
   "effect_type": [
    "affective",
@@ -5112,7 +5116,7 @@
    "Camera ▸ Shot size"
   ],
   "preset": [
-   "Close-up"
+   "Camera ▸ Shot size ▸ Full close-up"
   ],
   "effect_type": [
    "cognitive"
@@ -5267,8 +5271,8 @@
    "Lighting ▸ Screen presence"
   ],
   "preset": [
-   "Low angle",
-   "Medium close-up"
+   "Camera ▸ Camera angle ▸ Low",
+   "Camera ▸ Shot size ▸ Medium close-up"
   ],
   "effect_type": [
    "cognitive"
@@ -5359,7 +5363,7 @@
    "Editing ▸ Order"
   ],
   "preset": [
-   "Cross-cutting"
+   "Editing ▸ Order ▸ Intercut"
   ],
   "effect_type": [
    "affective",
@@ -5403,9 +5407,7 @@
    "Sound ▸ Pace",
    "Sound ▸ Pitch"
   ],
-  "preset": [
-   "Twelve-tone"
-  ],
+  "preset": [],
   "effect_type": [
    "affective"
   ],
@@ -5456,8 +5458,8 @@
    "Setting ▸ Type"
   ],
   "preset": [
-   "Static shot",
-   "Wide shot"
+   "Camera ▸ Camera movement ▸ Static",
+   "Camera ▸ Shot size ▸ Wide shot"
   ],
   "effect_type": [
    "perceptual",
@@ -5668,7 +5670,7 @@
    "Setting ▸ Location type"
   ],
   "preset": [
-   "Telephoto"
+   "Camera ▸ Field of view ▸ Narrow"
   ],
   "effect_type": [
    "cognitive"
@@ -5969,8 +5971,8 @@
    "Editing ▸ Order"
   ],
   "preset": [
-   "High",
-   "Wide"
+   "Camera ▸ Camera angle ▸ High",
+   "Camera ▸ Field of view ▸ Wide"
   ],
   "effect_type": [
    "perceptual",
@@ -6117,7 +6119,7 @@
    "Editing ▸ Pacing pattern"
   ],
   "preset": [
-   "Long take"
+   "Editing ▸ Duration ▸ Long"
   ],
   "effect_type": [
    "affective",
@@ -6173,7 +6175,7 @@
    "Camera ▸ Shot size"
   ],
   "preset": [
-   "Wide shot"
+   "Camera ▸ Shot size ▸ Wide shot"
   ],
   "effect_type": [
    "cognitive"
@@ -6702,7 +6704,7 @@
    "Editing ▸ Duration"
   ],
   "preset": [
-   "Long take"
+   "Editing ▸ Duration ▸ Long"
   ],
   "effect_type": [
    "perceptual"
@@ -6748,7 +6750,8 @@
    "Camera ▸ Depth of field"
   ],
   "preset": [
-   "Rack focus"
+   "Camera ▸ Focus ▸ Foreground",
+   "Camera ▸ Focus ▸ Background"
   ],
   "effect_type": [
    "perceptual",
@@ -7029,7 +7032,8 @@
    "Camera ▸ Depth of field"
   ],
   "preset": [
-   "Rack focus"
+   "Camera ▸ Focus ▸ Background",
+   "Camera ▸ Focus ▸ Foreground"
   ],
   "effect_type": [
    "perceptual",
@@ -7258,7 +7262,8 @@
    "Sound ▸ Rhythm"
   ],
   "preset": [
-   "Pedal point"
+   "Sound ▸ Pitch ▸ Middle",
+   "Sound ▸ Rhythm ▸ Regular"
   ],
   "effect_type": [
    "affective"
@@ -7399,7 +7404,8 @@
    "Camera ▸ Focus"
   ],
   "preset": [
-   "Rack focus"
+   "Camera ▸ Focus ▸ Foreground",
+   "Camera ▸ Focus ▸ Background"
   ],
   "effect_type": [
    "perceptual",
@@ -8363,7 +8369,7 @@
    "Editing ▸ Pacing pattern"
   ],
   "preset": [
-   "Long take"
+   "Editing ▸ Duration ▸ Long"
   ],
   "effect_type": [
    "affective"
@@ -8417,7 +8423,7 @@
    "Camera ▸ Exposure"
   ],
   "preset": [
-   "Underexposed"
+   "Camera ▸ Exposure ▸ Underexposed"
   ],
   "effect_type": [
    "perceptual",
@@ -8512,7 +8518,7 @@
    "Camera ▸ Stabilization"
   ],
   "preset": [
-   "Pan"
+   "Camera ▸ Camera movement ▸ Pan"
   ],
   "effect_type": [
    "perceptual",
@@ -8664,7 +8670,7 @@
    "Editing ▸ Duration"
   ],
   "preset": [
-   "Deep"
+   "Camera ▸ Depth of field ▸ Deep"
   ],
   "effect_type": [
    "cognitive",
