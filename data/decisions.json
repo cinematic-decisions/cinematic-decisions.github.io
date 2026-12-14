@@ -1430,10 +1430,14 @@
   "parameter": [
    "Camera ▸ Depth of field",
    "Camera ▸ Field of view",
+   "Camera ▸ Subject position",
    "Character ▸ Depth"
   ],
   "preset": [
-   "Camera ▸ Field of view ▸ Wide"
+   "Camera ▸ Field of view ▸ Wide",
+   "Camera ▸ Depth of field ▸ Deep",
+   "Camera ▸ Subject position ▸ Father left, mother and guardian right, Charles between them",
+   "Character ▸ Depth ▸ Staggered"
   ],
   "effect_type": [
    "cognitive"
