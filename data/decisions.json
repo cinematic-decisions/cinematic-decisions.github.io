@@ -1669,29 +1669,37 @@
   "decision": "The film combines shot length and succession, abrupt changes of angle and distance, and the staggered arrival of witnesses. These show everything yet make it unreadable. White's gun arm is seen turned away before the shot. This puzzle occupies the viewer just as Cass arrives. Cass kneels between the body and the camera in long shot. He then rises into a close-up with a knife not seen before.",
   "effect": "The viewer sees the real stabbing happen but does not read it. Attention goes to the odd gunshot and to the brothers' guilty behaviour. Cass's intervention therefore passes almost unnoticed, and the question shifts from 'who killed him' to 'which brother'. Unlike ordinary mysteries, the film withholds nothing. The event only becomes legible on a second, informed viewing.",
   "approach": "distraction",
-  "also": [],
+  "also": [
+   "adherence",
+   "deviation"
+  ],
   "intent": [
    "narrative"
   ],
   "craft": [
+   "setting",
    "character",
    "camera",
    "editing",
-   "setting",
-   "sound-effects"
+   "sound-effects",
+   "voice"
   ],
   "parameter": [
-   "Character ▸ Body orientation",
+   "Setting ▸ Type",
    "Character ▸ Depth",
+   "Character ▸ Movement",
    "Camera ▸ Shot size",
    "Camera ▸ Camera angle",
-   "Editing ▸ Duration",
    "Editing ▸ Order",
-   "Setting ▸ Type",
+   "Editing ▸ Duration",
    "Sound effects ▸ Type"
   ],
   "preset": [
-   "Camera ▸ Shot size ▸ Long shot"
+   "Setting ▸ Type ▸ Bloody knife",
+   "Character ▸ Depth ▸ Staggered",
+   "Character ▸ Movement ▸ Kneeling to standing",
+   "Camera ▸ Shot size ▸ Long shot",
+   "Sound effects ▸ Type ▸ Gunshot"
   ],
   "effect_type": [
    "perceptual",
