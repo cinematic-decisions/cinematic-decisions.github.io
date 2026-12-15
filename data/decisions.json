@@ -56,67 +56,8 @@
   "tmdb": "movie/592"
  },
  {
-  "did": "D002",
-  "id": "objectivity-02",
-  "film": "Citizen Kane",
-  "year": "1941",
-  "film_note": "",
-  "scene": "Mrs. Kane signs her son over to Thatcher at a table in the cabin. The father stands apart. The boy plays in the snow, seen through the window.",
-  "decision": "The scene is one deep-focus take. A long shot of the boy becomes an interior as the camera tracks back with the adults to the table. The boy stays framed in the far window throughout. His shouts and the father's objections are mixed under the foreground dialogue.",
-  "effect": "The take keeps all implications of the action before us at once and conveys a complicated action with overall objectivity. The boy stays visible but unaware of what is being decided.",
-  "approach": "objectivity",
-  "also": [
-   "deviation",
-   "privilege"
-  ],
-  "intent": [
-   "narrative"
-  ],
-  "craft": [
-   "camera",
-   "editing",
-   "character",
-   "voice"
-  ],
-  "parameter": [
-   "Camera ▸ Depth of field",
-   "Camera ▸ Camera movement",
-   "Editing ▸ Duration",
-   "Character ▸ Depth",
-   "Voice ▸ Prominence"
-  ],
-  "preset": [
-   "Camera ▸ Depth of field ▸ Deep",
-   "Editing ▸ Duration ▸ Long"
-  ],
-  "effect_type": [
-   "cognitive"
-  ],
-  "reach": [
-   "frame"
-  ],
-  "entry_point": [
-   "unknown"
-  ],
-  "source": "bordwell2017filmart",
-  "source_also": "",
-  "location": "Style and Narration: Restriction and Objectivity",
-  "quote": "Most Holly wood directors would have handled this scene in shot/reverse shot, but Welles keeps all the implications of the action before us throughout. […]",
-  "image": "assets/stills/objectivity-02.jpg",
-  "credit": "Frame from Citizen Kane (1941), as reproduced in Bordwell et al. (2017), p. 334 (printed p. 315), fig. 8.31. Scene from a YouTube clip.",
-  "credit_html": "Frame from Citizen Kane (1941), as reproduced in Bordwell et al. (2017), p. 334 (printed p. 315), fig. 8.31. Scene from a <a href=\"https://youtu.be/HAHaRDlUrLw\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
-  "clips": [
-   {
-    "video": "HAHaRDlUrLw",
-    "start": 0
-   }
-  ],
-  "plot": "Newspaper magnate Charles Foster Kane is taken from his mother as a boy and made the ward of a rich industrialist. As a result, every well-meaning, tyrannical or self-destructive move he makes for the rest of his life appears in some way to be a reaction to that deeply wounding event.",
-  "tmdb": "movie/15"
- },
- {
   "did": "D003",
-  "id": "objectivity-03",
+  "id": "objectivity-02",
   "film": "Manhattan",
   "year": "1979",
   "film_note": "",
@@ -160,7 +101,7 @@
   "source_also": "",
   "location": "Chapter 7, section THE STATIC SHOT",
   "quote": "there is a scene where the camera is static in the apartment, but the actors move from one room to another while the camera observes. […]",
-  "image": "assets/stills/objectivity-03.jpg",
+  "image": "assets/stills/objectivity-02.jpg",
   "credit": "Frame from Manhattan (1979), as reproduced in Frost (2020), p. 271. Scene from a YouTube clip.",
   "credit_html": "Frame from Manhattan (1979), as reproduced in Frost (2020), p. 271. Scene from a <a href=\"https://youtu.be/4KKlCFnBnQs\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
   "clips": [
@@ -174,7 +115,7 @@
  },
  {
   "did": "D004",
-  "id": "objectivity-04",
+  "id": "objectivity-03",
   "film": "Maborosi",
   "year": "1995",
   "film_note": "Mabaroshi",
@@ -209,7 +150,7 @@
   "source_also": "",
   "location": "Ch.13 Shot Selection (Theme or concept)",
   "quote": "It primarily uses long shots and extreme long shots so that, even though the film is about an extremely affecting situation, we rarely get a clear look at Yumiko's face and never quite enter her intimate emotional space. […]",
-  "image": "assets/stills/objectivity-04.jpg",
+  "image": "assets/stills/objectivity-03.jpg",
   "credit": "Frame from Maborosi (Mabaroshi) (1995), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 212 (printed p. 189), fig. 13-10. Long shots of Yumiko from a YouTube clip at 8:32.",
   "credit_html": "Frame from Maborosi (Mabaroshi) (1995), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 212 (printed p. 189), fig. 13-10. Long shots of Yumiko from a <a href=\"https://youtu.be/F330ZJ8IoC4?t=512\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 8:32.",
   "clips": [
@@ -223,7 +164,7 @@
  },
  {
   "did": "D005",
-  "id": "objectivity-05",
+  "id": "objectivity-04",
   "film": "Raging Bull",
   "year": "1980",
   "film_note": "",
@@ -256,7 +197,7 @@
   "source_also": "",
   "location": "Unbroken Shots: \"Dade County Stockade\", Figure 21-12",
   "quote": "The scene lasts for over two minutes and there is only one discrete cut. […]",
-  "image": "assets/stills/objectivity-05.jpg",
+  "image": "assets/stills/objectivity-04.jpg",
   "credit": "Frame from Raging Bull (1980), as reproduced in Hurbis-Cherrier (2018), p. 539, fig. 21-12. Scene from a YouTube clip.",
   "credit_html": "Frame from Raging Bull (1980), as reproduced in Hurbis-Cherrier (2018), p. 539, fig. 21-12. Scene from a <a href=\"https://youtu.be/cNqstBuw5ZY\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
   "clips": [
@@ -270,7 +211,7 @@
  },
  {
   "did": "D006",
-  "id": "objectivity-06",
+  "id": "objectivity-05",
   "film": "Seven Samurai",
   "year": "1954",
   "film_note": "",
@@ -310,7 +251,7 @@
   "source_also": "",
   "location": "Chapter 7, before 'Sound and Film Form' (Seven Samurai battle analysis)",
   "quote": "Offscreen the pounding of horses’ hooves is cut short by the sharp crack of a bandit’s rifle shot, which fells one samurai. […]",
-  "image": "assets/stills/objectivity-06.jpg",
+  "image": "assets/stills/objectivity-05.jpg",
   "credit": "Frame from Seven Samurai (1954), from a YouTube clip at 0:16.",
   "credit_html": "Frame from Seven Samurai (1954), from a <a href=\"https://youtu.be/IYdRsdrkbMA?t=16\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:16.",
   "clips": [
@@ -324,7 +265,7 @@
  },
  {
   "did": "D007",
-  "id": "objectivity-07",
+  "id": "objectivity-06",
   "film": "The Silence of the Lambs",
   "year": "1991",
   "film_note": "",
@@ -358,7 +299,7 @@
   "source_also": "",
   "location": "Chapter 18, PHILOSOPHY OF FILM SCORING (Mel Lewis)",
   "quote": "A subjective example is in The Silence of the Lambs where Hannibal Lecter is in a cell listening to Bach's Goldberg Variations reflecting his sophisticated yet serene state. […]",
-  "image": "assets/stills/objectivity-07.jpg",
+  "image": "assets/stills/objectivity-06.jpg",
   "credit": "Frame from The Silence of the Lambs (1991), from a YouTube clip at 1:10.",
   "credit_html": "Frame from The Silence of the Lambs (1991), from a <a href=\"https://youtu.be/B_ICI0U6NPM?t=70\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:10.",
   "clips": [
@@ -372,7 +313,7 @@
  },
  {
   "did": "D008",
-  "id": "objectivity-08",
+  "id": "objectivity-07",
   "film": "Anora",
   "year": "2024",
   "film_note": "",
@@ -411,7 +352,7 @@
   "source_also": "",
   "location": "Igor drives Ani home",
   "quote": "We’re not hearing her inner thoughts; we don’t have narration and I don’t use any music to say anything specific. […]",
-  "image": "assets/stills/objectivity-08.jpg",
+  "image": "assets/stills/objectivity-07.jpg",
   "credit": "Frame from Anora (2024), as reproduced in Salisbury (2025), p. 8.",
   "credit_html": "Frame from Anora (2024), as reproduced in Salisbury (2025), p. 8.",
   "clips": [],
@@ -420,7 +361,7 @@
  },
  {
   "did": "D009",
-  "id": "objectivity-09",
+  "id": "objectivity-08",
   "film": "12 Years a Slave",
   "year": "2013",
   "film_note": "",
@@ -458,7 +399,7 @@
   "source_also": "",
   "location": "[02:42]",
   "quote": "In this scene from \"12 Years of Slave\", the static shot holds on Solomon's lynching. […]",
-  "image": "assets/stills/objectivity-09.jpg",
+  "image": "assets/stills/objectivity-08.jpg",
   "credit": "Frames from 12 Years a Slave (2013), composed by the authors.",
   "credit_html": "Frames from 12 Years a Slave (2013), composed by the authors.",
   "clips": [
@@ -472,7 +413,7 @@
  },
  {
   "did": "D010",
-  "id": "objectivity-10",
+  "id": "objectivity-09",
   "film": "Rear Window",
   "year": "1954",
   "film_note": "",
@@ -1534,7 +1475,9 @@
   "effect": "The frame itself shows who holds power over the boy's fate while he remains unaware of it. The source says the essence of the film is revealed in this scene.",
   "approach": "privilege",
   "also": [
-   "difference"
+   "difference",
+   "objectivity",
+   "deviation"
   ],
   "intent": [
    "narrative",
@@ -1542,19 +1485,25 @@
   ],
   "craft": [
    "camera",
-   "character"
+   "character",
+   "editing",
+   "voice"
   ],
   "parameter": [
    "Camera ▸ Depth of field",
    "Camera ▸ Field of view",
    "Camera ▸ Subject position",
-   "Character ▸ Depth"
+   "Character ▸ Depth",
+   "Camera ▸ Camera movement",
+   "Editing ▸ Duration",
+   "Voice ▸ Prominence"
   ],
   "preset": [
    "Camera ▸ Field of view ▸ Wide",
    "Camera ▸ Depth of field ▸ Deep",
    "Camera ▸ Subject position ▸ Father left, mother and guardian right, Charles between them",
-   "Character ▸ Depth ▸ Staggered"
+   "Character ▸ Depth ▸ Staggered",
+   "Editing ▸ Duration ▸ Long"
   ],
   "effect_type": [
    "cognitive"
@@ -1566,7 +1515,7 @@
    "unknown"
   ],
   "source": "frost2020cinematography",
-  "source_also": "",
+  "source_also": "bordwell2017filmart",
   "location": "Chapter 3, THE AESTHETICS OF DEPTH OF FIELD",
   "quote": "Charles is playing outside in the snow completely unaware of his fate. […]",
   "image": "assets/stills/privilege-10.jpg",
@@ -1867,64 +1816,8 @@
   "tmdb": "movie/1669"
  },
  {
-  "did": "D036",
-  "id": "distraction-06",
-  "film": "Elevator to the Gallows",
-  "year": "1958",
-  "film_note": "",
-  "scene": "Florence leaves the bar, where no one has seen Julien. A thunderclap sounds and a sustained note begins as she steps into the street.",
-  "decision": "The trumpet enters on a sustained note without vibrato, and the note briefly resembles a car horn. It gains vibrato as the diegetic sounds fade. The filmmakers place a thunderclap between the bar's piano and the trumpet.",
-  "effect": "Music emerges from street noise without a felt join, and the thunder keeps the spectator from associating the bar piano with the trumpet.",
-  "approach": "distraction",
-  "also": [
-   "similarity"
-  ],
-  "intent": [
-   "aesthetic"
-  ],
-  "craft": [
-   "music",
-   "sound-effects"
-  ],
-  "parameter": [
-   "Music ▸ Timbre",
-   "Music ▸ Temporal shape",
-   "Music ▸ Diegesis",
-   "Sound effects ▸ Type",
-   "Sound effects ▸ Prominence"
-  ],
-  "preset": [
-   "Music ▸ Temporal shape ▸ Sustained"
-  ],
-  "effect_type": [
-   "perceptual",
-   "cognitive"
-  ],
-  "reach": [
-   "between-shots"
-  ],
-  "entry_point": [
-   "unknown"
-  ],
-  "source": "chion2019audiovision",
-  "source_also": "",
-  "location": "Chapter 2, THE NOTE AS PIVOT-DIMENSION BETWEEN NOISE AND MUSIC",
-  "quote": "A thunderclap rings out, and a sustained note on a trumpet begins. […]",
-  "image": "assets/stills/distraction-06.jpg",
-  "credit": "Frame from Elevator to the Gallows (1958), as reproduced in Chion (2019), p. 58, fig. 2.1. Scene from a YouTube clip at 0:12.",
-  "credit_html": "Frame from Elevator to the Gallows (1958), as reproduced in Chion (2019), p. 58, fig. 2.1. Scene from a <a href=\"https://youtu.be/1OKQdp6iGUk?t=12\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:12.",
-  "clips": [
-   {
-    "video": "1OKQdp6iGUk",
-    "start": 12
-   }
-  ],
-  "plot": "A self-assured businessman murders his employer, husband of his mistress, which unintentionally provokes an ill-fated chain of events.",
-  "tmdb": "movie/1093"
- },
- {
   "did": "D037",
-  "id": "distraction-07",
+  "id": "distraction-06",
   "film": "Late Spring",
   "year": "1949",
   "film_note": "",
@@ -1961,7 +1854,7 @@
   "source_also": "",
   "location": "Ozu chapter, hypersituated object (vase)",
   "quote": "Here we might conclude that Ozu is in fact blocking our complete concentration on Noriko in order to prevent our taking this as the emotional climax of the film; indeed, he avoids such cutaways during the packing scene, when we […]",
-  "image": "assets/stills/distraction-07.jpg",
+  "image": "assets/stills/distraction-06.jpg",
   "credit": "Frames from Late Spring (1949), from a YouTube clip at 2:08 and 2:18.",
   "credit_html": "Frames from Late Spring (1949), from a <a href=\"https://youtu.be/zUdxXzBgZYg?t=128\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:08 and 2:18.",
   "clips": [
@@ -1975,7 +1868,7 @@
  },
  {
   "did": "D038",
-  "id": "distraction-08",
+  "id": "distraction-07",
   "film": "Rear Window",
   "year": "1954",
   "film_note": "",
@@ -2013,7 +1906,7 @@
   "source_also": "",
   "location": "Chapter 28, An entire sequence used as a narrative pause",
   "quote": "We momentarily lose sight of Grace Kelly and her errand, so it comes as a shock when then we see the suspected killer coming to his flat. […]",
-  "image": "assets/stills/distraction-08.jpg",
+  "image": "assets/stills/distraction-07.jpg",
   "credit": "Frames from Rear Window (1954), composed by the authors. Frames from a YouTube clip at 1:02.",
   "credit_html": "Frames from Rear Window (1954), composed by the authors. Frames from a <a href=\"https://youtu.be/dbaICo8g88s?t=62\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:02.",
   "clips": [
@@ -2027,7 +1920,7 @@
  },
  {
   "did": "D039",
-  "id": "distraction-09",
+  "id": "distraction-08",
   "film": "Children of Men",
   "year": "2006",
   "film_note": "",
@@ -2080,7 +1973,7 @@
  },
  {
   "did": "D040",
-  "id": "distraction-10",
+  "id": "distraction-09",
   "film": "Up in the Air",
   "year": "2009",
   "film_note": "",
@@ -3708,10 +3601,10 @@
   "effect": "The sequence is a mounting crescendo. The accelerating tempo builds a brief tension in the audience that finds its relief in the explosion itself.",
   "approach": "release",
   "also": [
+   "alternation",
    "gradation",
-   "variation",
-   "suspension",
-   "subjectivity"
+   "subjectivity",
+   "suspension"
   ],
   "intent": [
    "affective"
@@ -3725,7 +3618,12 @@
    "Editing ▸ Order",
    "Editing ▸ Cutting rate"
   ],
-  "preset": [],
+  "preset": [
+   "Editing ▸ Order ▸ Intercut",
+   "Editing ▸ Duration ▸ 20 → 18 → 16 → 14 → 12 → 10 → 8 → 34 frames",
+   "Editing ▸ Cutting rate ▸ Fast",
+   "Editing ▸ Pacing pattern ▸ Accelerating"
+  ],
   "effect_type": [
    "affective"
   ],
@@ -3740,12 +3638,13 @@
   "location": "Action scenes, 'Reaching a visual climax', shots 29-37",
   "quote": "By substracting two frames progressively the editor, George Tomasini, created a mounting crescendo leading to the explosion. […]",
   "image": "assets/stills/release-01.jpg",
-  "credit": "Frames from The Birds (1963), composed by the authors. Frames from a YouTube clip at 1:16.",
-  "credit_html": "Frames from The Birds (1963), composed by the authors. Frames from a <a href=\"https://youtu.be/o4p0GvMi7E0?t=76\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:16.",
+  "credit": "Frames from The Birds (1963), the middle frame of shots 30-37 with their durations, composed by the authors. Scene from a YouTube clip between 1:22 and 1:32.",
+  "credit_html": "Frames from The Birds (1963), the middle frame of shots 30-37 with their durations, composed by the authors. Scene from a <a href=\"https://youtu.be/o4p0GvMi7E0?t=82\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> between 1:22 and 1:32.",
   "clips": [
    {
     "video": "o4p0GvMi7E0",
-    "start": 76
+    "start": 82,
+    "end": 92
    }
   ],
   "plot": "Thousands of birds flock into a seaside town and terrorize the residents in a series of deadly attacks.",
@@ -3763,7 +3662,8 @@
   "approach": "release",
   "also": [
    "attraction",
-   "abstraction"
+   "abstraction",
+   "subjectivity"
   ],
   "intent": [
    "narrative",
@@ -3793,7 +3693,7 @@
    "unknown"
   ],
   "source": "vansijll2005cinematic",
-  "source_also": "",
+  "source_also": "rabiger2013directing",
   "location": "6. Film Element: Z-Axis (Rack Focus)",
   "quote": "Mrs. […]",
   "image": "assets/stills/release-02.jpg",
@@ -3861,64 +3761,8 @@
   "tmdb": "movie/74643"
  },
  {
-  "did": "D074",
-  "id": "release-04",
-  "film": "Deserter",
-  "year": "1933",
-  "film_note": "",
-  "scene": "The final sequence opens on quiet Hamburg streets and luxury shops. A workers' demonstration marches in, and police charge. The banner falls again and again. The workers are beaten and the hero falls. At the last moment the banner rises again above the crowd and is carried away.",
-  "decision": "The music by Shaporin does not follow the image's rises and falls with waltz, march, danger theme and despair chords. Shaporin scored it instead as one workers' march that grows steadily in strength from the first quiet street shot to the end. The march is heard softly even over the calm streets. It keeps growing through each defeat. It peaks exactly as the banner soars again in the finale.",
-  "effect": "The image gives the objective course of events, which is defeat. The sound gives the spectator's intended attitude, the certainty of eventual working-class victory hidden in every defeat. The incongruity first feels odd, then pulls the viewer into step with the marchers. The climax of music and banner together produced strong emotional upheaval in audiences.",
-  "approach": "release",
-  "also": [
-   "deviation",
-   "difference",
-   "gradation",
-   "abstraction"
-  ],
-  "intent": [
-   "thematic",
-   "affective"
-  ],
-  "craft": [
-   "music"
-  ],
-  "parameter": [
-   "Music ▸ Style",
-   "Music ▸ Mood",
-   "Music ▸ Prominence"
-  ],
-  "preset": [],
-  "effect_type": [
-   "affective",
-   "cognitive"
-  ],
-  "reach": [
-   "sequence"
-  ],
-  "entry_point": [
-   "reference",
-   "goal"
-  ],
-  "source": "pudovkin1929asynchronism",
-  "source_also": "",
-  "location": "Chapter VIII, Dual Rhythm of Sound and Image",
-  "quote": "The composer—Shaporin—and I decided to follow another road. […]",
-  "image": "assets/stills/release-04.jpg",
-  "credit": "Frame from Deserter (1933), from a YouTube clip at 101:40.",
-  "credit_html": "Frame from Deserter (1933), from a <a href=\"https://youtu.be/oS0mMuPY-48?t=6100\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 101:40.",
-  "clips": [
-   {
-    "video": "oS0mMuPY-48",
-    "start": 6100
-   }
-  ],
-  "plot": "A wise and forgiving communist leader decides to send a young worker, Karl Renn, as an international delegate to the Soviet Union after the worker had deserted a picket-line and had expressed doubts about the methods of class struggle in in his own country.",
-  "tmdb": "movie/167112"
- },
- {
   "did": "D075",
-  "id": "release-05",
+  "id": "release-04",
   "film": "Super 8",
   "year": "2011",
   "film_note": "",
@@ -3959,7 +3803,7 @@
   "source_also": "",
   "location": "SUPER 8 (Carroll & Seeley, Movies as Attentional Engines)",
   "quote": "until Alice enters the shot in the background from the right, out of focus. […]",
-  "image": "assets/stills/release-05.jpg",
+  "image": "assets/stills/release-04.jpg",
   "credit": "Frame from Super 8 (2011), from a YouTube clip at 4:55.",
   "credit_html": "Frame from Super 8 (2011), from a <a href=\"https://youtu.be/wqQ_SPO1Pf0?t=295\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:55.",
   "clips": [
@@ -3972,69 +3816,8 @@
   "tmdb": "movie/37686"
  },
  {
-  "did": "D076",
-  "id": "release-06",
-  "film": "The Little Foxes",
-  "year": "1941",
-  "film_note": "",
-  "scene": "Horace has a heart attack. Regina refuses to fetch his medicine and sits motionless facing the camera. He staggers to the stairs and collapses behind her, dark and out of focus. Only when she rises and runs to him does the focus shift to show him clearly.",
-  "decision": "The rest of the film is shot in deep focus. Here Wyler and Toland keep the background soft and dark during Horace's collapse. They hold on the immobile Regina in the foreground. They rack focus to the staircase only once he has lost consciousness and she turns.",
-  "effect": "The crucial action is all but indiscernible. The viewer therefore feels extra anxiety and wants to push Regina aside to see. The film holds back the clear view of the outcome until she moves.",
-  "approach": "release",
-  "also": [
-   "suspension",
-   "deviation"
-  ],
-  "intent": [
-   "affective",
-   "narrative"
-  ],
-  "craft": [
-   "camera",
-   "lighting",
-   "character"
-  ],
-  "parameter": [
-   "Camera ▸ Focus",
-   "Camera ▸ Depth of field",
-   "Lighting ▸ Intensity",
-   "Character ▸ Depth",
-   "Character ▸ Movement",
-   "Character ▸ Body orientation"
-  ],
-  "preset": [
-   "Camera ▸ Focus ▸ Foreground",
-   "Camera ▸ Focus ▸ Background"
-  ],
-  "effect_type": [
-   "affective",
-   "perceptual"
-  ],
-  "reach": [
-   "shot"
-  ],
-  "entry_point": [
-   "unknown"
-  ],
-  "source": "bordwell2018style",
-  "source_also": "",
-  "location": "Chapter 3, Bazin section (Figs. 3.25-3.29)",
-  "quote": "As Regina sits unmoving, facing the audience, Horace can be glimpsed collapsing on the steps in the background; he is in darkness, and his figure is out of focus (Fig. 3.27). […]",
-  "image": "assets/stills/release-06.jpg",
-  "credit": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 77, fig. 3.27. Scene from a YouTube clip.",
-  "credit_html": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 77, fig. 3.27. Scene from a <a href=\"https://youtu.be/b7aEQCIGxrA\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
-  "clips": [
-   {
-    "video": "b7aEQCIGxrA",
-    "start": 0
-   }
-  ],
-  "plot": "In 1900, a clan attempts to strike a deal with a Chicago industrialist to get him to build cotton mills in their Deep South town.",
-  "tmdb": "movie/43802"
- },
- {
   "did": "D077",
-  "id": "release-07",
+  "id": "release-05",
   "film": "Nine Lives",
   "year": "2005",
   "film_note": "Maggie episode",
@@ -4074,7 +3857,7 @@
   "source_also": "",
   "location": "Chapter 5, Short Films and Flexibility",
   "quote": "The camera briefly leaves them and scans the periphery of the cemetery before returning to the picnic site, only to find Maggie now alone and folding her blanket getting ready to leave. […]",
-  "image": "assets/stills/release-07.jpg",
+  "image": "assets/stills/release-05.jpg",
   "credit": "Frame from Nine Lives (Maggie episode) (2005), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 106.",
   "credit_html": "Frame from Nine Lives (Maggie episode) (2005), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 106.",
   "clips": [],
@@ -4083,7 +3866,7 @@
  },
  {
   "did": "D078",
-  "id": "release-08",
+  "id": "release-06",
   "film": "The Village",
   "year": "2004",
   "film_note": "",
@@ -4136,7 +3919,7 @@
  },
  {
   "did": "D079",
-  "id": "release-09",
+  "id": "release-07",
   "film": "Saving Private Ryan",
   "year": "1998",
   "film_note": "",
@@ -4161,7 +3944,8 @@
    "Sound effects ▸ Type",
    "Sound effects ▸ Prominence",
    "Sound effects ▸ Pitch",
-   "Voice ▸ Intelligibility"
+   "Voice ▸ Intelligibility",
+   "Sound effects ▸ Timbre"
   ],
   "preset": [],
   "effect_type": [
@@ -4178,7 +3962,7 @@
   "source_also": "",
   "location": "Chapter 8, Character identification: Subjective character experience (also Chapter 7, Added value)",
   "quote": "When Tom Hanks is suffering a momentary hearing loss from shell shock, the visuals don’t change much, but we did a radical thing with the sound by shutting down the outside world. […]",
-  "image": "assets/stills/release-09.jpg",
+  "image": "assets/stills/release-07.jpg",
   "credit": "Frame from Saving Private Ryan (1998), from a YouTube clip at 5:49.",
   "credit_html": "Frame from Saving Private Ryan (1998), from a <a href=\"https://youtu.be/XijMMhs55oc?t=349\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 5:49.",
   "clips": [
@@ -4585,7 +4369,8 @@
   "approach": "gradation",
   "also": [
    "variation",
-   "abstraction"
+   "abstraction",
+   "similarity"
   ],
   "intent": [
    "thematic"
@@ -4603,7 +4388,8 @@
    "Editing ▸ Order ▸ Increasing discrepancy from the concept of God"
   ],
   "effect_type": [
-   "cognitive"
+   "cognitive",
+   "affective"
   ],
   "reach": [
    "sequence"
@@ -4612,7 +4398,7 @@
    "goal"
   ],
   "source": "eisenstein1949filmform",
-  "source_also": "",
+  "source_also": "shimamura2013psychocinematics",
   "location": "A Dialectic Approach to Film Form, intellectual dynamization, Example 2; taken up again in Methods of Montage, 5. Intellectual Montage",
   "quote": "A number of religious images, from a magnificent Baroque Christ to an Eskimo idol, were cut together. […]",
   "image": "assets/stills/gradation-08.jpg",
@@ -5258,13 +5044,16 @@
    "Music ▸ Diegesis",
    "Sound effects ▸ Type"
   ],
-  "preset": [],
+  "preset": [
+   "Music ▸ Temporal shape ▸ Sustained"
+  ],
   "effect_type": [
    "perceptual",
    "cognitive"
   ],
   "reach": [
-   "shot"
+   "shot",
+   "between-shots"
   ],
   "entry_point": [
    "unknown"
@@ -5349,7 +5138,7 @@
    "deviation"
   ],
   "intent": [
-   "affective",
+   "narrative",
    "aesthetic"
   ],
   "craft": [
@@ -5362,7 +5151,6 @@
    "Lighting ▸ Direction ▸ Back"
   ],
   "effect_type": [
-   "affective",
    "cognitive"
   ],
   "reach": [
@@ -5388,57 +5176,8 @@
   "tmdb": "movie/121"
  },
  {
-  "did": "D102",
-  "id": "similarity-05",
-  "film": "October",
-  "year": "1928",
-  "film_note": "",
-  "scene": "The 'Degradation of the Gods' sequence cuts together statues of deities from different cultures. Christian icons are among them.",
-  "decision": "The film cuts statues of gods from many cultures one after another.",
-  "effect": "The editing builds an idea present in no single image. It casts doubt on all gods with sardonic humour. Christian icons start to look as peculiar as the deformed gods from other cultures.",
-  "approach": "similarity",
-  "also": [
-   "abstraction"
-  ],
-  "intent": [
-   "thematic"
-  ],
-  "craft": [
-   "editing"
-  ],
-  "parameter": [
-   "Editing ▸ Order"
-  ],
-  "preset": [],
-  "effect_type": [
-   "cognitive",
-   "affective"
-  ],
-  "reach": [
-   "sequence"
-  ],
-  "entry_point": [
-   "unknown"
-  ],
-  "source": "shimamura2013psychocinematics",
-  "source_also": "",
-  "location": "Montage and Materialism",
-  "quote": "The most famous example is the \"Degradation of the Gods\" sequence in October. […]",
-  "image": "assets/stills/similarity-05.jpg",
-  "credit": "Frames from October (1928), from a YouTube clip between 0:14 and 0:46 (five frames).",
-  "credit_html": "Frames from October (1928), from a <a href=\"https://youtu.be/XPZn6AACmQw?t=14\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> between 0:14 and 0:46 (five frames).",
-  "clips": [
-   {
-    "video": "XPZn6AACmQw",
-    "start": 14
-   }
-  ],
-  "plot": "As the Russian monarchy crumbles, conflicts at Petrograd intensify, with Soviet hero V.I. Lenin leading the rebellion that overthrows the tsar's Winter Palace.",
-  "tmdb": "movie/697"
- },
- {
   "did": "D103",
-  "id": "similarity-06",
+  "id": "similarity-05",
   "film": "The Virgin Stripped Bare by Her Bachelors",
   "year": "2000",
   "film_note": "Oh, Su-jeong!",
@@ -5491,7 +5230,7 @@
   "source_also": "",
   "location": "Staging and Style, opening dinner-table discussion",
   "quote": "Here the echoes underscore the moment-by-moment turns of action. […]",
-  "image": "assets/stills/similarity-06.jpg",
+  "image": "assets/stills/similarity-05.jpg",
   "credit": "Frames from The Virgin Stripped Bare by Her Bachelors (Oh, Su-jeong!) (2000), as reproduced in Bordwell (2005), p. 21, figs. 1.16 and 1.17. Scene from a YouTube clip at 4:40.",
   "credit_html": "Frames from The Virgin Stripped Bare by Her Bachelors (Oh, Su-jeong!) (2000), as reproduced in Bordwell (2005), p. 21, figs. 1.16 and 1.17. Scene from a <a href=\"https://youtu.be/TvGVlspxW98?t=280\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:40.",
   "clips": [
@@ -5505,7 +5244,7 @@
  },
  {
   "did": "D104",
-  "id": "similarity-07",
+  "id": "similarity-06",
   "film": "Citizen Kane",
   "year": "1941",
   "film_note": "",
@@ -5539,7 +5278,7 @@
   "source_also": "",
   "location": "17. Film Element: Montage",
   "quote": "almost identically constructed montages are used to depict Kane’s disintegrating relationship with both his first and second wife. […]",
-  "image": "assets/stills/similarity-07.jpg",
+  "image": "assets/stills/similarity-06.jpg",
   "credit": "Frame from Citizen Kane (1941), from a YouTube clip at 2:37.",
   "credit_html": "Frame from Citizen Kane (1941), from a <a href=\"https://youtu.be/CMkPIW22bq4?t=157\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:37.",
   "clips": [
@@ -5553,7 +5292,7 @@
  },
  {
   "did": "D105",
-  "id": "similarity-08",
+  "id": "similarity-07",
   "film": "Fragment of an Empire",
   "year": "1929",
   "film_note": "",
@@ -5601,7 +5340,7 @@
  },
  {
   "did": "D106",
-  "id": "similarity-09",
+  "id": "similarity-08",
   "film": "The Royal Tenenbaums",
   "year": "2001",
   "film_note": "",
@@ -5641,7 +5380,7 @@
   "source_also": "",
   "location": "[02:12]-[02:45]",
   "quote": "In this sequence from \"The Royal Tenenbaums\", symmetrical shot types highlight both the similarities and differences of the characters connected by one event. ... […]",
-  "image": "assets/stills/similarity-09.jpg",
+  "image": "assets/stills/similarity-08.jpg",
   "credit": "Frames from The Royal Tenenbaums (2001), from a YouTube clip at 2:38, 2:50 and 2:56.",
   "credit_html": "Frames from The Royal Tenenbaums (2001), from a <a href=\"https://youtu.be/q-XoLPmZZl4?t=158\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:38, 2:50 and 2:56.",
   "clips": [
@@ -5655,7 +5394,7 @@
  },
  {
   "did": "D107",
-  "id": "similarity-10",
+  "id": "similarity-09",
   "film": "Women in Love",
   "year": "1969",
   "film_note": "",
@@ -5692,7 +5431,7 @@
   "source_also": "",
   "location": "Billy Williams interview, fig scene under the beech tree",
   "quote": "If I didn't light Alan Bates and all the people on his side of the table, who were backlit by this very strong sun, you would be crosscutting from someone who is in virtual silhouette to somebody who is lit […]",
-  "image": "assets/stills/similarity-10.jpg",
+  "image": "assets/stills/similarity-09.jpg",
   "credit": "Frames from Women in Love (1969), from a YouTube clip at 0:10 and 1:10.",
   "credit_html": "Frames from Women in Love (1969), from a <a href=\"https://youtu.be/b3iL8euEvO4?t=10\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:10 and 1:10.",
   "clips": [
@@ -6577,62 +6316,8 @@
   "tmdb": "movie/2654"
  },
  {
-  "did": "D125",
-  "id": "difference-08",
-  "film": "Oldboy",
-  "year": "2003",
-  "film_note": "",
-  "scene": "Oh Dae-su is armed only with a hammer. He fights 18 henchmen down a narrow hallway of the building where he was imprisoned. The whole 2 minutes 40 seconds plays as one unbroken take.",
-  "decision": "Park had storyboarded master shots in 2 to 4 parts joined by dozens of close-ups. He dropped that plan and kept the fight as a single uncut take. Up to that point, the film had taught the viewer an erratic rhythm of jump cuts, stillness and slow motion.",
-  "effect": "Against the film's own fast, rule-ignoring editing, the uncut take feels radical. Its length and rawness make the fight brutal and exhausting rather than heroic. So the lack of cuts carries the protagonist's exhaustion and desperation.",
-  "approach": "difference",
-  "also": [
-   "deviation",
-   "abstraction"
-  ],
-  "intent": [
-   "affective"
-  ],
-  "craft": [
-   "editing"
-  ],
-  "parameter": [
-   "Editing ▸ Duration",
-   "Editing ▸ Cutting rate",
-   "Editing ▸ Pacing pattern"
-  ],
-  "preset": [
-   "Editing ▸ Duration ▸ Long"
-  ],
-  "effect_type": [
-   "affective",
-   "perceptual"
-  ],
-  "reach": [
-   "film"
-  ],
-  "entry_point": [
-   "unknown"
-  ],
-  "source": "justonemorething2025breakingrules",
-  "source_also": "",
-  "location": "[05:58]",
-  "quote": "By the time the first act is over, we are moving in sync with his rhythm. […]",
-  "image": "assets/stills/difference-08.jpg",
-  "credit": "Frame from Oldboy (2003), from a YouTube clip at 6:25.",
-  "credit_html": "Frame from Oldboy (2003), from a <a href=\"https://youtu.be/AlSvvC74WY4?t=385\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 6:25.",
-  "clips": [
-   {
-    "video": "AlSvvC74WY4",
-    "start": 385
-   }
-  ],
-  "plot": "With no clue how he came to be imprisoned, drugged and tortured for 15 years, a desperate man seeks revenge on his captors.",
-  "tmdb": "movie/670"
- },
- {
   "did": "D126",
-  "id": "difference-09",
+  "id": "difference-08",
   "film": "The Godfather Part II",
   "year": "1974",
   "film_note": "",
@@ -6688,7 +6373,7 @@
  },
  {
   "did": "D127",
-  "id": "difference-10",
+  "id": "difference-09",
   "film": "Heat",
   "year": "1995",
   "film_note": "",
@@ -6727,7 +6412,7 @@
   "source_also": "",
   "location": "[35:12]-[35:42]",
   "quote": "then as he takes his first shot you cut the music suddenly it's real and you're right there for six minutes there's no music it's just the sound of the guns and the ricochets and you feel like you're under […]",
-  "image": "assets/stills/difference-10.jpg",
+  "image": "assets/stills/difference-09.jpg",
   "credit": "Frame from Heat (1995), from a YouTube clip at 4:38.",
   "credit_html": "Frame from Heat (1995), from a <a href=\"https://youtu.be/ZL9fnVtz_lc?t=278\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:38.",
   "clips": [
@@ -6791,63 +6476,8 @@
   "tmdb": "movie/145"
  },
  {
-  "did": "D129",
-  "id": "subjectivity-02",
-  "film": "Saving Private Ryan",
-  "year": "1998",
-  "film_note": "",
-  "scene": "On Omaha Beach, Tom Hanks's captain is stunned by shell shock. One of his men screams at him silently. Then an explosion snaps him back and normal sound returns.",
-  "decision": "The sound track shuts down the outside world and replaces it with distorted fragments and a seashell roar. A rising teakettle-like tone builds until an explosion snaps the sound back to reality. The picture is left largely unchanged, so the horrific images play like a slide-show tableau.",
-  "effect": "The sound puts the audience inside his head, so they identify with him. The simplified sound makes the images register differently and more intensely. The snap gives a shock of return.",
-  "approach": "subjectivity",
-  "also": [
-   "release"
-  ],
-  "intent": [
-   "affective",
-   "narrative"
-  ],
-  "craft": [
-   "sound-effects",
-   "voice"
-  ],
-  "parameter": [
-   "Sound effects ▸ Prominence",
-   "Sound effects ▸ Type",
-   "Sound effects ▸ Timbre",
-   "Sound effects ▸ Pitch",
-   "Voice ▸ Intelligibility"
-  ],
-  "preset": [],
-  "effect_type": [
-   "affective",
-   "perceptual"
-  ],
-  "reach": [
-   "sequence"
-  ],
-  "entry_point": [
-   "unknown"
-  ],
-  "source": "sonnenschein2001sound",
-  "source_also": "",
-  "location": "Chapter 8, Character identification: Subjective character experience (also Chapter 7, Added value)",
-  "quote": "When Tom Hanks is suffering a momentary hearing loss from shell shock, the visuals don’t change much, but we did a radical thing with the sound by shutting down the outside world. […]",
-  "image": "assets/stills/subjectivity-02.jpg",
-  "credit": "Frame from Saving Private Ryan (1998), from a YouTube clip at 6:00.",
-  "credit_html": "Frame from Saving Private Ryan (1998), from a <a href=\"https://youtu.be/so9CoSC4-J0?t=360\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 6:00.",
-  "clips": [
-   {
-    "video": "so9CoSC4-J0",
-    "start": 360
-   }
-  ],
-  "plot": "As U.S. troops storm the beaches of Normandy, three brothers lie dead on the battlefield, with a fourth trapped behind enemy lines. Ranger captain John Miller and seven men are tasked with penetrating German-held territory and bringing the boy home.",
-  "tmdb": "movie/857"
- },
- {
   "did": "D130",
-  "id": "subjectivity-03",
+  "id": "subjectivity-02",
   "film": "Reservation Dogs, Episode 303 \"Deer Lady\"",
   "year": "2023",
   "film_note": "",
@@ -6896,7 +6526,7 @@
  },
  {
   "did": "D131",
-  "id": "subjectivity-04",
+  "id": "subjectivity-03",
   "film": "Far from Heaven",
   "year": "2001",
   "film_note": "",
@@ -6939,7 +6569,7 @@
   "source_also": "",
   "location": "Far from Heaven, 'A “PERFECT” WORLD' and 'GREEN: A TAINTED MINDSET'",
   "quote": "In a great moment of character exposition, the camera shoots Frank from behind so we see what he sees. […]",
-  "image": "assets/stills/subjectivity-04.jpg",
+  "image": "assets/stills/subjectivity-03.jpg",
   "credit": "Frame from Far from Heaven (2001), from FilmGrab.",
   "credit_html": "Frame from Far from Heaven (2001), from FilmGrab.",
   "clips": [],
@@ -6948,7 +6578,7 @@
  },
  {
   "did": "D133",
-  "id": "subjectivity-05",
+  "id": "subjectivity-04",
   "film": "Jaws",
   "year": "1975",
   "film_note": "",
@@ -7001,7 +6631,7 @@
  },
  {
   "did": "D134",
-  "id": "subjectivity-06",
+  "id": "subjectivity-05",
   "film": "Phantom Thread",
   "year": "2017",
   "film_note": "",
@@ -7053,7 +6683,7 @@
  },
  {
   "did": "D135",
-  "id": "subjectivity-07",
+  "id": "subjectivity-06",
   "film": "Thelma and Louise",
   "year": "1991",
   "film_note": "",
@@ -7088,7 +6718,7 @@
   "source_also": "",
   "location": "Chapter 4, DIALOGUE BETWEEN SUBJECTIVE POINT OF AUDITION AND POINT OF VIEW IN TELEPHEMES",
   "quote": "in this latter shot, the voice of Louise is unmediated as it comes through Jimmy’s phone, sounding for him (and for us) as if she’s in the room with him. […]",
-  "image": "assets/stills/subjectivity-07.jpg",
+  "image": "assets/stills/subjectivity-06.jpg",
   "credit": "Frame from Thelma and Louise (1991), as reproduced in Chion (2019), p. 119, fig. 4.6.",
   "credit_html": "Frame from Thelma and Louise (1991), as reproduced in Chion (2019), p. 119, fig. 4.6.",
   "clips": [],
@@ -7131,7 +6761,8 @@
   ],
   "effect_type": [
    "perceptual",
-   "cognitive"
+   "cognitive",
+   "affective"
   ],
   "reach": [
    "frame",
@@ -7142,7 +6773,7 @@
    "unknown"
   ],
   "source": "mcclean2007digital",
-  "source_also": "",
+  "source_also": "shimamura2013psychocinematics",
   "location": "ET 2 AI: Steven Spielberg (Schindler's List discussion)",
   "quote": "Among the crowds being herded through the street, he catches sight of a little girl in the crowd whom he sees in color. […]",
   "image": "assets/stills/attraction-01.jpg",
@@ -7211,62 +6842,8 @@
   "tmdb": "movie/7345"
  },
  {
-  "did": "D138",
-  "id": "attraction-03",
-  "film": "The Graduate",
-  "year": "1967",
-  "film_note": "",
-  "scene": "Benjamin is about to tell Elaine who the older woman was. Mrs. Robinson appears out of focus in the background. A rack focus reveals her guilty face. A slow eight-second rack then returns to Elaine as she works out the truth, before she throws him out.",
-  "decision": "The camera racks focus from Elaine in the foreground to Mrs. Robinson in the background. After Mrs. Robinson retreats, a deliberately slow eight-second rack moves from the background back to Elaine. Sharp focus returns only when she understands.",
-  "effect": "The first rack shows the viewer Mrs. Robinson's distressed face and makes the narrative link visually, with no line of dialogue. The slow return of focus traces Elaine's thought process as she realises that Benjamin had an affair with her mother.",
-  "approach": "attraction",
-  "also": [
-   "subjectivity",
-   "abstraction"
-  ],
-  "intent": [
-   "narrative"
-  ],
-  "craft": [
-   "camera"
-  ],
-  "parameter": [
-   "Camera ▸ Focus",
-   "Camera ▸ Depth of field"
-  ],
-  "preset": [
-   "Camera ▸ Focus ▸ Foreground",
-   "Camera ▸ Focus ▸ Background"
-  ],
-  "effect_type": [
-   "perceptual",
-   "cognitive"
-  ],
-  "reach": [
-   "shot"
-  ],
-  "entry_point": [
-   "unknown"
-  ],
-  "source": "rabiger2013directing",
-  "source_also": "",
-  "location": "Chapter 27, Focus > Pulling Focus",
-  "quote": "As Elaine turns to acknowledge her mother, there is a rack focus from Elaine in the foreground to her mother in the background that reveals Mrs. […]",
-  "image": "",
-  "credit": "",
-  "credit_html": "",
-  "clips": [
-   {
-    "video": "3b0QFSZfkkg",
-    "start": 0
-   }
-  ],
-  "plot": "A disillusioned college graduate finds himself torn between his older lover and her daughter.",
-  "tmdb": "movie/37247"
- },
- {
   "did": "D139",
-  "id": "attraction-04",
+  "id": "attraction-03",
   "film": "Network",
   "year": "1976",
   "film_note": "",
@@ -7303,7 +6880,7 @@
   "source_also": "",
   "location": "Owen Roizman interview, Network conference room",
   "quote": "Then when Beatty walks down the length of the table, where he was against a totally black spot on the wall, I edge lit him and then when he went back against a light spot on the wall, I silhouetted […]",
-  "image": "assets/stills/attraction-04.jpg",
+  "image": "assets/stills/attraction-03.jpg",
   "credit": "Frame from Network (1976), from a YouTube clip at 4:10.",
   "credit_html": "Frame from Network (1976), from a <a href=\"https://youtu.be/A64rR5Dp07s?t=250\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:10.",
   "clips": [
@@ -7317,7 +6894,7 @@
  },
  {
   "did": "D140",
-  "id": "attraction-05",
+  "id": "attraction-04",
   "film": "Mank",
   "year": "2020",
   "film_note": "",
@@ -7350,7 +6927,7 @@
   "source_also": "",
   "location": "[05:04]",
   "quote": "We're waiting here to see what the audience's reaction is gonna be to Louis B. […]",
-  "image": "assets/stills/attraction-05.jpg",
+  "image": "assets/stills/attraction-04.jpg",
   "credit": "Frame from Mank (2020), from a YouTube clip at 5:06.",
   "credit_html": "Frame from Mank (2020), from a <a href=\"https://youtu.be/zZn8rnrHih8?t=306\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 5:06.",
   "clips": [
@@ -7364,7 +6941,7 @@
  },
  {
   "did": "D141",
-  "id": "attraction-06",
+  "id": "attraction-05",
   "film": "Gone Girl",
   "year": "2014",
   "film_note": "",
@@ -7416,7 +6993,7 @@
  },
  {
   "did": "D142",
-  "id": "attraction-07",
+  "id": "attraction-06",
   "film": "Intolerance",
   "year": "1916",
   "film_note": "",
@@ -7454,7 +7031,7 @@
   "source_also": "",
   "location": "ANALYSIS",
   "quote": "The director shows the face of the woman : an anxious, trembling smile through tears. […]",
-  "image": "assets/stills/attraction-07.jpg",
+  "image": "assets/stills/attraction-06.jpg",
   "credit": "Frames from Intolerance (1916), from a YouTube clip at 128:27 and 128:30.",
   "credit_html": "Frames from Intolerance (1916), from a <a href=\"https://youtu.be/QTrBrDWxjg8?t=7707\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 128:27 and 128:30.",
   "clips": [
@@ -7468,7 +7045,7 @@
  },
  {
   "did": "D143",
-  "id": "attraction-08",
+  "id": "attraction-07",
   "film": "Die Another Day",
   "year": "2002",
   "film_note": "",
@@ -7518,7 +7095,7 @@
  },
  {
   "did": "D144",
-  "id": "attraction-09",
+  "id": "attraction-08",
   "film": "Election",
   "year": "1999",
   "film_note": "",
@@ -7555,75 +7132,12 @@
   "source_also": "",
   "location": "FOCUS",
   "quote": "If the shot had used a depth of field that kept both foreground and background in focus simultaneously, the audience’s attention would have been divided between them, and the visual punchline provided by the rack focus would not have been […]",
-  "image": "assets/stills/attraction-09.jpg",
+  "image": "assets/stills/attraction-08.jpg",
   "credit": "Frame from Election (1999), as reproduced in Mercado (2019), p. 111.",
   "credit_html": "Frame from Election (1999), as reproduced in Mercado (2019), p. 111.",
   "clips": [],
   "plot": "A high school teacher meets his match in an over-achieving student politician.",
   "tmdb": "movie/9451"
- },
- {
-  "did": "D117",
-  "id": "attraction-10",
-  "film": "Schindler's List",
-  "year": "1993",
-  "film_note": "",
-  "scene": "The liquidation of the Krakow ghetto is shown in black and white, but a small girl in a red coat is shown in colour. In a later scene her coat is glimpsed among a pile of dead bodies.",
-  "decision": "The filmmakers render the girl's coat alone in full red against the monochrome image. The same coat returns later on a pile of corpses.",
-  "effect": "The colour contrast singles her out of the chaotic crowd and speeds gaze to her. The coat's return among the dead marks her fate. It singles out one character from the faceless mass of victims.",
-  "approach": "attraction",
-  "also": [
-   "difference",
-   "repetition"
-  ],
-  "intent": [
-   "narrative"
-  ],
-  "craft": [
-   "grading",
-   "character"
-  ],
-  "parameter": [
-   "Grading ▸ Color scheme",
-   "Grading ▸ Saturation",
-   "Character ▸ Color"
-  ],
-  "preset": [
-   "Character ▸ Color ▸ Red",
-   "Grading ▸ Color scheme ▸ Monochromatic with selective red",
-   "Grading ▸ Saturation ▸ Desaturated background, red coat in full color"
-  ],
-  "effect_type": [
-   "perceptual",
-   "affective",
-   "cognitive"
-  ],
-  "reach": [
-   "frame",
-   "between-sequences"
-  ],
-  "entry_point": [
-   "unknown"
-  ],
-  "source": "shimamura2013psychocinematics",
-  "source_also": "",
-  "location": "Matching Action (mise en scène and attention)",
-  "quote": "In one striking scene, Spielberg picks out a small girl in the chaos of Krakéw’s ghetto by depicting her red coat in full color against the monochrome background. […]",
-  "image": "assets/stills/attraction-10.jpg",
-  "credit": "Frames from Schindler's List (1993), from a YouTube clip at 1:41 and a YouTube clip at 0:27.",
-  "credit_html": "Frames from Schindler&#x27;s List (1993), from a <a href=\"https://youtu.be/4uV22bzuTEk?t=101\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:41 and a <a href=\"https://youtu.be/ZY6fASwUJ2Y?t=27\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:27.",
-  "clips": [
-   {
-    "video": "4uV22bzuTEk",
-    "start": 101
-   },
-   {
-    "video": "ZY6fASwUJ2Y",
-    "start": 27
-   }
-  ],
-  "plot": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives from the Nazis while they worked as slaves in his factory during World War II.",
-  "tmdb": "movie/424"
  },
  {
   "did": "D145",
@@ -7635,7 +7149,9 @@
   "decision": "The filmmakers use a 600mm telephoto medium shot with heavy compression. The shot puts the train a few feet behind the boys and makes them seem hardly to advance.",
   "effect": "The shot adds tension, suspense and peril. It may also show how close Gordie felt the train was, or the older writer's embellished telling.",
   "approach": "suspension",
-  "also": [],
+  "also": [
+   "deviation"
+  ],
   "intent": [
    "affective"
   ],
@@ -7643,15 +7159,22 @@
    "camera"
   ],
   "parameter": [
-   "Camera ▸ Field of view",
-   "Camera ▸ Shot size"
+   "Camera ▸ Distance",
+   "Camera ▸ Shot size",
+   "Camera ▸ Field of view"
   ],
-  "preset": [],
+  "preset": [
+   "Camera ▸ Distance ▸ Public",
+   "Camera ▸ Shot size ▸ Medium shot",
+   "Camera ▸ Field of view ▸ Narrow"
+  ],
   "effect_type": [
    "affective",
-   "perceptual"
+   "perceptual",
+   "cognitive"
   ],
   "reach": [
+   "frame",
    "shot"
   ],
   "entry_point": [
@@ -7662,12 +7185,12 @@
   "location": "Space / peril",
   "quote": "the extra long focal length (a 600mm telephoto lens) used for this shot not only produced a convincing illusion of closeness between them, but also added tension and suspense by making it look as if the boys were hardly advancing […]",
   "image": "assets/stills/suspension-01.jpg",
-  "credit": "Frames from Stand by Me (1986), composed by the authors. Scene from a YouTube clip.",
-  "credit_html": "Frames from Stand by Me (1986), composed by the authors. Scene from a <a href=\"https://youtu.be/gozRrRCtj6E\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "credit": "Frames from Stand by Me (1986) at 1:17 and 1:28 of a Movieclips clip, composed by the authors. Scene from a YouTube clip at 0:57.",
+  "credit_html": "Frames from Stand by Me (1986) at 1:17 and 1:28 of a Movieclips clip, composed by the authors. Scene from a <a href=\"https://youtu.be/gozRrRCtj6E?t=57\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:57.",
   "clips": [
    {
     "video": "gozRrRCtj6E",
-    "start": 0
+    "start": 57
    }
   ],
   "plot": "After learning that a boy their age has been accidentally killed near their rural homes, four boys decide to go see the body. Gordie, Vern, Chris, and Teddy encounter a mean junk man and a marsh full of leeches, but they also learn more about one another and their very different home lives. Just a lark at first, the boys' adventure evolves into a defining event in their lives.",
@@ -7884,7 +7407,8 @@
    "deviation"
   ],
   "intent": [
-   "affective"
+   "affective",
+   "narrative"
   ],
   "craft": [
    "camera",
@@ -7896,9 +7420,13 @@
    "Camera ▸ Depth of field",
    "Character ▸ Depth",
    "Character ▸ Movement",
-   "Lighting ▸ Intensity"
+   "Lighting ▸ Intensity",
+   "Character ▸ Body orientation"
   ],
-  "preset": [],
+  "preset": [
+   "Camera ▸ Focus ▸ Foreground",
+   "Camera ▸ Focus ▸ Background"
+  ],
   "effect_type": [
    "perceptual",
    "affective"
@@ -7978,61 +7506,8 @@
   "tmdb": "movie/64690"
  },
  {
-  "did": "D152",
-  "id": "abstraction-01",
-  "film": "The Graduate",
-  "year": "1967",
-  "film_note": "",
-  "scene": "Benjamin is about to tell Elaine who the older woman was. Mrs. Robinson appears out of focus in the background, and a rack focus reveals her guilty face. A slow eight-second rack then returns to Elaine as she works out the truth. After that she throws him out.",
-  "decision": "The camera racks focus from Elaine in the foreground to Mrs. Robinson in the background. After Mrs. Robinson retreats, a deliberately slow eight-second rack moves from the background back to Elaine. Sharp focus returns only when she understands.",
-  "effect": "The first rack shows the viewer Mrs. Robinson's distressed face and makes the narrative link visually, with no line of dialogue. The slow return of focus traces Elaine's thought process as she realises that Benjamin had an affair with her mother.",
-  "approach": "abstraction",
-  "also": [
-   "attraction",
-   "subjectivity"
-  ],
-  "intent": [
-   "narrative"
-  ],
-  "craft": [
-   "camera"
-  ],
-  "parameter": [
-   "Camera ▸ Focus"
-  ],
-  "preset": [
-   "Camera ▸ Focus ▸ Foreground",
-   "Camera ▸ Focus ▸ Background"
-  ],
-  "effect_type": [
-   "perceptual",
-   "cognitive"
-  ],
-  "reach": [
-   "shot"
-  ],
-  "entry_point": [
-   "unknown"
-  ],
-  "source": "rabiger2013directing",
-  "source_also": "",
-  "location": "Chapter 27, Focus > Pulling Focus",
-  "quote": "As Elaine turns to acknowledge her mother, there is a rack focus from Elaine in the foreground to her mother in the background that reveals Mrs. […]",
-  "image": "",
-  "credit": "",
-  "credit_html": "",
-  "clips": [
-   {
-    "video": "3b0QFSZfkkg",
-    "start": 0
-   }
-  ],
-  "plot": "A disillusioned college graduate finds himself torn between his older lover and her daughter.",
-  "tmdb": "movie/37247"
- },
- {
   "did": "D153",
-  "id": "abstraction-02",
+  "id": "abstraction-01",
   "film": "The Age of Innocence",
   "year": "1993",
   "film_note": "",
@@ -8071,7 +7546,7 @@
   "source_also": "",
   "location": "The Age of Innocence, 'RED: A GUIDE TO WHAT IS NOT SAID'",
   "quote": "When the red light floods over Ellen, we’re trapped between the objective and subjective and the specific and abstract, simultaneously. […]",
-  "image": "assets/stills/abstraction-02.jpg",
+  "image": "assets/stills/abstraction-01.jpg",
   "credit": "Frame from The Age of Innocence (1993), from a YouTube clip at 0:33.",
   "credit_html": "Frame from The Age of Innocence (1993), from a <a href=\"https://youtu.be/0uPg36iMlGU?t=33\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:33.",
   "clips": [
@@ -8085,7 +7560,7 @@
  },
  {
   "did": "D154",
-  "id": "abstraction-03",
+  "id": "abstraction-02",
   "film": "Deserter",
   "year": "1933",
   "film_note": "",
@@ -8120,13 +7595,14 @@
    "sequence"
   ],
   "entry_point": [
-   "goal"
+   "goal",
+   "reference"
   ],
   "source": "pudovkin1929asynchronism",
   "source_also": "",
   "location": "Chapter VIII, Dual Rhythm of Sound and Image",
   "quote": "The composer—Shaporin—and I decided to follow another road. […]",
-  "image": "assets/stills/abstraction-03.jpg",
+  "image": "assets/stills/abstraction-02.jpg",
   "credit": "Frame from Deserter (1933), from a YouTube clip at 103:00.",
   "credit_html": "Frame from Deserter (1933), from a <a href=\"https://youtu.be/SAWiLJKJihQ?t=6180\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 103:00.",
   "clips": [
@@ -8140,7 +7616,7 @@
  },
  {
   "did": "D155",
-  "id": "abstraction-04",
+  "id": "abstraction-03",
   "film": "Anora",
   "year": "2024",
   "film_note": "",
@@ -8173,7 +7649,7 @@
   "source_also": "",
   "location": "Igor drives Ani home",
   "quote": "After she got on top of him, they had a few more lines back and forth, and a final line from him. […]",
-  "image": "assets/stills/abstraction-04.jpg",
+  "image": "assets/stills/abstraction-03.jpg",
   "credit": "Frame from Anora (2024), as reproduced in Salisbury (2025), p. 8.",
   "credit_html": "Frame from Anora (2024), as reproduced in Salisbury (2025), p. 8.",
   "clips": [],
@@ -8182,7 +7658,7 @@
  },
  {
   "did": "D156",
-  "id": "abstraction-05",
+  "id": "abstraction-04",
   "film": "M",
   "year": "1931",
   "film_note": "",
@@ -8238,7 +7714,7 @@
  },
  {
   "did": "D157",
-  "id": "abstraction-06",
+  "id": "abstraction-05",
   "film": "American Beauty",
   "year": "1999",
   "film_note": "",
@@ -8277,7 +7753,7 @@
   "source_also": "",
   "location": "Chapter on the hero (before 'The Teller and the Tale'), American Beauty case study",
   "quote": "It would have been possible for the filmmakers to deliver some of the story information through exposition instead of using the image of the rose petals falling out of Angela’s top. […]",
-  "image": "assets/stills/abstraction-06.jpg",
+  "image": "assets/stills/abstraction-05.jpg",
   "credit": "Frame from American Beauty (1999), from a YouTube clip at 2:07.",
   "credit_html": "Frame from American Beauty (1999), from a <a href=\"https://youtu.be/6u1ADgiz8W8?t=127\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:07.",
   "clips": [
@@ -8291,7 +7767,7 @@
  },
  {
   "did": "D158",
-  "id": "abstraction-07",
+  "id": "abstraction-06",
   "film": "Alien",
   "year": "1979",
   "film_note": "",
@@ -8340,7 +7816,7 @@
  },
  {
   "did": "D159",
-  "id": "abstraction-08",
+  "id": "abstraction-07",
   "film": "Rear Window",
   "year": "1954",
   "film_note": "",
@@ -8380,7 +7856,7 @@
   "source_also": "",
   "location": "Chapter 3, The Viewer's Activity, section 'Believing and Seeing'",
   "quote": "Track left to reveal his leg in a cast. (How did the leg get injured?) Then to a shattered press camera. (He’s a photographer. […]",
-  "image": "assets/stills/abstraction-08.jpg",
+  "image": "assets/stills/abstraction-07.jpg",
   "credit": "Frame from Rear Window (1954), from a YouTube clip at 2:32. Scene from a YouTube clip at 2:26.",
   "credit_html": "Frame from Rear Window (1954), from a <a href=\"https://youtu.be/I5It0nmoYE4?t=152\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:32. Scene from a <a href=\"https://youtu.be/I5It0nmoYE4?t=146\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:26.",
   "clips": [
@@ -8603,58 +8079,8 @@
   "tmdb": "movie/13"
  },
  {
-  "did": "D164",
-  "id": "symbolism-05",
-  "film": "Parasite",
-  "year": "2019",
-  "film_note": "",
-  "scene": "The Kims return to their semi-basement and find it flooded. Something touches Ki-Woo's foot in the murky water. He reaches down, pulls out the viewing stone and hugs it to his chest, panting.",
-  "decision": "The film brings the stone back a third time. This time Ki-Woo finds it under floodwater and clutches it to his body like a treasure. It happens right after the family's identities were nearly discovered.",
-  "effect": "The gesture shows, without his saying it, that Ki-Woo is desperately clinging to a goal that is slipping away. The recurrence turns the prop into a motif. The motif externalises his inner feelings about wealth and status.",
-  "approach": "symbolism",
-  "also": [
-   "variation"
-  ],
-  "intent": [
-   "narrative",
-   "thematic"
-  ],
-  "craft": [
-   "setting",
-   "character"
-  ],
-  "parameter": [
-   "Setting ▸ Type"
-  ],
-  "preset": [],
-  "effect_type": [
-   "cognitive"
-  ],
-  "reach": [
-   "film"
-  ],
-  "entry_point": [
-   "unknown"
-  ],
-  "source": "lfts2020parasite",
-  "source_also": "",
-  "location": "[05:56]-[07:01]",
-  "quote": "Again we remember what it once meant. […]",
-  "image": "assets/stills/symbolism-05.jpg",
-  "credit": "Frame from Parasite (2019), from a YouTube clip at 6:35.",
-  "credit_html": "Frame from Parasite (2019), from a <a href=\"https://youtu.be/he3x5flTFPg?t=395\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 6:35.",
-  "clips": [
-   {
-    "video": "he3x5flTFPg",
-    "start": 395
-   }
-  ],
-  "plot": "All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident.",
-  "tmdb": "movie/496243"
- },
- {
   "did": "D165",
-  "id": "symbolism-06",
+  "id": "symbolism-05",
   "film": "The Ghost That Never Returns",
   "year": "1930",
   "film_note": "dir. Abram Room",
@@ -8701,7 +8127,7 @@
   "source_also": "",
   "location": "Section on artistic use of projection upon a plane surface, 'a notable example'",
   "quote": "All at once the heavy iron bars of the grating cover the whole screen—the whole view. […]",
-  "image": "assets/stills/symbolism-06.jpg",
+  "image": "assets/stills/symbolism-05.jpg",
   "credit": "Frame from The Ghost That Never Returns (dir. Abram Room) (1930), from a YouTube clip at 34:46. Scene from a YouTube clip at 34:20.",
   "credit_html": "Frame from The Ghost That Never Returns (dir. Abram Room) (1930), from a <a href=\"https://youtu.be/5BJolyg6wwI?t=2086\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 34:46. Scene from a <a href=\"https://youtu.be/5BJolyg6wwI?t=2060\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 34:20.",
   "clips": [
@@ -8714,58 +8140,8 @@
   "tmdb": "movie/128383"
  },
  {
-  "did": "D166",
-  "id": "symbolism-07",
-  "film": "Eyes Wide Shut",
-  "year": "1999",
-  "film_note": "",
-  "scene": "Bill treats Mandy after an overdose against a deep green wall. He reads of a woman's death in a restaurant with green awnings. He visits Marion at her father's deathbed, surrounded by green. He returns to Domino's sickly green apartment and learns she is HIV positive.",
-  "decision": "The film places green on walls, towels, awnings and decor in each scene tied to death or near-death.",
-  "effect": "Green becomes linked to death across the film. This continues a Kubrick pattern from 2001, A Clockwork Orange and The Shining.",
-  "approach": "symbolism",
-  "also": [
-   "repetition"
-  ],
-  "intent": [
-   "thematic"
-  ],
-  "craft": [
-   "setting",
-   "character"
-  ],
-  "parameter": [
-   "Setting ▸ Color",
-   "Character ▸ Color"
-  ],
-  "preset": [],
-  "effect_type": [
-   "cognitive"
-  ],
-  "reach": [
-   "film"
-  ],
-  "entry_point": [
-   "unknown"
-  ],
-  "source": "studiobinder2020kubrick",
-  "source_also": "",
-  "location": "[07:14] Color",
-  "quote": "An early scene finds Dr. […]",
-  "image": "",
-  "credit": "",
-  "credit_html": "",
-  "clips": [
-   {
-    "video": "MwNc9Hittqg",
-    "start": 434
-   }
-  ],
-  "plot": "After Dr. Bill Harford's wife, Alice, admits to having sexual fantasies about a man she met, Bill becomes obsessed with having a sexual encounter. He discovers an underground sexual group and attends one of their meetings -- and quickly discovers that he is in over his head.",
-  "tmdb": "movie/345"
- },
- {
   "did": "D167",
-  "id": "symbolism-08",
+  "id": "symbolism-06",
   "film": "The Conformist",
   "year": "1970",
   "film_note": "",
@@ -8803,7 +8179,7 @@
   "source_also": "",
   "location": "Vittorio Storaro interview, The Conformist",
   "quote": "I wanted to show through light the idea of claustrophobia, of being caged. […]",
-  "image": "assets/stills/symbolism-08.jpg",
+  "image": "assets/stills/symbolism-06.jpg",
   "credit": "Frames from The Conformist (1970), from a YouTube clip at 4:22 and a YouTube clip at 1:10.",
   "credit_html": "Frames from The Conformist (1970), from a <a href=\"https://youtu.be/60tOq0xfSUM?t=262\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:22 and a <a href=\"https://youtu.be/AzHyXhTlT90?t=70\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:10.",
   "clips": [
@@ -8821,7 +8197,7 @@
  },
  {
   "did": "D168",
-  "id": "symbolism-09",
+  "id": "symbolism-07",
   "film": "The Searchers",
   "year": "1956",
   "film_note": "",
@@ -8885,7 +8261,7 @@
  },
  {
   "did": "D169",
-  "id": "symbolism-10",
+  "id": "symbolism-08",
   "film": "Inglourious Basterds",
   "year": "2009",
   "film_note": "",
@@ -8921,7 +8297,7 @@
   "source_also": "studiobinder2019inglourious",
   "location": "[00:22]–[01:50]",
   "quote": "What if Landa doesn't smoke a pipe? […]",
-  "image": "assets/stills/symbolism-10.jpg",
+  "image": "assets/stills/symbolism-08.jpg",
   "credit": "Frame from Inglourious Basterds (2009), from a YouTube clip at 9:46.",
   "credit_html": "Frame from Inglourious Basterds (2009), from a <a href=\"https://youtu.be/DB5DN-nV1PM?t=586\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 9:46.",
   "clips": [
@@ -8989,63 +8365,8 @@
   "tmdb": "movie/43802"
  },
  {
-  "did": "D171",
-  "id": "deviation-02",
-  "film": "Deserter",
-  "year": "1933",
-  "film_note": "",
-  "scene": "The final sequence opens on quiet Hamburg streets and luxury shops. A workers' demonstration marches in and police charge. The banner falls again and again. The workers are beaten and the hero falls. At the last moment the banner rises again above the crowd and is carried away.",
-  "decision": "Shaporin's music does not follow the image's rises and falls with a waltz, a march, a danger theme and despair chords. Instead it is scored as one workers' march. The march grows steadily in strength from the first quiet street shot to the end. It is heard softly even over the calm streets, and it keeps growing through each defeat. It peaks exactly as the banner soars again in the finale.",
-  "effect": "The image gives the objective course of events, which is defeat. The sound gives the spectator's intended attitude. That attitude is the certainty of eventual working-class victory hidden in every defeat. The incongruity first feels odd, then pulls the viewer into step with the marchers. The climax of music and banner together produced strong emotional upheaval in audiences.",
-  "approach": "deviation",
-  "also": [
-   "difference",
-   "gradation",
-   "abstraction",
-   "release"
-  ],
-  "intent": [
-   "thematic",
-   "affective"
-  ],
-  "craft": [
-   "music"
-  ],
-  "parameter": [
-   "Music ▸ Mood",
-   "Music ▸ Style",
-   "Music ▸ Prominence"
-  ],
-  "preset": [],
-  "effect_type": [
-   "affective",
-   "cognitive"
-  ],
-  "reach": [
-   "sequence"
-  ],
-  "entry_point": [
-   "goal"
-  ],
-  "source": "pudovkin1929asynchronism",
-  "source_also": "",
-  "location": "Chapter VIII, Dual Rhythm of Sound and Image",
-  "quote": "The composer—Shaporin—and I decided to follow another road. […]",
-  "image": "assets/stills/deviation-02.jpg",
-  "credit": "Frame from Deserter (1933), from a YouTube clip at 105:18.",
-  "credit_html": "Frame from Deserter (1933), from a <a href=\"https://youtu.be/SAWiLJKJihQ?t=6318\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 105:18.",
-  "clips": [
-   {
-    "video": "SAWiLJKJihQ",
-    "start": 6318
-   }
-  ],
-  "plot": "A wise and forgiving communist leader decides to send a young worker, Karl Renn, as an international delegate to the Soviet Union after the worker had deserted a picket-line and had expressed doubts about the methods of class struggle in in his own country.",
-  "tmdb": "movie/167112"
- },
- {
   "did": "D172",
-  "id": "deviation-03",
+  "id": "deviation-02",
   "film": "Oldboy",
   "year": "2003",
   "film_note": "",
@@ -9066,13 +8387,15 @@
   ],
   "parameter": [
    "Editing ▸ Duration",
-   "Editing ▸ Pacing pattern"
+   "Editing ▸ Pacing pattern",
+   "Editing ▸ Cutting rate"
   ],
   "preset": [
    "Editing ▸ Duration ▸ Long"
   ],
   "effect_type": [
-   "affective"
+   "affective",
+   "perceptual"
   ],
   "reach": [
    "film"
@@ -9084,7 +8407,7 @@
   "source_also": "",
   "location": "[05:58]",
   "quote": "By the time the first act is over, we are moving in sync with his rhythm. […]",
-  "image": "assets/stills/deviation-03.jpg",
+  "image": "assets/stills/deviation-02.jpg",
   "credit": "Frame from Oldboy (2003), from a YouTube clip at 6:30.",
   "credit_html": "Frame from Oldboy (2003), from a <a href=\"https://youtu.be/AlSvvC74WY4?t=390\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 6:30.",
   "clips": [
@@ -9098,7 +8421,7 @@
  },
  {
   "did": "D173",
-  "id": "deviation-04",
+  "id": "deviation-03",
   "film": "The Godfather",
   "year": "1972",
   "film_note": "",
@@ -9154,7 +8477,7 @@
  },
  {
   "did": "D174",
-  "id": "deviation-05",
+  "id": "deviation-04",
   "film": "Last Year in Marienbad",
   "year": "1961",
   "film_note": "",
@@ -9203,7 +8526,7 @@
  },
  {
   "did": "D175",
-  "id": "deviation-06",
+  "id": "deviation-05",
   "film": "Children of Men",
   "year": "2006",
   "film_note": "",
@@ -9243,7 +8566,7 @@
   "source_also": "",
   "location": "Paragraph on the handheld camera's independent path (two cops stop the car)",
   "quote": "When the cops are gunned down and Faron runs back to the car, the camera stays behind to film the car speeding away, and then pans to linger on the two dead cops. […]",
-  "image": "assets/stills/deviation-06.jpg",
+  "image": "assets/stills/deviation-05.jpg",
   "credit": "Frame from Children of Men (2006), from a YouTube clip at 4:05. Scene from a YouTube clip between 3:23 and 4:06.",
   "credit_html": "Frame from Children of Men (2006), from a <a href=\"https://youtu.be/pOyAXPn1V9k?t=245\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:05. Scene from a <a href=\"https://youtu.be/pOyAXPn1V9k?t=203\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> between 3:23 and 4:06.",
   "clips": [
@@ -9258,7 +8581,7 @@
  },
  {
   "did": "D176",
-  "id": "deviation-07",
+  "id": "deviation-06",
   "film": "Manhunter",
   "year": "1986",
   "film_note": "",
@@ -9296,7 +8619,7 @@
   "source_also": "",
   "location": "[17:14]-[17:46]",
   "quote": "Dahlaheid's house, the architecture of the whole place, there's nothing symmetrical. […]",
-  "image": "assets/stills/deviation-07.jpg",
+  "image": "assets/stills/deviation-06.jpg",
   "credit": "Frame from Manhunter (1986), from a YouTube clip at 2:35.",
   "credit_html": "Frame from Manhunter (1986), from a <a href=\"https://youtu.be/HKPN5Es-Ua4?t=155\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:35.",
   "clips": [
@@ -9310,7 +8633,7 @@
  },
  {
   "did": "D177",
-  "id": "deviation-08",
+  "id": "deviation-07",
   "film": "Last Year in Marienbad",
   "year": "1961",
   "film_note": "",
@@ -9357,7 +8680,7 @@
  },
  {
   "did": "D178",
-  "id": "deviation-09",
+  "id": "deviation-08",
   "film": "Citizen Kane",
   "year": "1941",
   "film_note": "",
@@ -9399,7 +8722,7 @@
   "source_also": "",
   "location": "Chapter 3, THE EVOLUTION OF FILM LANGUAGE, Fig. 3.21",
   "quote": "A 1930s decoupage-based director would have cut from Kane outside Susan's room, banging on the door, to Susan gasping in bed, and then to the glass and bottle. […]",
-  "image": "assets/stills/deviation-09.jpg",
+  "image": "assets/stills/deviation-08.jpg",
   "credit": "Frame from Citizen Kane (1941), as reproduced in Bordwell (2018), p. 74, fig. 3.21. Scene from a YouTube clip.",
   "credit_html": "Frame from Citizen Kane (1941), as reproduced in Bordwell (2018), p. 74, fig. 3.21. Scene from a <a href=\"https://youtu.be/J8homvzeQlg\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
   "clips": [

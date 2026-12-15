@@ -63,7 +63,7 @@
   "credit": "Frames from Breaking the Waves (1996), composed by the authors. Frames from a YouTube clip at 0:05."
  },
  "objectivity": {
-  "id": "objectivity-09",
+  "id": "objectivity-08",
   "film": "12 Years a Slave",
   "year": "2013",
   "image": "assets/codebook/objectivity.jpg",
@@ -77,7 +77,7 @@
   "credit": "Frames from Schindler's List (1993), composed by the authors. Frame from a YouTube clip at 1:40."
  },
  "distraction": {
-  "id": "distraction-08",
+  "id": "distraction-07",
   "film": "Rear Window",
   "year": "1954",
   "image": "assets/codebook/distraction.jpg",
@@ -88,14 +88,14 @@
   "film": "Stand by Me",
   "year": "1986",
   "image": "assets/codebook/suspension.jpg",
-  "credit": "Frames from Stand by Me (1986), composed by the authors. Scene from a YouTube clip."
+  "credit": "Frames from Stand by Me (1986) at 1:17 and 1:28 of a Movieclips clip, composed by the authors. Scene from a YouTube clip at 0:57."
  },
  "release": {
   "id": "release-01",
   "film": "The Birds",
   "year": "1963",
   "image": "assets/codebook/release.jpg",
-  "credit": "Frames from The Birds (1963), composed by the authors. Frames from a YouTube clip at 1:16."
+  "credit": "Frames from The Birds (1963), the middle frame of shots 30-37 with their durations, composed by the authors. Scene from a YouTube clip between 1:22 and 1:32."
  },
  "foreshadowing": {
   "id": "foreshadowing-08",
@@ -105,14 +105,14 @@
   "credit": "Frames from The Shining (1980), composed by the authors. Setup frame from a YouTube clip at 2:50."
  },
  "abstraction": {
-  "id": "abstraction-05",
+  "id": "abstraction-04",
   "film": "M",
   "year": "1931",
   "image": "assets/codebook/abstraction.jpg",
   "credit": ""
  },
  "symbolism": {
-  "id": "symbolism-09",
+  "id": "symbolism-07",
   "film": "The Searchers",
   "year": "1956",
   "image": "assets/codebook/symbolism.jpg",
@@ -126,7 +126,7 @@
   "credit": ""
  },
  "deviation": {
-  "id": "deviation-04",
+  "id": "deviation-03",
   "film": "The Godfather",
   "year": "1972",
   "image": "assets/codebook/deviation.jpg",
