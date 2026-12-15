@@ -3094,11 +3094,14 @@
   "effect": "The shot frustrates the expectation of a reveal. It makes him a mysterious, almost supernatural, malevolent entity.",
   "approach": "concealment",
   "also": [
-   "deviation",
-   "attraction"
+   "difference",
+   "attraction",
+   "adherence",
+   "deviation"
   ],
   "intent": [
-   "affective"
+   "affective",
+   "narrative"
   ],
   "craft": [
    "camera",
@@ -3108,17 +3111,22 @@
    "Camera ▸ Focus",
    "Camera ▸ Depth of field",
    "Camera ▸ Camera angle",
-   "Camera ▸ Level",
-   "Lighting ▸ Direction"
+   "Camera ▸ Level"
   ],
-  "preset": [],
+  "preset": [
+   "Camera ▸ Focus ▸ Foreground",
+   "Camera ▸ Depth of field ▸ Shallow",
+   "Camera ▸ Camera angle ▸ Extreme low",
+   "Camera ▸ Level ▸ Canted"
+  ],
   "effect_type": [
    "cognitive",
    "affective",
    "perceptual"
   ],
   "reach": [
-   "frame"
+   "frame",
+   "sequence"
   ],
   "entry_point": [
    "unknown"
@@ -3128,9 +3136,14 @@
   "location": "FOCUS / malevolence",
   "quote": "This image not only subverts the audience’s expectations for this type of shot and moment in the story by not revealing John Doe’s features, but also does it in a way that imbues him with an aura of mystery and […]",
   "image": "assets/stills/concealment-02.jpg",
-  "credit": "Frames from Se7en (1995), composed by the authors.",
-  "credit_html": "Frames from Se7en (1995), composed by the authors.",
-  "clips": [],
+  "credit": "Frames from Se7en (1995), composed by the authors. Scene from a YouTube clip.",
+  "credit_html": "Frames from Se7en (1995), composed by the authors. Scene from a <a href=\"https://youtu.be/GrNuLj7DnSw\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "GrNuLj7DnSw",
+    "start": 0
+   }
+  ],
   "plot": "Two homicide detectives are on a desperate hunt for a serial killer whose crimes are based on the \"seven deadly sins\" in this dark and haunting film that takes viewers from the tortured remains of one victim to the next. The seasoned Det. Somerset researches each sin in an effort to get inside the killer's mind, while his novice partner, Mills, scoffs at his efforts to unravel the case.",
   "tmdb": "movie/807"
  },
