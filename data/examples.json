@@ -39,7 +39,7 @@
   "film": "Pulp Fiction",
   "year": "1994",
   "image": "assets/codebook/gradation.jpg",
-  "credit": "Frames from Pulp Fiction (1994), composed by the authors."
+  "credit": "Frames from Pulp Fiction (1994), composed by the authors. Frames from a YouTube clip at 1:30, a YouTube clip at 1:32, a YouTube clip at 0:09, and a YouTube clip at 0:40."
  },
  "concealment": {
   "id": "concealment-02",
@@ -60,7 +60,7 @@
   "film": "Breaking the Waves",
   "year": "1996",
   "image": "assets/codebook/subjectivity.jpg",
-  "credit": "Frames from Breaking the Waves (1996), composed by the authors."
+  "credit": "Frames from Breaking the Waves (1996), composed by the authors. Frames from a YouTube clip at 0:05."
  },
  "objectivity": {
   "id": "objectivity-09",
@@ -74,14 +74,14 @@
   "film": "Schindler's List",
   "year": "1993",
   "image": "assets/codebook/attraction.jpg",
-  "credit": "Frames from Schindler's List (1993), composed by the authors."
+  "credit": "Frames from Schindler's List (1993), composed by the authors. Frame from a YouTube clip at 1:40."
  },
  "distraction": {
   "id": "distraction-08",
   "film": "Rear Window",
   "year": "1954",
   "image": "assets/codebook/distraction.jpg",
-  "credit": "Frames from Rear Window (1954), composed by the authors."
+  "credit": "Frames from Rear Window (1954), composed by the authors. Frames from a YouTube clip at 1:02."
  },
  "suspension": {
   "id": "suspension-01",
@@ -102,7 +102,7 @@
   "film": "The Shining",
   "year": "1980",
   "image": "assets/codebook/foreshadowing.jpg",
-  "credit": "Frames from The Shining (1980), composed by the authors."
+  "credit": "Frames from The Shining (1980), composed by the authors. Setup frame from a YouTube clip at 2:50."
  },
  "abstraction": {
   "id": "abstraction-05",

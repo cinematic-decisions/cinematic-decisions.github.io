@@ -1921,9 +1921,14 @@
   "location": "Chapter 28, An entire sequence used as a narrative pause",
   "quote": "We momentarily lose sight of Grace Kelly and her errand, so it comes as a shock when then we see the suspected killer coming to his flat. […]",
   "image": "assets/stills/distraction-08.jpg",
-  "credit": "Frames from Rear Window (1954), composed by the authors.",
-  "credit_html": "Frames from Rear Window (1954), composed by the authors.",
-  "clips": [],
+  "credit": "Frames from Rear Window (1954), composed by the authors. Frames from a YouTube clip at 1:02.",
+  "credit_html": "Frames from Rear Window (1954), composed by the authors. Frames from a <a href=\"https://youtu.be/dbaICo8g88s?t=62\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:02.",
+  "clips": [
+   {
+    "video": "dbaICo8g88s",
+    "start": 62
+   }
+  ],
   "plot": "A wheelchair-bound photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder.",
   "tmdb": "movie/567"
  },
@@ -2412,9 +2417,14 @@
   "location": "A Closer Look: Creative Decisions: Picking Out Patterns",
   "quote": "Here, in this scene, look at how there is this rack of knives hanging in the background over the boy’s head. . . . […]",
   "image": "assets/stills/foreshadowing-08.jpg",
-  "credit": "Frames from The Shining (1980), composed by the authors.",
-  "credit_html": "Frames from The Shining (1980), composed by the authors.",
-  "clips": [],
+  "credit": "Frames from The Shining (1980), composed by the authors. Setup frame from a YouTube clip at 2:50.",
+  "credit_html": "Frames from The Shining (1980), composed by the authors. Setup frame from a <a href=\"https://youtu.be/2rKbtlodzCU?t=170\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:50.",
+  "clips": [
+   {
+    "video": "2rKbtlodzCU",
+    "start": 170
+   }
+  ],
   "plot": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
   "tmdb": "movie/694"
  },
@@ -4091,9 +4101,26 @@
   "location": "Answer on the opening coffee shop and the black suits",
   "quote": "I also liked developing my own personal mythology by having the first scene in a coffee shop and the second with Jules and Vincent in black suits, like the gangsters in _Reservoir Dogs._ It’s like wearing armor, when you see […]",
   "image": "assets/stills/gradation-02.jpg",
-  "credit": "Frames from Pulp Fiction (1994), composed by the authors.",
-  "credit_html": "Frames from Pulp Fiction (1994), composed by the authors.",
-  "clips": [],
+  "credit": "Frames from Pulp Fiction (1994), composed by the authors. Frames from a YouTube clip at 1:30, a YouTube clip at 1:32, a YouTube clip at 0:09, and a YouTube clip at 0:40.",
+  "credit_html": "Frames from Pulp Fiction (1994), composed by the authors. Frames from a <a href=\"https://youtu.be/qo5jnBJvGUs?t=90\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:30, a <a href=\"https://youtu.be/LBBni_-tMNs?t=92\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:32, a <a href=\"https://youtu.be/idV4GQRflHM?t=9\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:09, and a <a href=\"https://youtu.be/YDiRZ2xx9xI?t=40\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:40.",
+  "clips": [
+   {
+    "video": "qo5jnBJvGUs",
+    "start": 90
+   },
+   {
+    "video": "LBBni_-tMNs",
+    "start": 92
+   },
+   {
+    "video": "idV4GQRflHM",
+    "start": 9
+   },
+   {
+    "video": "YDiRZ2xx9xI",
+    "start": 40
+   }
+  ],
   "plot": "A burger-loving hit man, his philosophical partner, a drug-addled gangster's moll and a washed-up boxer converge in this sprawling, comedic crime caper. Their adventures unfurl in three stories that ingeniously trip back and forth in time.",
   "tmdb": "movie/680"
  },
@@ -6498,9 +6525,14 @@
   "location": "Mise-en-scène, narrative and the breathing body",
   "quote": "Suddenly, the static framing of the image is affected by Bess’s breathing: it slips slightly out of focus and then recovers composure. […]",
   "image": "assets/stills/subjectivity-01.jpg",
-  "credit": "Frames from Breaking the Waves (1996), composed by the authors.",
-  "credit_html": "Frames from Breaking the Waves (1996), composed by the authors.",
-  "clips": [],
+  "credit": "Frames from Breaking the Waves (1996), composed by the authors. Frames from a YouTube clip at 0:05.",
+  "credit_html": "Frames from Breaking the Waves (1996), composed by the authors. Frames from a <a href=\"https://youtu.be/bfe-HkIz2y8?t=5\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:05.",
+  "clips": [
+   {
+    "video": "bfe-HkIz2y8",
+    "start": 5
+   }
+  ],
   "plot": "In a small, conservative Scottish village, an oilman is paralyzed in an accident. His wife, who prayed for his return, feels guilty; even more, when he urges her to have sex with another.",
   "tmdb": "movie/145"
  },
@@ -6908,9 +6940,14 @@
   "location": "ET 2 AI: Steven Spielberg (Schindler's List discussion)",
   "quote": "Among the crowds being herded through the street, he catches sight of a little girl in the crowd whom he sees in color. […]",
   "image": "assets/stills/attraction-01.jpg",
-  "credit": "Frames from Schindler's List (1993), composed by the authors.",
-  "credit_html": "Frames from Schindler&#x27;s List (1993), composed by the authors.",
-  "clips": [],
+  "credit": "Frames from Schindler's List (1993), composed by the authors. Frame from a YouTube clip at 1:40.",
+  "credit_html": "Frames from Schindler&#x27;s List (1993), composed by the authors. Frame from a <a href=\"https://youtu.be/h0t8hJvgzi0?t=100\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:40.",
+  "clips": [
+   {
+    "video": "h0t8hJvgzi0",
+    "start": 100
+   }
+  ],
   "plot": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives from the Nazis while they worked as slaves in his factory during World War II.",
   "tmdb": "movie/424"
  },
@@ -8537,7 +8574,8 @@
   "effect": "The framing states the theme at once and externalises Ethan's conflict. The return shows he leaves precisely because he respects family values. The carving adds that he leaves a woman behind.",
   "approach": "symbolism",
   "also": [
-   "variation"
+   "variation",
+   "difference"
   ],
   "intent": [
    "thematic",
@@ -8550,13 +8588,20 @@
   "parameter": [
    "Setting ▸ Shape",
    "Setting ▸ Type",
-   "Camera ▸ Position"
+   "Camera ▸ Subject position",
+   "Camera ▸ Depth of field"
   ],
-  "preset": [],
+  "preset": [
+   "Setting ▸ Shape ▸ Rectangular",
+   "Setting ▸ Type ▸ Doorframe, decorative carving",
+   "Camera ▸ Subject position ▸ Framed within the doorway",
+   "Camera ▸ Depth of field ▸ Deep"
+  ],
   "effect_type": [
    "cognitive"
   ],
   "reach": [
+   "frame",
    "film"
   ],
   "entry_point": [
@@ -8569,7 +8614,16 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "Fy2-abqR8B4",
+    "start": 0
+   },
+   {
+    "video": "KvfIsbhIQLA",
+    "start": 0
+   }
+  ],
   "plot": "As a Civil War veteran spends years searching for a young niece captured by Indians, his motivation becomes increasingly questionable.",
   "tmdb": "movie/3114"
  },
