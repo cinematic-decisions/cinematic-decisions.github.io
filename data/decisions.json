@@ -4692,7 +4692,8 @@
   "effect": "This gives the music a believable excuse to start inside the scene. It keeps the rough spontaneity and rising excitement of a real jam.",
   "approach": "adherence",
   "also": [
-   "deviation"
+   "deviation",
+   "gradation"
   ],
   "intent": [
    "aesthetic",
@@ -4707,7 +4708,12 @@
    "Music ▸ Pace",
    "Music ▸ Style"
   ],
-  "preset": [],
+  "preset": [
+   "Music ▸ Style ▸ Spontaneous jam",
+   "Music ▸ Diegesis ▸ Diegetic",
+   "Music ▸ Screen presence ▸ Onscreen",
+   "Music ▸ Pace ▸ Increasing tempo"
+  ],
   "effect_type": [
    "affective"
   ],
@@ -4723,12 +4729,12 @@
   "location": "23 MUSICALS AND PRERECORDING > Fame",
   "quote": "He never really wanted to have people just burst into song. […]",
   "image": "assets/stills/adherence-05.jpg",
-  "credit": "Frame from Fame (1980), from a YouTube clip at 0:20.",
-  "credit_html": "Frame from Fame (1980), from a <a href=\"https://youtu.be/jitYXN2u8a4?t=20\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:20.",
+  "credit": "Frame from Fame (1980), from a YouTube upload. Scene from a YouTube clip.",
+  "credit_html": "Frame from Fame (1980), from a YouTube upload. Scene from a <a href=\"https://youtu.be/8zJzkG4vKG0\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
   "clips": [
    {
-    "video": "jitYXN2u8a4",
-    "start": 20
+    "video": "8zJzkG4vKG0",
+    "start": 0
    }
   ],
   "plot": "A chronicle of the lives of several teenagers who attend a New York high school for students gifted in the performing arts.",
