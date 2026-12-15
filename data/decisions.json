@@ -103,9 +103,14 @@
   "location": "Style and Narration: Restriction and Objectivity",
   "quote": "Most Holly wood directors would have handled this scene in shot/reverse shot, but Welles keeps all the implications of the action before us throughout. […]",
   "image": "assets/stills/objectivity-02.jpg",
-  "credit": "Frame from Citizen Kane (1941), as reproduced in Bordwell et al. (2017), p. 334 (printed p. 315), fig. 8.31.",
-  "credit_html": "Frame from Citizen Kane (1941), as reproduced in Bordwell et al. (2017), p. 334 (printed p. 315), fig. 8.31.",
-  "clips": [],
+  "credit": "Frame from Citizen Kane (1941), as reproduced in Bordwell et al. (2017), p. 334 (printed p. 315), fig. 8.31. Scene from a YouTube clip.",
+  "credit_html": "Frame from Citizen Kane (1941), as reproduced in Bordwell et al. (2017), p. 334 (printed p. 315), fig. 8.31. Scene from a <a href=\"https://youtu.be/HAHaRDlUrLw\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "HAHaRDlUrLw",
+    "start": 0
+   }
+  ],
   "plot": "Newspaper magnate Charles Foster Kane is taken from his mother as a boy and made the ward of a rich industrialist. As a result, every well-meaning, tyrannical or self-destructive move he makes for the rest of his life appears in some way to be a reaction to that deeply wounding event.",
   "tmdb": "movie/15"
  },
@@ -156,9 +161,14 @@
   "location": "Chapter 7, section THE STATIC SHOT",
   "quote": "there is a scene where the camera is static in the apartment, but the actors move from one room to another while the camera observes. […]",
   "image": "assets/stills/objectivity-03.jpg",
-  "credit": "Frame from Manhattan (1979), as reproduced in Frost (2020), p. 271.",
-  "credit_html": "Frame from Manhattan (1979), as reproduced in Frost (2020), p. 271.",
-  "clips": [],
+  "credit": "Frame from Manhattan (1979), as reproduced in Frost (2020), p. 271. Scene from a YouTube clip.",
+  "credit_html": "Frame from Manhattan (1979), as reproduced in Frost (2020), p. 271. Scene from a <a href=\"https://youtu.be/4KKlCFnBnQs\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "4KKlCFnBnQs",
+    "start": 0
+   }
+  ],
   "plot": "Manhattan explores how the life of a middle-aged television writer dating a teenage girl is further complicated when he falls in love with his best friend's mistress.",
   "tmdb": "movie/696"
  },
@@ -242,9 +252,14 @@
   "location": "Unbroken Shots: \"Dade County Stockade\", Figure 21-12",
   "quote": "The scene lasts for over two minutes and there is only one discrete cut. […]",
   "image": "assets/stills/objectivity-05.jpg",
-  "credit": "Frame from Raging Bull (1980), as reproduced in Hurbis-Cherrier (2018), p. 539, fig. 21-12.",
-  "credit_html": "Frame from Raging Bull (1980), as reproduced in Hurbis-Cherrier (2018), p. 539, fig. 21-12.",
-  "clips": [],
+  "credit": "Frame from Raging Bull (1980), as reproduced in Hurbis-Cherrier (2018), p. 539, fig. 21-12. Scene from a YouTube clip.",
+  "credit_html": "Frame from Raging Bull (1980), as reproduced in Hurbis-Cherrier (2018), p. 539, fig. 21-12. Scene from a <a href=\"https://youtu.be/cNqstBuw5ZY\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "cNqstBuw5ZY",
+    "start": 0
+   }
+  ],
   "plot": "The life of boxer Jake LaMotta, whose violence and temper that led him to the top in the ring destroyed his life outside of it.",
   "tmdb": "movie/1578"
  },
@@ -490,7 +505,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "j9lZRDAoecs",
+    "start": 0
+   }
+  ],
   "plot": "A wheelchair-bound photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder.",
   "tmdb": "movie/567"
  },
@@ -699,7 +719,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "q93WpvFJPyg",
+    "start": 0
+   }
+  ],
   "plot": "When the seaside community of Amity finds itself under attack by a dangerous great white shark, the town's chief of police, a young marine biologist, and a grizzled shark hunter embark on a desperate quest to kill the beast before it strikes again.",
   "tmdb": "movie/578"
  },
@@ -842,9 +867,14 @@
   "location": "Lady Windermere’s Fan, study scene",
   "quote": "Again she turns back and goes out left (fig. 9.43), toward the offscreen chair. […]",
   "image": "assets/stills/alternation-07.jpg",
-  "credit": "Frames from Lady Windermere's Fan (1925), as reproduced in Bordwell (1985), p. 183, figs. 9.43 and 9.44.",
-  "credit_html": "Frames from Lady Windermere&#x27;s Fan (1925), as reproduced in Bordwell (1985), p. 183, figs. 9.43 and 9.44.",
-  "clips": [],
+  "credit": "Frames from Lady Windermere's Fan (1925), as reproduced in Bordwell (1985), p. 183, figs. 9.43 and 9.44. Scene from a YouTube clip.",
+  "credit_html": "Frames from Lady Windermere&#x27;s Fan (1925), as reproduced in Bordwell (1985), p. 183, figs. 9.43 and 9.44. Scene from a <a href=\"https://youtu.be/azSnuMcKjMI\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "azSnuMcKjMI",
+    "start": 0
+   }
+  ],
   "plot": "A society woman believes her husband is having an affair, a misconception which may have dire personal consequences for all involved.",
   "tmdb": "movie/121379"
  },
@@ -1101,7 +1131,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "Sv4EbvPufEc",
+    "start": 0
+   }
+  ],
   "plot": "A border-town bombing draws Mexican investigator Miguel Vargas into a corruption-ridden police investigation led by crooked captain Hank Quinlan, setting off a deadly struggle over power, justice, and truth.",
   "tmdb": "movie/1480"
  },
@@ -1144,9 +1179,14 @@
   "location": "CREATIVE DECISIONS: Mobile Framing and Film Form in Grand Illusion and Wavelength",
   "quote": "In one scene, a prisoner is digging in an escape tunnel and tugs a string signaling that he needs to be pulled out (5.170). […]",
   "image": "assets/stills/privilege-03.jpg",
-  "credit": "Frame from Grand Illusion (1937), as reproduced in Bordwell et al. (2017), p. 223, fig. 5.171.",
-  "credit_html": "Frame from Grand Illusion (1937), as reproduced in Bordwell et al. (2017), p. 223, fig. 5.171.",
-  "clips": [],
+  "credit": "Frame from Grand Illusion (1937), as reproduced in Bordwell et al. (2017), p. 223, fig. 5.171. Scene from a YouTube clip.",
+  "credit_html": "Frame from Grand Illusion (1937), as reproduced in Bordwell et al. (2017), p. 223, fig. 5.171. Scene from a <a href=\"https://youtu.be/5v0METB56ds\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "5v0METB56ds",
+    "start": 0
+   }
+  ],
   "plot": "A group of French soldiers, including the patrician Captain de Boeldieu and the working-class Lieutenant Maréchal, grapple with their own class differences after being captured and held in a World War I German prison camp. When the men are transferred to a high-security fortress, they must concoct a plan to escape beneath the watchful eye of aristocratic German officer von Rauffenstein, who has formed an unexpected bond with de Boeldieu.",
   "tmdb": "movie/777"
  },
@@ -1191,9 +1231,14 @@
   "location": "Chapter 8, Point of View: Subjective or Open? (Figure 8-1)",
   "quote": "While this activity remains ambiguous, the large photograph of Chris that is on display confirms to us that Chris is in grave danger. […]",
   "image": "assets/stills/privilege-04.jpg",
-  "credit": "Frame from Get Out (2017), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 137, fig. 8-1.",
-  "credit_html": "Frame from Get Out (2017), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 137, fig. 8-1.",
-  "clips": [],
+  "credit": "Frame from Get Out (2017), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 137, fig. 8-1. Scene from a YouTube clip.",
+  "credit_html": "Frame from Get Out (2017), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 137, fig. 8-1. Scene from a <a href=\"https://youtu.be/IAkYcEYNaf0\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "IAkYcEYNaf0",
+    "start": 0
+   }
+  ],
   "plot": "Chris and his girlfriend Rose go upstate to visit her parents for the weekend. At first, Chris reads the family's overly accommodating behavior as nervous attempts to deal with their daughter's interracial relationship, but as the weekend progresses, a series of increasingly disturbing discoveries lead him to a truth that he never could have imagined.",
   "tmdb": "movie/419430"
  },
@@ -1244,7 +1289,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "DKCGcHQSvHw",
+    "start": 37
+   }
+  ],
   "plot": "A wheelchair-bound photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder.",
   "tmdb": "movie/567"
  },
@@ -1296,9 +1346,14 @@
   "location": "inverted shot / why it works",
   "quote": "the camera rolls into an inverted shot that places a scepter with a supernatural gem that can control minds in the foreground; the clear implication at this point of the shot is that the Avengers' unusually contentious demeanor is being […]",
   "image": "assets/stills/privilege-06.jpg",
-  "credit": "Frame from The Avengers (2012), as reproduced in Mercado (2022), p. 151.",
-  "credit_html": "Frame from The Avengers (2012), as reproduced in Mercado (2022), p. 151.",
-  "clips": [],
+  "credit": "Frame from The Avengers (2012), as reproduced in Mercado (2022), p. 151. Scene from a YouTube clip.",
+  "credit_html": "Frame from The Avengers (2012), as reproduced in Mercado (2022), p. 151. Scene from a <a href=\"https://youtu.be/hThy6_fuLvI\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "hThy6_fuLvI",
+    "start": 0
+   }
+  ],
   "plot": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
   "tmdb": "movie/24428"
  },
@@ -1446,9 +1501,14 @@
   "location": "Chapter 10 The Camera Lens, Selective Focus",
   "quote": "the precise placement of focus on the deputy, who is simply making a phone call, effectively keeps Anton a mystery—though we can see enough of him to know he's maneuvering his handcuffs from behind his back to his front and […]",
   "image": "assets/stills/privilege-09.jpg",
-  "credit": "Frame from No Country for Old Men (2007), as reproduced in Hurbis-Cherrier (2018), p. 270, fig. 10-14.",
-  "credit_html": "Frame from No Country for Old Men (2007), as reproduced in Hurbis-Cherrier (2018), p. 270, fig. 10-14.",
-  "clips": [],
+  "credit": "Frame from No Country for Old Men (2007), as reproduced in Hurbis-Cherrier (2018), p. 270, fig. 10-14. Scene from a YouTube clip.",
+  "credit_html": "Frame from No Country for Old Men (2007), as reproduced in Hurbis-Cherrier (2018), p. 270, fig. 10-14. Scene from a <a href=\"https://youtu.be/Z_9KNP9I6YA\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "Z_9KNP9I6YA",
+    "start": 0
+   }
+  ],
   "plot": "Llewelyn Moss stumbles upon dead bodies, $2 million and a hoard of heroin in a Texas desert, but methodical killer Anton Chigurh comes looking for it, with local sheriff Ed Tom Bell hot on his trail. The roles of prey and predator blur as the violent pursuit of money and justice collide.",
   "tmdb": "movie/6977"
  },
@@ -1499,9 +1559,14 @@
   "location": "Chapter 3, THE AESTHETICS OF DEPTH OF FIELD",
   "quote": "Charles is playing outside in the snow completely unaware of his fate. […]",
   "image": "assets/stills/privilege-10.jpg",
-  "credit": "Frame from Citizen Kane (1941), as reproduced in Frost (2020), p. 109, fig. 18.",
-  "credit_html": "Frame from Citizen Kane (1941), as reproduced in Frost (2020), p. 109, fig. 18.",
-  "clips": [],
+  "credit": "Frame from Citizen Kane (1941), as reproduced in Frost (2020), p. 109, fig. 18. Scene from a YouTube clip.",
+  "credit_html": "Frame from Citizen Kane (1941), as reproduced in Frost (2020), p. 109, fig. 18. Scene from a <a href=\"https://youtu.be/HAHaRDlUrLw\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "HAHaRDlUrLw",
+    "start": 0
+   }
+  ],
   "plot": "Newspaper magnate Charles Foster Kane is taken from his mother as a boy and made the ward of a rich industrialist. As a result, every well-meaning, tyrannical or self-destructive move he makes for the rest of his life appears in some way to be a reaction to that deeply wounding event.",
   "tmdb": "movie/15"
  },
@@ -1550,7 +1615,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "mItLcynaAn8",
+    "start": 0
+   }
+  ],
   "plot": "In the smog-choked dystopian Los Angeles of 2019, blade runner Rick Deckard is called out of retirement to terminate a quartet of replicants who have escaped to Earth seeking their creator for a way to extend their short life spans.",
   "tmdb": "movie/78"
  },
@@ -1774,9 +1844,14 @@
   "location": "Creative Decisions: Editing Dialogue: To Overlap or Not to Overlap?",
   "quote": "Here the political officer’s chatter provides an auditory continuity that distracts from the shot changes. […]",
   "image": "assets/stills/distraction-05.jpg",
-  "credit": "Frame from The Hunt for Red October (1990), as reproduced in Bordwell et al. (2017), p. 293, fig. 7.22.",
-  "credit_html": "Frame from The Hunt for Red October (1990), as reproduced in Bordwell et al. (2017), p. 293, fig. 7.22.",
-  "clips": [],
+  "credit": "Frame from The Hunt for Red October (1990), as reproduced in Bordwell et al. (2017), p. 293, fig. 7.22. Scene from a YouTube clip.",
+  "credit_html": "Frame from The Hunt for Red October (1990), as reproduced in Bordwell et al. (2017), p. 293, fig. 7.22. Scene from a <a href=\"https://youtu.be/DVvOsQpGd3k\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "DVvOsQpGd3k",
+    "start": 0
+   }
+  ],
   "plot": "A new technologically-superior Soviet nuclear sub, the Red October, is heading for the U.S. coast under the command of Captain Marko Ramius. The American government thinks Ramius is planning to attack. Lone CIA analyst Jack Ryan has a different idea: he thinks Ramius is planning to defect, but he has only a few hours to find him and prove it - because the entire Russian naval and air commands are trying to find Ramius, too. The hunt is on!",
   "tmdb": "movie/1669"
  },
@@ -1976,7 +2051,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "htXi5ty4_Yg",
+    "start": 0
+   }
+  ],
   "plot": "In 2027, in a chaotic world in which humans can no longer procreate, a former activist agrees to help transport a miraculously pregnant woman to a sanctuary at sea, where her child's birth may help scientists save the future of humankind.",
   "tmdb": "movie/9693"
  },
@@ -2174,7 +2254,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "7bjA-4no1ZY",
+    "start": 0
+   }
+  ],
   "plot": "A charming psychopath tries to coerce a tennis star into his theory that two strangers can commit the perfect crime by exchanging murders—each killing the other’s most-hated person.",
   "tmdb": "movie/845"
  },
@@ -2321,9 +2406,14 @@
   "location": "'Musical Motifs in Breakfast at Tiffany's'",
   "quote": "The guitar and harmonica sounds seem an odd choice to accompany shots of New York City. […]",
   "image": "assets/stills/foreshadowing-06.jpg",
-  "credit": "Frame from Breakfast at Tiffany's (1961), as reproduced in Bordwell et al. (2017), p. 298, fig. 7.29.",
-  "credit_html": "Frame from Breakfast at Tiffany&#x27;s (1961), as reproduced in Bordwell et al. (2017), p. 298, fig. 7.29.",
-  "clips": [],
+  "credit": "Frame from Breakfast at Tiffany's (1961), as reproduced in Bordwell et al. (2017), p. 298, fig. 7.29. Scene from a YouTube clip.",
+  "credit_html": "Frame from Breakfast at Tiffany&#x27;s (1961), as reproduced in Bordwell et al. (2017), p. 298, fig. 7.29. Scene from a <a href=\"https://youtu.be/JuimqB3ofEI\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "JuimqB3ofEI",
+    "start": 0
+   }
+  ],
   "plot": "Holly Golightly is an eccentric New York City playgirl determined to marry a Brazilian millionaire. But when young writer Paul Varjak moves into her apartment building, her past threatens to get in their way.",
   "tmdb": "movie/164"
  },
@@ -2631,9 +2721,18 @@
   "location": "image systems",
   "quote": "Afterwards, he regains consciousness on a snowy mountain, shown in a virtually identical composition as before (z). […]",
   "image": "assets/stills/repetition-02.jpg",
-  "credit": "Frames from Oldboy (2003), as reproduced in Mercado (2022), p. 31 (printed p. 16), figs. y and z.",
-  "credit_html": "Frames from Oldboy (2003), as reproduced in Mercado (2022), p. 31 (printed p. 16), figs. y and z.",
-  "clips": [],
+  "credit": "Frames from Oldboy (2003), as reproduced in Mercado (2022), p. 31 (printed p. 16), figs. y and z. Scene from a YouTube clip. Scene from a YouTube clip.",
+  "credit_html": "Frames from Oldboy (2003), as reproduced in Mercado (2022), p. 31 (printed p. 16), figs. y and z. Scene from a <a href=\"https://youtu.be/B2FauID9TxA\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>. Scene from a <a href=\"https://youtu.be/UI9ZEA2Gkpw\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "B2FauID9TxA",
+    "start": 0
+   },
+   {
+    "video": "UI9ZEA2Gkpw",
+    "start": 0
+   }
+  ],
   "plot": "With no clue how he came to be imprisoned, drugged and tortured for 15 years, a desperate man seeks revenge on his captors.",
   "tmdb": "movie/670"
  },
@@ -2919,9 +3018,14 @@
   "location": "Chapter 6, This is It case study: PROPS",
   "quote": "The first time Jules uses the controller to play a video game (with intense concentration and distraction) is when he's on the phone with his mother, \"Hey Mom, did you send the rent?\" It's a great detail that shows him […]",
   "image": "assets/stills/repetition-08.jpg",
-  "credit": "Frame from This is It, as reproduced in Hurbis-Cherrier (2018), p. 175.",
-  "credit_html": "Frame from This is It, as reproduced in Hurbis-Cherrier (2018), p. 175.",
-  "clips": [],
+  "credit": "Frame from This is It, as reproduced in Hurbis-Cherrier (2018), p. 175. Scene from a YouTube clip at 0:47.",
+  "credit_html": "Frame from This is It, as reproduced in Hurbis-Cherrier (2018), p. 175. Scene from a <a href=\"https://youtu.be/0P5tA98a6tc?t=47\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:47.",
+  "clips": [
+   {
+    "video": "0P5tA98a6tc",
+    "start": 47
+   }
+  ],
   "plot": "A compilation of interviews, rehearsals and backstage footage of Michael Jackson as he prepared for his series of sold-out shows in London.",
   "tmdb": "movie/13576"
  },
@@ -3452,9 +3556,14 @@
   "location": "close-up > breaking the rules",
   "quote": "The director is clearly exploiting and subverting what a close-up is supposed to do, by purposely concealing facial features that would let audiences read this subject’s behavioral and emotional cues. […]",
   "image": "assets/stills/concealment-08.jpg",
-  "credit": "Frame from Pulp Fiction (1994), as reproduced in Mercado (2022), p. 68.",
-  "credit_html": "Frame from Pulp Fiction (1994), as reproduced in Mercado (2022), p. 68.",
-  "clips": [],
+  "credit": "Frame from Pulp Fiction (1994), as reproduced in Mercado (2022), p. 68. Scene from a YouTube clip.",
+  "credit_html": "Frame from Pulp Fiction (1994), as reproduced in Mercado (2022), p. 68. Scene from a <a href=\"https://youtu.be/hAGNQjpqQDc\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "hAGNQjpqQDc",
+    "start": 0
+   }
+  ],
   "plot": "A burger-loving hit man, his philosophical partner, a drug-addled gangster's moll and a washed-up boxer converge in this sprawling, comedic crime caper. Their adventures unfurl in three stories that ingeniously trip back and forth in time.",
   "tmdb": "movie/680"
  },
@@ -3499,9 +3608,14 @@
   "location": "Sound Design Saves the Picture, Figure 21-4",
   "quote": "Kiarostami created a staticky sound effect as if there was a bad microphone connection, which allowed him to simply cut the sound intermittently whenever he chose. […]",
   "image": "assets/stills/concealment-09.jpg",
-  "credit": "Frame from Close Up (1990), as reproduced in Hurbis-Cherrier (2018), p. 532, fig. 21-4.",
-  "credit_html": "Frame from Close Up (1990), as reproduced in Hurbis-Cherrier (2018), p. 532, fig. 21-4.",
-  "clips": [],
+  "credit": "Frame from Close Up (1990), as reproduced in Hurbis-Cherrier (2018), p. 532, fig. 21-4. Scene from a YouTube clip.",
+  "credit_html": "Frame from Close Up (1990), as reproduced in Hurbis-Cherrier (2018), p. 532, fig. 21-4. Scene from a <a href=\"https://youtu.be/BszH4EX4iP4\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "BszH4EX4iP4",
+    "start": 0
+   }
+  ],
   "plot": "This fiction-documentary hybrid uses a sensational real-life event—the arrest of a young man on charges that he fraudulently impersonated the well-known filmmaker Mohsen Makhmalbaf—as the basis for a stunning, multilayered investigation into movies, identity, artistic creation, and existence, in which the real people from the case play themselves.",
   "tmdb": "movie/30017"
  },
@@ -3712,9 +3826,14 @@
   "location": "Chapter 22, Sound Design Games II: The Artist",
   "quote": "It begins with the TAPPING of the dance and then, at the end, we hear the couple's HEAVY BREATHING, and finally we hear the director call \"CUT\" and the producer exclaim, \"PERFECT!\" ( Figure 22-5 bottom ). […]",
   "image": "assets/stills/release-03.jpg",
-  "credit": "Frame from The Artist (2011), as reproduced in Hurbis-Cherrier (2018), p. 561, fig. 22-5 (lower panel).",
-  "credit_html": "Frame from The Artist (2011), as reproduced in Hurbis-Cherrier (2018), p. 561, fig. 22-5 (lower panel).",
-  "clips": [],
+  "credit": "Frame from The Artist (2011), as reproduced in Hurbis-Cherrier (2018), p. 561, fig. 22-5 (lower panel). Scene from a YouTube clip.",
+  "credit_html": "Frame from The Artist (2011), as reproduced in Hurbis-Cherrier (2018), p. 561, fig. 22-5 (lower panel). Scene from a <a href=\"https://youtu.be/EC20KdIDiEY\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "EC20KdIDiEY",
+    "start": 0
+   }
+  ],
   "plot": "Hollywood, 1927: As silent movie star George Valentin wonders if the arrival of talking pictures will cause him to fade into oblivion, he sparks with Peppy Miller, a young dancer set for a big break.",
   "tmdb": "movie/74643"
  },
@@ -3879,9 +3998,14 @@
   "location": "Chapter 3, Bazin section (Figs. 3.25-3.29)",
   "quote": "As Regina sits unmoving, facing the audience, Horace can be glimpsed collapsing on the steps in the background; he is in darkness, and his figure is out of focus (Fig. 3.27). […]",
   "image": "assets/stills/release-06.jpg",
-  "credit": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 77, fig. 3.27.",
-  "credit_html": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 77, fig. 3.27.",
-  "clips": [],
+  "credit": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 77, fig. 3.27. Scene from a YouTube clip.",
+  "credit_html": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 77, fig. 3.27. Scene from a <a href=\"https://youtu.be/b7aEQCIGxrA\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "b7aEQCIGxrA",
+    "start": 0
+   }
+  ],
   "plot": "In 1900, a clan attempts to strike a deal with a Chicago industrialist to get him to build cotton mills in their Deep South town.",
   "tmdb": "movie/43802"
  },
@@ -4086,9 +4210,14 @@
   "location": "Paragraphs on the farm escape (night rewritten as dawn)",
   "quote": "The result is a sequence that starts in the dark farm, which is lit with fluorescents and sodium-vapor lights, and ends, after a series of dawnlike transitions, with a daytime shot. […]",
   "image": "assets/stills/gradation-01.jpg",
-  "credit": "Frame from Children of Men (2006), as reproduced in Benjamin B (2006), p. 18.",
-  "credit_html": "Frame from Children of Men (2006), as reproduced in Benjamin B (2006), p. 18.",
-  "clips": [],
+  "credit": "Frame from Children of Men (2006), as reproduced in Benjamin B (2006), p. 18. Scene from a YouTube clip.",
+  "credit_html": "Frame from Children of Men (2006), as reproduced in Benjamin B (2006), p. 18. Scene from a <a href=\"https://youtu.be/CLSEol4xBYw\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "CLSEol4xBYw",
+    "start": 0
+   }
+  ],
   "plot": "In 2027, in a chaotic world in which humans can no longer procreate, a former activist agrees to help transport a miraculously pregnant woman to a sanctuary at sea, where her child's birth may help scientists save the future of humankind.",
   "tmdb": "movie/9693"
  },
@@ -4245,9 +4374,14 @@
   "location": "Story and a Stylized Design (Ch. 22)",
   "quote": "the automatic prison bars close behind her with a decisive, resounding, and exaggerated clang, giving her and us the feeling that she is well and good locked in with a madman who eats people’s faces. […]",
   "image": "assets/stills/gradation-04.jpg",
-  "credit": "Frame from The Silence of the Lambs (1991), as reproduced in Hurbis-Cherrier (2018), p. 577, fig. 22-28 (lower panel).",
-  "credit_html": "Frame from The Silence of the Lambs (1991), as reproduced in Hurbis-Cherrier (2018), p. 577, fig. 22-28 (lower panel).",
-  "clips": [],
+  "credit": "Frame from The Silence of the Lambs (1991), as reproduced in Hurbis-Cherrier (2018), p. 577, fig. 22-28 (lower panel). Scene from a YouTube clip.",
+  "credit_html": "Frame from The Silence of the Lambs (1991), as reproduced in Hurbis-Cherrier (2018), p. 577, fig. 22-28 (lower panel). Scene from a <a href=\"https://youtu.be/SoZ1e5kjjcs\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "SoZ1e5kjjcs",
+    "start": 0
+   }
+  ],
   "plot": "Clarice Starling is a top student at the FBI's training academy.  Jack Crawford wants Clarice to interview Dr. Hannibal Lecter, a brilliant psychiatrist who is also a violent psychopath, serving life behind bars for various acts of murder and cannibalism.  Crawford believes that Lecter may have insight into a case and that Starling, as an attractive young woman, may be just the bait to draw him out.",
   "tmdb": "movie/274"
  },
@@ -4355,7 +4489,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "22Vz00YYGeQ",
+    "start": 0
+   }
+  ],
   "plot": "Chris and his girlfriend Rose go upstate to visit her parents for the weekend. At first, Chris reads the family's overly accommodating behavior as nervous attempts to deal with their daughter's interracial relationship, but as the weekend progresses, a series of increasingly disturbing discoveries lead him to a truth that he never could have imagined.",
   "tmdb": "movie/419430"
  },
@@ -4670,7 +4809,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "kGy6ZRAFW_Y",
+    "start": 0
+   }
+  ],
   "plot": "In the smog-choked dystopian Los Angeles of 2019, blade runner Rick Deckard is called out of retirement to terminate a quartet of replicants who have escaped to Earth seeking their creator for a way to extend their short life spans.",
   "tmdb": "movie/78"
  },
@@ -4948,9 +5092,14 @@
   "location": "SIZES > close-up",
   "quote": "These visual cues, along with the strategic use of a close-up for this particular moment, unmistakably signal to the audience they're watching a key event, even though they are not yet aware of its actual significance. […]",
   "image": "assets/stills/adherence-07.jpg",
-  "credit": "Frame from WALL·E (2008), as reproduced in Mercado (2022), p. 63 (printed p. 48).",
-  "credit_html": "Frame from WALL·E (2008), as reproduced in Mercado (2022), p. 63 (printed p. 48).",
-  "clips": [],
+  "credit": "Frame from WALL·E (2008), as reproduced in Mercado (2022), p. 63 (printed p. 48). Scene from a YouTube clip.",
+  "credit_html": "Frame from WALL·E (2008), as reproduced in Mercado (2022), p. 63 (printed p. 48). Scene from a <a href=\"https://youtu.be/L3wi0o7HMC4\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "L3wi0o7HMC4",
+    "start": 0
+   }
+  ],
   "plot": "After hundreds of lonely years of doing what he was built for, the curious and lovable robot WALL·E discovers a new purpose in life when he meets a sleek robot named EVE.",
   "tmdb": "movie/10681"
  },
@@ -5575,9 +5724,14 @@
   "location": "FLARES / attachment",
   "quote": "The flare in this shot serves the dual purpose of signaling that the story has come full circle by visually recalling the opening of the film (a point reinforced by the nearly identical location and the repetition of the musical […]",
   "image": "assets/stills/variation-01.jpg",
-  "credit": "Frames from Far from the Madding Crowd (2015), composed by the authors.",
-  "credit_html": "Frames from Far from the Madding Crowd (2015), composed by the authors.",
-  "clips": [],
+  "credit": "Frames from Far from the Madding Crowd (2015), composed by the authors. Scene from a YouTube clip.",
+  "credit_html": "Frames from Far from the Madding Crowd (2015), composed by the authors. Scene from a <a href=\"https://youtu.be/vp5paVxoNbw\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "vp5paVxoNbw",
+    "start": 0
+   }
+  ],
   "plot": "In Victorian England, the independent and headstrong Bathsheba Everdene attracts three very different suitors: Gabriel Oak, a hardworking young sheep farmer; Frank Troy, a handsome and reckless Sergeant; and William Boldwood, a prosperous and mature bachelor.",
   "tmdb": "movie/250734"
  },
@@ -5714,7 +5868,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "8onGXRDlhh0",
+    "start": 0
+   }
+  ],
   "plot": "Immediately after their miscarriage, the US diplomat Robert Thorn adopts the newborn Damien without the knowledge of his wife. Yet what he doesn’t know is that their new son is the son of the devil.",
   "tmdb": "movie/794"
  },
@@ -5993,9 +6152,14 @@
   "location": "lenses & image systems",
   "quote": "The last shot of the film shows a completely different woman; she is indoors, lit in a way that flattens her features, which are further distorted by the use of a long telephoto lens that compresses perspective to such degree […]",
   "image": "assets/stills/variation-09.jpg",
-  "credit": "Frames from Elizabeth (1998), as reproduced in Mercado (2019), p. 25, figs. (a) and (b).",
-  "credit_html": "Frames from Elizabeth (1998), as reproduced in Mercado (2019), p. 25, figs. (a) and (b).",
-  "clips": [],
+  "credit": "Frames from Elizabeth (1998), as reproduced in Mercado (2019), p. 25, figs. (a) and (b). Scene from a YouTube clip.",
+  "credit_html": "Frames from Elizabeth (1998), as reproduced in Mercado (2019), p. 25, figs. (a) and (b). Scene from a <a href=\"https://youtu.be/9mnLbhHR6-g\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "9mnLbhHR6-g",
+    "start": 0
+   }
+  ],
   "plot": "The story of the ascension to the throne and the early reign of Queen Elizabeth the First, the endless attempts by her council to marry her off, the Catholic hatred of her and her romance with Lord Robert Dudley.",
   "tmdb": "movie/4518"
  },
@@ -6046,7 +6210,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "oqquLzHmH5k",
+    "start": 0
+   }
+  ],
   "plot": "Newspaper magnate Charles Foster Kane is taken from his mother as a boy and made the ward of a rich industrialist. As a result, every well-meaning, tyrannical or self-destructive move he makes for the rest of his life appears in some way to be a reaction to that deeply wounding event.",
   "tmdb": "movie/15"
  },
@@ -6096,7 +6265,16 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "reJAzTE980s",
+    "start": 0
+   },
+   {
+    "video": "WuHkE1eU2AY",
+    "start": 0
+   }
+  ],
   "plot": "A deadpan young man obsessed with death meets an eccentric septuagenarian who teaches him to live life to the fullest.",
   "tmdb": "movie/343"
  },
@@ -6253,9 +6431,14 @@
   "location": "Space / awkwardness",
   "quote": "the composition of the high-angle shot is designed to minimize depth, and establish both characters as essentially the same size, while the over-the-shoulder shots exaggerate the distance between them, and, by placing one character close to the camera and the […]",
   "image": "assets/stills/difference-05.jpg",
-  "credit": "Frames from Me and Earl and the Dying Girl (2015), composed by the authors.",
-  "credit_html": "Frames from Me and Earl and the Dying Girl (2015), composed by the authors.",
-  "clips": [],
+  "credit": "Frames from Me and Earl and the Dying Girl (2015), composed by the authors. Scene from a YouTube clip.",
+  "credit_html": "Frames from Me and Earl and the Dying Girl (2015), composed by the authors. Scene from a <a href=\"https://youtu.be/ikTeRazhEFg\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "ikTeRazhEFg",
+    "start": 0
+   }
+  ],
   "plot": "Greg is coasting through senior year of high school as anonymously as possible, avoiding social interactions like the plague while secretly making spirited, bizarre films with Earl, his only friend. But both his anonymity and friendship threaten to unravel when his mother forces him to befriend a classmate with leukemia.",
   "tmdb": "movie/308369"
  },
@@ -6301,7 +6484,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "nAcNner6AzY",
+    "start": 0
+   }
+  ],
   "plot": "Clarice Starling is a top student at the FBI's training academy.  Jack Crawford wants Clarice to interview Dr. Hannibal Lecter, a brilliant psychiatrist who is also a violent psychopath, serving life behind bars for various acts of murder and cannibalism.  Crawford believes that Lecter may have insight into a case and that Starling, as an attractive young woman, may be just the bait to draw him out.",
   "tmdb": "movie/274"
  },
@@ -6461,7 +6649,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "5Weaop_aiTg",
+    "start": 0
+   }
+  ],
   "plot": "In the continuing saga of the Corleone crime family, a young Vito Corleone grows up in Sicily and in 1910s New York. In the 1950s, Michael Corleone attempts to expand the family business into Las Vegas, Hollywood and Cuba.",
   "tmdb": "movie/240"
  },
@@ -7027,7 +7220,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "VbzGnPiCM8I",
+    "start": 208
+   }
+  ],
   "plot": "Ruthless silver miner, turned oil prospector, Daniel Plainview, moves to oil-rich California. Using his son to project a trustworthy, family-man image, Plainview cons local landowners into selling him their valuable properties for a pittance. However, local preacher Eli Sunday suspects Plainview's motives and intentions, starting a slow-burning feud that threatens both their lives.",
   "tmdb": "movie/7345"
  },
@@ -7076,7 +7274,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "3b0QFSZfkkg",
+    "start": 0
+   }
+  ],
   "plot": "A disillusioned college graduate finds himself torn between his older lover and her daughter.",
   "tmdb": "movie/37247"
  },
@@ -7323,7 +7526,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "8sSxkjeB300",
+    "start": 0
+   }
+  ],
   "plot": "James Bond is sent to investigate the connection between a North Korean terrorist and a diamond mogul, who is funding the development of an international space weapon.",
   "tmdb": "movie/36669"
  },
@@ -7473,9 +7681,14 @@
   "location": "Space / peril",
   "quote": "the extra long focal length (a 600mm telephoto lens) used for this shot not only produced a convincing illusion of closeness between them, but also added tension and suspense by making it look as if the boys were hardly advancing […]",
   "image": "assets/stills/suspension-01.jpg",
-  "credit": "Frames from Stand by Me (1986), composed by the authors.",
-  "credit_html": "Frames from Stand by Me (1986), composed by the authors.",
-  "clips": [],
+  "credit": "Frames from Stand by Me (1986), composed by the authors. Scene from a YouTube clip.",
+  "credit_html": "Frames from Stand by Me (1986), composed by the authors. Scene from a <a href=\"https://youtu.be/gozRrRCtj6E\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "gozRrRCtj6E",
+    "start": 0
+   }
+  ],
   "plot": "After learning that a boy their age has been accidentally killed near their rural homes, four boys decide to go see the body. Gordie, Vern, Chris, and Teddy encounter a mean junk man and a marsh full of leeches, but they also learn more about one another and their very different home lives. Just a lark at first, the boys' adventure evolves into a defining event in their lives.",
   "tmdb": "movie/235"
  },
@@ -7523,9 +7736,14 @@
   "location": "Paragraph on sodium-vapor light (Julian confronts Faron)",
   "quote": "The cinematographer adds that the violence of this lighting was heightened by a camera shutter setting that was slightly out of sync, creating a subtle, slow flicker. […]",
   "image": "assets/stills/suspension-02.jpg",
-  "credit": "Frame from Children of Men (2006), as reproduced in Benjamin B (2006), p. 12.",
-  "credit_html": "Frame from Children of Men (2006), as reproduced in Benjamin B (2006), p. 12.",
-  "clips": [],
+  "credit": "Frame from Children of Men (2006), as reproduced in Benjamin B (2006), p. 12. Scene from a YouTube clip at 1:24.",
+  "credit_html": "Frame from Children of Men (2006), as reproduced in Benjamin B (2006), p. 12. Scene from a <a href=\"https://youtu.be/dX4jpIZva-A?t=84\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:24.",
+  "clips": [
+   {
+    "video": "dX4jpIZva-A",
+    "start": 84
+   }
+  ],
   "plot": "In 2027, in a chaotic world in which humans can no longer procreate, a former activist agrees to help transport a miraculously pregnant woman to a sanctuary at sea, where her child's birth may help scientists save the future of humankind.",
   "tmdb": "movie/9693"
  },
@@ -7715,9 +7933,14 @@
   "location": "Chapter 3, Bazin section (Figs. 3.25-3.29)",
   "quote": "As Regina sits unmoving, facing the audience, Horace can be glimpsed collapsing on the steps in the background; he is in darkness, and his figure is out of focus (Fig. 3.27). […]",
   "image": "assets/stills/suspension-06.jpg",
-  "credit": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 77, fig. 3.27.",
-  "credit_html": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 77, fig. 3.27.",
-  "clips": [],
+  "credit": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 77, fig. 3.27. Scene from a YouTube clip.",
+  "credit_html": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 77, fig. 3.27. Scene from a <a href=\"https://youtu.be/b7aEQCIGxrA\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "b7aEQCIGxrA",
+    "start": 0
+   }
+  ],
   "plot": "In 1900, a clan attempts to strike a deal with a Chicago industrialist to get him to build cotton mills in their Deep South town.",
   "tmdb": "movie/43802"
  },
@@ -7817,7 +8040,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "3b0QFSZfkkg",
+    "start": 0
+   }
+  ],
   "plot": "A disillusioned college graduate finds himself torn between his older lover and her daughter.",
   "tmdb": "movie/37247"
  },
@@ -8224,9 +8452,14 @@
   "location": "Movement / desperation",
   "quote": "The stylized framing of this shot also functions to briefly illustrate the inner conflict Barry is experiencing at this moment, as he struggles to overcome the crippling insecurities (symbolically represented by the \"exit\" signs) that stand in his way to […]",
   "image": "assets/stills/symbolism-01.jpg",
-  "credit": "Frame from Punch-Drunk Love (2002), as reproduced in Mercado (2019), p. 103.",
-  "credit_html": "Frame from Punch-Drunk Love (2002), as reproduced in Mercado (2019), p. 103.",
-  "clips": [],
+  "credit": "Frame from Punch-Drunk Love (2002), as reproduced in Mercado (2019), p. 103. Scene from a YouTube clip.",
+  "credit_html": "Frame from Punch-Drunk Love (2002), as reproduced in Mercado (2019), p. 103. Scene from a <a href=\"https://youtu.be/GRwC6fwWUhY\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "GRwC6fwWUhY",
+    "start": 0
+   }
+  ],
   "plot": "A socially awkward and volatile small business owner meets the love of his life after being threatened by a gang of scammers.",
   "tmdb": "movie/8051"
  },
@@ -8327,9 +8560,14 @@
   "location": "Ch. 1 Psychocinematics: Issues and Directions, opening",
   "quote": "When he steps onto a moving walkway, the camera begins to track alongside at the same pace, which keeps Benjamin's position fixed and isolated to the far right of an otherwise empty screen (Figure 1.1). […]",
   "image": "assets/stills/symbolism-03.jpg",
-  "credit": "Frame from The Graduate (1967), as reproduced in Shimamura (2013), p. 18, fig. 1.1.",
-  "credit_html": "Frame from The Graduate (1967), as reproduced in Shimamura (2013), p. 18, fig. 1.1.",
-  "clips": [],
+  "credit": "Frame from The Graduate (1967), as reproduced in Shimamura (2013), p. 18, fig. 1.1. Scene from a YouTube clip.",
+  "credit_html": "Frame from The Graduate (1967), as reproduced in Shimamura (2013), p. 18, fig. 1.1. Scene from a <a href=\"https://youtu.be/kqQgL4Oz6iM\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "kqQgL4Oz6iM",
+    "start": 0
+   }
+  ],
   "plot": "A disillusioned college graduate finds himself torn between his older lover and her daughter.",
   "tmdb": "movie/37247"
  },
@@ -8374,7 +8612,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "vdtqSaJO-iM",
+    "start": 0
+   }
+  ],
   "plot": "A man with a low IQ has accomplished great things in his life and been present during significant historic events—in each case, far exceeding what anyone imagined he could do. But despite all he has achieved, his one true love eludes him.",
   "tmdb": "movie/13"
  },
@@ -8753,9 +8996,14 @@
   "location": "Afterword, 'Schemas as solutions' (Figs. A.7-A.10)",
   "quote": "But this choice provided an expressive contrast to the predominantly deep-focus style of the film. […]",
   "image": "assets/stills/deviation-01.jpg",
-  "credit": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 293, fig. A.7.",
-  "credit_html": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 293, fig. A.7.",
-  "clips": [],
+  "credit": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 293, fig. A.7. Scene from a YouTube clip at 1:50.",
+  "credit_html": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 293, fig. A.7. Scene from a <a href=\"https://youtu.be/8D-PIVA0-ss?t=110\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:50.",
+  "clips": [
+   {
+    "video": "8D-PIVA0-ss",
+    "start": 110
+   }
+  ],
   "plot": "In 1900, a clan attempts to strike a deal with a Chicago industrialist to get him to build cotton mills in their Deep South town.",
   "tmdb": "movie/43802"
  },
@@ -9171,9 +9419,14 @@
   "location": "Chapter 3, THE EVOLUTION OF FILM LANGUAGE, Fig. 3.21",
   "quote": "A 1930s decoupage-based director would have cut from Kane outside Susan's room, banging on the door, to Susan gasping in bed, and then to the glass and bottle. […]",
   "image": "assets/stills/deviation-09.jpg",
-  "credit": "Frame from Citizen Kane (1941), as reproduced in Bordwell (2018), p. 74, fig. 3.21.",
-  "credit_html": "Frame from Citizen Kane (1941), as reproduced in Bordwell (2018), p. 74, fig. 3.21.",
-  "clips": [],
+  "credit": "Frame from Citizen Kane (1941), as reproduced in Bordwell (2018), p. 74, fig. 3.21. Scene from a YouTube clip.",
+  "credit_html": "Frame from Citizen Kane (1941), as reproduced in Bordwell (2018), p. 74, fig. 3.21. Scene from a <a href=\"https://youtu.be/J8homvzeQlg\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "J8homvzeQlg",
+    "start": 0
+   }
+  ],
   "plot": "Newspaper magnate Charles Foster Kane is taken from his mother as a boy and made the ward of a rich industrialist. As a result, every well-meaning, tyrannical or self-destructive move he makes for the rest of his life appears in some way to be a reaction to that deeply wounding event.",
   "tmdb": "movie/15"
  }
