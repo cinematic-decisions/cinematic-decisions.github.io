@@ -210,9 +210,14 @@
   "location": "Ch.13 Shot Selection (Theme or concept)",
   "quote": "It primarily uses long shots and extreme long shots so that, even though the film is about an extremely affecting situation, we rarely get a clear look at Yumiko's face and never quite enter her intimate emotional space. […]",
   "image": "assets/stills/objectivity-04.jpg",
-  "credit": "Frame from Maborosi (Mabaroshi) (1995), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 212 (printed p. 189), fig. 13-10.",
-  "credit_html": "Frame from Maborosi (Mabaroshi) (1995), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 212 (printed p. 189), fig. 13-10.",
-  "clips": [],
+  "credit": "Frame from Maborosi (Mabaroshi) (1995), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 212 (printed p. 189), fig. 13-10. Long shots of Yumiko from a YouTube clip at 8:32.",
+  "credit_html": "Frame from Maborosi (Mabaroshi) (1995), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 212 (printed p. 189), fig. 13-10. Long shots of Yumiko from a <a href=\"https://youtu.be/F330ZJ8IoC4?t=512\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 8:32.",
+  "clips": [
+   {
+    "video": "F330ZJ8IoC4",
+    "start": 512
+   }
+  ],
   "plot": "A tragedy strikes a young woman's life without warning or reason. She continues living while searching for meaning in a lonely world.",
   "tmdb": "movie/18872"
  },
@@ -1900,9 +1905,14 @@
   "location": "Chapter 2, THE NOTE AS PIVOT-DIMENSION BETWEEN NOISE AND MUSIC",
   "quote": "A thunderclap rings out, and a sustained note on a trumpet begins. […]",
   "image": "assets/stills/distraction-06.jpg",
-  "credit": "Frame from Elevator to the Gallows (1958), as reproduced in Chion (2019), p. 58, fig. 2.1.",
-  "credit_html": "Frame from Elevator to the Gallows (1958), as reproduced in Chion (2019), p. 58, fig. 2.1.",
-  "clips": [],
+  "credit": "Frame from Elevator to the Gallows (1958), as reproduced in Chion (2019), p. 58, fig. 2.1. Scene from a YouTube clip at 0:12.",
+  "credit_html": "Frame from Elevator to the Gallows (1958), as reproduced in Chion (2019), p. 58, fig. 2.1. Scene from a <a href=\"https://youtu.be/1OKQdp6iGUk?t=12\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:12.",
+  "clips": [
+   {
+    "video": "1OKQdp6iGUk",
+    "start": 12
+   }
+  ],
   "plot": "A self-assured businessman murders his employer, husband of his mistress, which unintentionally provokes an ill-fated chain of events.",
   "tmdb": "movie/1093"
  },
@@ -3398,9 +3408,14 @@
   "location": "Ch.13 Closed and Open Frames",
   "quote": "As she searches for her son amid a panicked crowd and police cars, she is stopped cold at the sight of something. […]",
   "image": "assets/stills/concealment-05.jpg",
-  "credit": "Frame from We Need to Talk about Kevin (2011), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 205 (printed p. 182), fig. 13-2.",
-  "credit_html": "Frame from We Need to Talk about Kevin (2011), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 205 (printed p. 182), fig. 13-2.",
-  "clips": [],
+  "credit": "Frame from We Need to Talk about Kevin (2011), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 205 (printed p. 182), fig. 13-2. Scene from a YouTube clip.",
+  "credit_html": "Frame from We Need to Talk about Kevin (2011), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 205 (printed p. 182), fig. 13-2. Scene from a <a href=\"https://youtu.be/iKIkyr7kp4A\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "clips": [
+   {
+    "video": "iKIkyr7kp4A",
+    "start": 0
+   }
+  ],
   "plot": "After her son Kevin commits a horrific act, troubled mother Eva reflects on her complicated relationship with her disturbed son as he grew from a toddler into a teenager.",
   "tmdb": "movie/71859"
  },
@@ -5251,9 +5266,14 @@
   "location": "Chapter 2, THE NOTE AS PIVOT-DIMENSION BETWEEN NOISE AND MUSIC",
   "quote": "A thunderclap rings out, and a sustained note on a trumpet begins. […]",
   "image": "assets/stills/similarity-02.jpg",
-  "credit": "Frame from Elevator to the Gallows (1958), as reproduced in Chion (2019), p. 58, fig. 2.1.",
-  "credit_html": "Frame from Elevator to the Gallows (1958), as reproduced in Chion (2019), p. 58, fig. 2.1.",
-  "clips": [],
+  "credit": "Frame from Elevator to the Gallows (1958), as reproduced in Chion (2019), p. 58, fig. 2.1. Scene from a YouTube clip at 0:12.",
+  "credit_html": "Frame from Elevator to the Gallows (1958), as reproduced in Chion (2019), p. 58, fig. 2.1. Scene from a <a href=\"https://youtu.be/1OKQdp6iGUk?t=12\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:12.",
+  "clips": [
+   {
+    "video": "1OKQdp6iGUk",
+    "start": 12
+   }
+  ],
   "plot": "A self-assured businessman murders his employer, husband of his mistress, which unintentionally provokes an ill-fated chain of events.",
   "tmdb": "movie/1093"
  },
