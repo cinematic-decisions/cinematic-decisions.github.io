@@ -6945,63 +6945,8 @@
   "tmdb": "movie/10712"
  },
  {
-  "did": "D132",
-  "id": "subjectivity-05",
-  "film": "Schindler's List",
-  "year": "1993",
-  "film_note": "",
-  "scene": "During the liquidation of the Krakow ghetto, Oskar Schindler watches the crowds being herded through the streets. He catches sight of a little girl whose coat is red in the otherwise black-and-white image. The film follows her through seven shots, into a house, up a staircase and under a bed. Later her body is seen on a cart taken from a mass grave to a bonfire.",
-  "decision": "Digital rotoscoping puts a single colour, red, on one child's coat inside black-and-white footage. The coat is first seen through Schindler's gaze. It is then shown twice to the audience alone. The colour is drained when she reaches her hiding place. It is brought back red when her body is carted to the fire.",
-  "effect": "The colour picks one child out of the mass, so the crisis becomes individual. It reports Schindler's changed perception and the major shift in his character. It also makes the child stand for precious life, blood and the future he goes on to save.",
-  "approach": "subjectivity",
-  "also": [
-   "attraction",
-   "symbolism",
-   "variation"
-  ],
-  "intent": [
-   "narrative",
-   "thematic"
-  ],
-  "craft": [
-   "grading",
-   "character"
-  ],
-  "parameter": [
-   "Grading ▸ Color scheme",
-   "Grading ▸ Saturation",
-   "Character ▸ Color"
-  ],
-  "preset": [],
-  "effect_type": [
-   "perceptual",
-   "cognitive"
-  ],
-  "reach": [
-   "sequence"
-  ],
-  "entry_point": [
-   "unknown"
-  ],
-  "source": "mcclean2007digital",
-  "source_also": "",
-  "location": "ET 2 AI: Steven Spielberg (Schindler's List discussion)",
-  "quote": "Among the crowds being herded through the street, he catches sight of a little girl in the crowd whom he sees in color. […]",
-  "image": "assets/stills/subjectivity-05.jpg",
-  "credit": "Frame from Schindler's List (1993), from a YouTube clip at 1:40.",
-  "credit_html": "Frame from Schindler&#x27;s List (1993), from a <a href=\"https://youtu.be/h0t8hJvgzi0?t=100\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:40.",
-  "clips": [
-   {
-    "video": "h0t8hJvgzi0",
-    "start": 100
-   }
-  ],
-  "plot": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives from the Nazis while they worked as slaves in his factory during World War II.",
-  "tmdb": "movie/424"
- },
- {
   "did": "D133",
-  "id": "subjectivity-06",
+  "id": "subjectivity-05",
   "film": "Jaws",
   "year": "1975",
   "film_note": "",
@@ -7054,7 +6999,7 @@
  },
  {
   "did": "D134",
-  "id": "subjectivity-07",
+  "id": "subjectivity-06",
   "film": "Phantom Thread",
   "year": "2017",
   "film_note": "",
@@ -7106,7 +7051,7 @@
  },
  {
   "did": "D135",
-  "id": "subjectivity-08",
+  "id": "subjectivity-07",
   "film": "Thelma and Louise",
   "year": "1991",
   "film_note": "",
@@ -7141,7 +7086,7 @@
   "source_also": "",
   "location": "Chapter 4, DIALOGUE BETWEEN SUBJECTIVE POINT OF AUDITION AND POINT OF VIEW IN TELEPHEMES",
   "quote": "in this latter shot, the voice of Louise is unmediated as it comes through Jimmy’s phone, sounding for him (and for us) as if she’s in the room with him. […]",
-  "image": "assets/stills/subjectivity-08.jpg",
+  "image": "assets/stills/subjectivity-07.jpg",
   "credit": "Frame from Thelma and Louise (1991), as reproduced in Chion (2019), p. 119, fig. 4.6.",
   "credit_html": "Frame from Thelma and Louise (1991), as reproduced in Chion (2019), p. 119, fig. 4.6.",
   "clips": [],
