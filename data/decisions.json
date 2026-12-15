@@ -730,7 +730,7 @@
  {
   "did": "D016",
   "id": "alternation-06",
-  "film": "Last Year in Marienbad",
+  "film": "Last Year at Marienbad",
   "year": "1961",
   "film_note": "",
   "scene": "At a firing range, men turn and fire off-screen. The film cuts to targets being hit, and this repeats. When the protagonist turns to shoot, the cut goes instead to a woman walking in the same room at a different time.",
@@ -769,8 +769,8 @@
   "location": "Complex Cuts and Combination of Cues",
   "quote": "The repeated alternation of these shots builds up considerable expectations about what will happen when one of the men shoots off-screen. […]",
   "image": "assets/stills/alternation-06.jpg",
-  "credit": "Frames from Last Year in Marienbad (1961), as reproduced in Smith (2012), p. 21, fig. 9; the figure's shot numbers and cut markers are cropped out.",
-  "credit_html": "Frames from Last Year in Marienbad (1961), as reproduced in Smith (2012), p. 21, fig. 9; the figure&#x27;s shot numbers and cut markers are cropped out.",
+  "credit": "Frames from Last Year at Marienbad (1961), as reproduced in Smith (2012), p. 21, fig. 9; the figure's shot numbers and cut markers are cropped out.",
+  "credit_html": "Frames from Last Year at Marienbad (1961), as reproduced in Smith (2012), p. 21, fig. 9; the figure&#x27;s shot numbers and cut markers are cropped out.",
   "clips": [],
   "plot": "At a weekend gathering, a man tells a woman that they had spent time there together a year prior. But, the woman has no recollection whatsoever and is convinced that he is simply fabricating the encounter. The more he speaks about their activities the previous year however, the more compelling he becomes. The question remains however – did they meet previously or not?",
   "tmdb": "movie/4024"
@@ -8498,7 +8498,7 @@
  {
   "did": "D174",
   "id": "deviation-04",
-  "film": "Last Year in Marienbad",
+  "film": "Last Year at Marienbad",
   "year": "1961",
   "film_note": "",
   "scene": "Two men converse in a long medium shot. The conversation turns to the standing man. A cut to a close-up frames him in the same screen place and direction. The camera pulls back and reveals that he is now seated and time has passed.",
@@ -8654,7 +8654,7 @@
  {
   "did": "D177",
   "id": "deviation-07",
-  "film": "Last Year in Marienbad",
+  "film": "Last Year at Marienbad",
   "year": "1961",
   "film_note": "",
   "scene": "A woman turns as if something over her shoulder caught her attention. Midway through the turn, the film cuts to a completely different scene. There she completes the turn.",
