@@ -6747,9 +6747,7 @@
   "decision": "The filmmakers timed a focus slip and a camera quiver to Bess's inhale. Sharp focus recovers as she exhales.",
   "effect": "The slip provokes in the viewer the disorientation Bess feels. The film's 'body' breathes with hers. The refocus gives a visual sensation of relief shared with her.",
   "approach": "subjectivity",
-  "also": [
-   "similarity"
-  ],
+  "also": [],
   "intent": [
    "affective"
   ],
@@ -6760,7 +6758,10 @@
    "Camera ▸ Focus",
    "Camera ▸ Stabilization"
   ],
-  "preset": [],
+  "preset": [
+   "Camera ▸ Focus ▸ Sharp → Out of focus → Sharp",
+   "Camera ▸ Stabilization ▸ Stable → Quivering → Stable"
+  ],
   "effect_type": [
    "affective",
    "perceptual"
