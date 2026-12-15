@@ -2572,9 +2572,22 @@
   "location": "Chapter 9, Story and Visual Structure > Visual Structure > Visual Exposition",
   "quote": "The audience hears ominous music (the shark’s theme song), a slow moving underwater camera looks for victims (the shark’s-eye view), and the shark devours an innocent swimmer (the shark is a killer). [...] The audience completely associates the music and […]",
   "image": "assets/stills/repetition-01.jpg",
-  "credit": "Frames from Jaws (1975), composed by the authors.",
-  "credit_html": "Frames from Jaws (1975), composed by the authors.",
-  "clips": [],
+  "credit": "Frames from Jaws (1975), composed by the authors. Frames from a YouTube clip at 3:12, a YouTube clip at 1:45, and a YouTube clip at 3:24.",
+  "credit_html": "Frames from Jaws (1975), composed by the authors. Frames from a <a href=\"https://youtu.be/dg-HlHMhthY?t=192\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 3:12, a <a href=\"https://youtu.be/rW23RsUTb2Y?t=105\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:45, and a <a href=\"https://youtu.be/cIPUpEGRcMg?t=204\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 3:24.",
+  "clips": [
+   {
+    "video": "dg-HlHMhthY",
+    "start": 192
+   },
+   {
+    "video": "rW23RsUTb2Y",
+    "start": 105
+   },
+   {
+    "video": "cIPUpEGRcMg",
+    "start": 204
+   }
+  ],
   "plot": "When the seaside community of Amity finds itself under attack by a dangerous great white shark, the town's chief of police, a young marine biologist, and a grizzled shark hunter embark on a desperate quest to kill the beast before it strikes again.",
   "tmdb": "movie/578"
  },
@@ -3576,9 +3589,14 @@
   "location": "Action scenes, 'Reaching a visual climax', shots 29-37",
   "quote": "By substracting two frames progressively the editor, George Tomasini, created a mounting crescendo leading to the explosion. […]",
   "image": "assets/stills/release-01.jpg",
-  "credit": "Frames from The Birds (1963), composed by the authors.",
-  "credit_html": "Frames from The Birds (1963), composed by the authors.",
-  "clips": [],
+  "credit": "Frames from The Birds (1963), composed by the authors. Frames from a YouTube clip at 1:16.",
+  "credit_html": "Frames from The Birds (1963), composed by the authors. Frames from a <a href=\"https://youtu.be/o4p0GvMi7E0?t=76\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:16.",
+  "clips": [
+   {
+    "video": "o4p0GvMi7E0",
+    "start": 76
+   }
+  ],
   "plot": "Thousands of birds flock into a seaside town and terrorize the residents in a series of deadly attacks.",
   "tmdb": "movie/571"
  },

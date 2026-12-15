@@ -18,7 +18,7 @@
   "film": "Jaws",
   "year": "1975",
   "image": "assets/codebook/repetition.jpg",
-  "credit": "Frames from Jaws (1975), composed by the authors."
+  "credit": "Frames from Jaws (1975), composed by the authors. Frames from a YouTube clip at 3:12, a YouTube clip at 1:45, and a YouTube clip at 3:24."
  },
  "variation": {
   "id": "variation-01",
@@ -95,7 +95,7 @@
   "film": "The Birds",
   "year": "1963",
   "image": "assets/codebook/release.jpg",
-  "credit": "Frames from The Birds (1963), composed by the authors."
+  "credit": "Frames from The Birds (1963), composed by the authors. Frames from a YouTube clip at 1:16."
  },
  "foreshadowing": {
   "id": "foreshadowing-08",
