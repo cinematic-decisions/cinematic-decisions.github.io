@@ -4618,7 +4618,7 @@
   "effect": "The techniques stay invisible, so the viewer concentrates on the authenticity of faces, clothes and streets. Dubbing removes the distractions of a non-actor's voice.",
   "approach": "adherence",
   "also": [
-   "distraction"
+   "deviation"
   ],
   "intent": [
    "aesthetic"
@@ -4633,7 +4633,12 @@
    "Camera ▸ Camera movement",
    "Camera ▸ Stabilization"
   ],
-  "preset": [],
+  "preset": [
+   "Lighting ▸ Direction ▸ Three-point lighting",
+   "Camera ▸ Camera movement ▸ Track",
+   "Camera ▸ Camera movement ▸ Crane",
+   "Camera ▸ Stabilization ▸ Stabilized"
+  ],
   "effect_type": [
    "perceptual"
   ],
