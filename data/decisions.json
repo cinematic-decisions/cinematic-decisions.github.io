@@ -1427,20 +1427,26 @@
   "effect": "Michael appears to come out of nothing behind the unaware heroine. The film keeps him barely there rather than plainly shown.",
   "approach": "privilege",
   "also": [
-   "suspension"
+   "gradation",
+   "attraction"
   ],
   "intent": [
-   "affective"
+   "aesthetic"
   ],
   "craft": [
    "lighting"
   ],
   "parameter": [
+   "Lighting ▸ Source type",
    "Lighting ▸ Intensity"
   ],
-  "preset": [],
+  "preset": [
+   "Lighting ▸ Source type ▸ Artificial",
+   "Lighting ▸ Intensity ▸ Darkness → Barely visible → Brighter"
+  ],
   "effect_type": [
-   "perceptual"
+   "perceptual",
+   "cognitive"
   ],
   "reach": [
    "shot"
@@ -1452,13 +1458,13 @@
   "source_also": "",
   "location": "[13:48]-[14:31]",
   "quote": "And dimmer in the hallway where Jamie leaves there, cowering. […]",
-  "image": "",
-  "credit": "",
-  "credit_html": "",
+  "image": "assets/stills/privilege-08.jpg",
+  "credit": "Frame from Halloween (1978), from a Binge Society clip on YouTube. Scene from a YouTube clip at 1:54.",
+  "credit_html": "Frame from Halloween (1978), from a Binge Society clip on YouTube. Scene from a <a href=\"https://youtu.be/k2BWofSEas8?t=114\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:54.",
   "clips": [
    {
-    "video": "rSlq2yAkyTE",
-    "start": 828
+    "video": "k2BWofSEas8",
+    "start": 114
    }
   ],
   "plot": "Fifteen years after murdering his sister on Halloween Night 1963, Michael Myers escapes from a mental hospital and returns to the small town of Haddonfield, Illinois to kill again.",
