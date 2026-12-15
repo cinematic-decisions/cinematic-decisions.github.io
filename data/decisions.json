@@ -421,7 +421,8 @@
    "Editing ▸ Duration"
   ],
   "preset": [
-   "Camera ▸ Camera movement ▸ Static"
+   "Camera ▸ Camera movement ▸ Static",
+   "Editing ▸ Duration ▸ Long"
   ],
   "effect_type": [
    "affective",
@@ -440,7 +441,12 @@
   "image": "assets/stills/objectivity-09.jpg",
   "credit": "Frames from 12 Years a Slave (2013), composed by the authors.",
   "credit_html": "Frames from 12 Years a Slave (2013), composed by the authors.",
-  "clips": [],
+  "clips": [
+   {
+    "video": "IiyBo-qLDeM",
+    "start": 162
+   }
+  ],
   "plot": "In the pre-Civil War United States, Solomon Northup, a free black man from upstate New York, is abducted and sold into slavery. Facing cruelty as well as unexpected kindnesses Solomon struggles not only to stay alive, but to retain his dignity. In the twelfth year of his unforgettable odyssey, Solomon’s chance meeting with a Canadian abolitionist will forever alter his life.",
   "tmdb": "movie/76203"
  },
@@ -1341,7 +1347,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "heJ9hWNb10g",
+    "start": 343
+   }
+  ],
   "plot": "In Nazi-occupied France during World War II, a group of Jewish-American soldiers known as \"The Basterds\" are chosen specifically to spread fear throughout the Third Reich by scalping and brutally killing Nazis. The Basterds, lead by Lt. Aldo Raine soon cross paths with a French-Jewish teenage girl who runs a movie theater in Paris which is targeted by the soldiers.",
   "tmdb": "movie/16869"
  },
@@ -1384,7 +1395,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "rSlq2yAkyTE",
+    "start": 828
+   }
+  ],
   "plot": "Fifteen years after murdering his sister on Halloween Night 1963, Michael Myers escapes from a mental hospital and returns to the small town of Haddonfield, Illinois to kill again.",
   "tmdb": "movie/948"
  },
@@ -2919,7 +2935,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "MwNc9Hittqg",
+    "start": 434
+   }
+  ],
   "plot": "After Dr. Bill Harford's wife, Alice, admits to having sexual fantasies about a man she met, Bill becomes obsessed with having a sexual encounter. He discovers an underground sexual group and attends one of their meetings -- and quickly discovers that he is in over his head.",
   "tmdb": "movie/345"
  },
@@ -3907,7 +3928,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "6sLMF23PNck",
+    "start": 953
+   }
+  ],
   "plot": "When a willful young man tries to venture beyond his sequestered Pennsylvania hamlet, his actions set off a chain of chilling incidents that will alter the community forever.",
   "tmdb": "movie/6947"
  },
@@ -4203,7 +4229,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "N9mPQBZe06s",
+    "start": 1164
+   }
+  ],
   "plot": "In Nazi-occupied France during World War II, a group of Jewish-American soldiers known as \"The Basterds\" are chosen specifically to spread fear throughout the Third Reich by scalping and brutally killing Nazis. The Basterds, lead by Lt. Aldo Raine soon cross paths with a French-Jewish teenage girl who runs a movie theater in Paris which is targeted by the soldiers.",
   "tmdb": "movie/16869"
  },
@@ -4409,7 +4440,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "wLfZL9PZI9k",
+    "start": 351
+   }
+  ],
   "plot": "Sal is the Italian owner of a pizzeria in Brooklyn. A neighborhood local, Buggin' Out, becomes upset when he sees that the pizzeria's Wall of Fame exhibits only Italian actors. Buggin' Out believes a pizzeria in a black neighborhood should showcase black actors, but Sal disagrees. The wall becomes a symbol of racism and hate to Buggin' Out and to other people in the neighborhood, and tensions rise.",
   "tmdb": "movie/925"
  },
@@ -4784,7 +4820,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "83hYhbknuJc",
+    "start": 945
+   }
+  ],
   "plot": "A biopic depicting the life of filmmaker and aviation pioneer Howard Hughes from 1927 to 1947, during which time he became a successful film producer and an aviation magnate, while simultaneously growing more unstable due to severe obsessive-compulsive disorder.",
   "tmdb": "movie/2567"
  },
@@ -5087,7 +5128,12 @@
   "image": "assets/stills/similarity-04.jpg",
   "credit": "Frames from The Lord of the Rings: The Two Towers (2002), composed by the authors.",
   "credit_html": "Frames from The Lord of the Rings: The Two Towers (2002), composed by the authors.",
-  "clips": [],
+  "clips": [
+   {
+    "video": "0CEVwgxs5XY",
+    "start": 545
+   }
+  ],
   "plot": "Frodo Baggins and the other members of the Fellowship continue on their sacred quest to destroy the One Ring--but on separate paths. Their destinies lie at two towers - Orthanc Tower in Isengard, where the corrupt wizard Saruman awaits, and Sauron's fortress at Barad-dur, deep within the dark lands of Mordor.",
   "tmdb": "movie/121"
  },
@@ -5756,7 +5802,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "he3x5flTFPg",
+    "start": 356
+   }
+  ],
   "plot": "All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident.",
   "tmdb": "movie/496243"
  },
@@ -6074,7 +6125,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "ZyGCyXeVYYg",
+    "start": 1103
+   }
+  ],
   "plot": "A wealthy entrepreneur secretly creates a theme park featuring living dinosaurs drawn from prehistoric DNA. Before opening day, he invites a team of experts and his two eager grandchildren to experience the park and help calm anxious investors. However, the park is anything but amusing as the security systems go off-line and the dinosaurs escape.",
   "tmdb": "movie/329"
  },
@@ -6529,7 +6585,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "RoxarZ_eZlg",
+    "start": 679
+   }
+  ],
   "plot": "Four Indigenous teenagers in rural Oklahoma steal, rob and save in order to get to the exotic, mysterious and faraway land of California.",
   "tmdb": "tv/95215"
  },
@@ -6684,7 +6745,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "ZyGCyXeVYYg",
+    "start": 850
+   }
+  ],
   "plot": "When the seaside community of Amity finds itself under attack by a dangerous great white shark, the town's chief of police, a young marine biologist, and a grizzled shark hunter embark on a desperate quest to kill the beast before it strikes again.",
   "tmdb": "movie/578"
  },
@@ -6731,7 +6797,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "WUwCrkEpINA",
+    "start": 1201
+   }
+  ],
   "plot": "In 1950s London, a renowned dressmaker's meticulous lifestyle begins drastically changing as his relationship with his young muse intensifies.",
   "tmdb": "movie/400617"
  },
@@ -7067,7 +7138,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "F3ZSX3D1dUI",
+    "start": 343
+   }
+  ],
   "plot": "With his wife's disappearance having become the focus of an intense media circus, a man sees the spotlight turned on him when it's suspected that he may not be innocent.",
   "tmdb": "movie/210577"
  },
@@ -7605,7 +7681,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "eFU3FQh3xgE",
+    "start": 269
+   }
+  ],
   "plot": "A skilled Hollywood stuntman moonlights as a getaway driver for criminals while maintaining an icy exterior. He gradually warms up to his neighbor Irene and her young son, Benicio. When Irene's husband is released from prison, he enlists the stuntman's help in a million-dollar heist that goes horribly wrong, putting their lives in danger.",
   "tmdb": "movie/64690"
  },
@@ -7948,7 +8029,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "z9l8snZR8Gs",
+    "start": 189
+   }
+  ],
   "plot": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
   "tmdb": "movie/348"
  },
@@ -8347,7 +8433,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "MwNc9Hittqg",
+    "start": 434
+   }
+  ],
   "plot": "After Dr. Bill Harford's wife, Alice, admits to having sexual fantasies about a man she met, Bill becomes obsessed with having a sexual encounter. He discovers an underground sexual group and attends one of their meetings -- and quickly discovers that he is in over his head.",
   "tmdb": "movie/345"
  },
@@ -8709,7 +8800,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "_8J8zilgSIY",
+    "start": 223
+   }
+  ],
   "plot": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
   "tmdb": "movie/238"
  },
