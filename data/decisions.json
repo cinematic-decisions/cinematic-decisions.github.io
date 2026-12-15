@@ -738,7 +738,8 @@
   "effect": "The repeated cycle sets up a strong expectation of what follows a shot off-screen. Breaking it with the wrong target startles the viewer and creates shock.",
   "approach": "alternation",
   "also": [
-   "variation"
+   "repetition",
+   "deviation"
   ],
   "intent": [
    "affective"
@@ -749,10 +750,13 @@
   "parameter": [
    "Editing ▸ Order"
   ],
-  "preset": [],
+  "preset": [
+   "Editing ▸ Order ▸ Intercut (A–B–A–B–A–C)"
+  ],
   "effect_type": [
-   "cognitive",
-   "affective"
+   "affective",
+   "perceptual",
+   "cognitive"
   ],
   "reach": [
    "sequence"
@@ -764,9 +768,9 @@
   "source_also": "",
   "location": "Complex Cuts and Combination of Cues",
   "quote": "The repeated alternation of these shots builds up considerable expectations about what will happen when one of the men shoots off-screen. […]",
-  "image": "",
-  "credit": "",
-  "credit_html": "",
+  "image": "assets/stills/alternation-06.jpg",
+  "credit": "Frames from Last Year in Marienbad (1961), as reproduced in Smith (2012), p. 21, fig. 9; the figure's shot numbers and cut markers are cropped out.",
+  "credit_html": "Frames from Last Year in Marienbad (1961), as reproduced in Smith (2012), p. 21, fig. 9; the figure&#x27;s shot numbers and cut markers are cropped out.",
   "clips": [],
   "plot": "At a weekend gathering, a man tells a woman that they had spent time there together a year prior. But, the woman has no recollection whatsoever and is convinced that he is simply fabricating the encounter. The more he speaks about their activities the previous year however, the more compelling he becomes. The question remains however – did they meet previously or not?",
   "tmdb": "movie/4024"
