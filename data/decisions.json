@@ -7159,9 +7159,10 @@
   "effect": "The colour picks one child out of the mass, so the crisis becomes individual. It reports Schindler's changed perception and the major shift in his character. It also makes the child stand for precious life, blood and the future he goes on to save.",
   "approach": "attraction",
   "also": [
+   "difference",
+   "variation",
    "subjectivity",
-   "symbolism",
-   "variation"
+   "symbolism"
   ],
   "intent": [
    "narrative",
@@ -7176,13 +7177,19 @@
    "Grading ▸ Saturation",
    "Character ▸ Color"
   ],
-  "preset": [],
+  "preset": [
+   "Character ▸ Color ▸ Red",
+   "Grading ▸ Color scheme ▸ Monochromatic with selective red",
+   "Grading ▸ Saturation ▸ Selective saturation → Desaturation → Selective saturation"
+  ],
   "effect_type": [
    "perceptual",
    "cognitive"
   ],
   "reach": [
-   "frame"
+   "frame",
+   "sequence",
+   "between-sequences"
   ],
   "entry_point": [
    "unknown"
