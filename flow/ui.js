@@ -23,10 +23,12 @@ function init() {
 	window.addEventListener("hashchange", openFromHash);
 }
 
-// The address names the open decision (#foreshadowing-08), as the gallery does, so a
+// The address names the open decision by its data ID (#D048), as the gallery does, so a
 // decision seen here can be linked to and reopened.
 function sceneByKey(k) {
-	for (var i = 0; i < SCENES.length; i++) if (SCENES[i].key === k) return SCENES[i];
+	for (var i = 0; i < SCENES.length; i++) {
+		if ("D" + SCENES[i].id === k || SCENES[i].key === k) return SCENES[i];
+	}
 	return null;
 }
 
@@ -36,7 +38,7 @@ function openFromHash() {
 }
 
 function setAddress(s) {
-	var want = s ? "#" + s.key : location.pathname + location.search;
+	var want = s ? "#D" + s.id : location.pathname + location.search;
 	if (s ? location.hash !== want : location.hash) history.replaceState(null, "", want);
 }
 

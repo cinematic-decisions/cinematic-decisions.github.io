@@ -1,5 +1,6 @@
 [
  {
+  "did": "D001",
   "id": "objectivity-01",
   "film": "The Conversation",
   "year": "1974",
@@ -55,6 +56,7 @@
   "tmdb": "movie/592"
  },
  {
+  "did": "D002",
   "id": "objectivity-02",
   "film": "Citizen Kane",
   "year": "1941",
@@ -108,6 +110,7 @@
   "tmdb": "movie/15"
  },
  {
+  "did": "D003",
   "id": "objectivity-03",
   "film": "Manhattan",
   "year": "1979",
@@ -160,6 +163,7 @@
   "tmdb": "movie/696"
  },
  {
+  "did": "D004",
   "id": "objectivity-04",
   "film": "Maborosi",
   "year": "1995",
@@ -203,6 +207,7 @@
   "tmdb": "movie/18872"
  },
  {
+  "did": "D005",
   "id": "objectivity-05",
   "film": "Raging Bull",
   "year": "1980",
@@ -244,6 +249,7 @@
   "tmdb": "movie/1578"
  },
  {
+  "did": "D006",
   "id": "objectivity-06",
   "film": "Seven Samurai",
   "year": "1954",
@@ -297,6 +303,7 @@
   "tmdb": "movie/346"
  },
  {
+  "did": "D007",
   "id": "objectivity-07",
   "film": "The Silence of the Lambs",
   "year": "1991",
@@ -344,6 +351,7 @@
   "tmdb": "movie/274"
  },
  {
+  "did": "D008",
   "id": "objectivity-08",
   "film": "Anora",
   "year": "2024",
@@ -391,6 +399,7 @@
   "tmdb": "movie/1064213"
  },
  {
+  "did": "D009",
   "id": "objectivity-09",
   "film": "12 Years a Slave",
   "year": "2013",
@@ -436,6 +445,7 @@
   "tmdb": "movie/76203"
  },
  {
+  "did": "D010",
   "id": "objectivity-10",
   "film": "Rear Window",
   "year": "1954",
@@ -479,6 +489,7 @@
   "tmdb": "movie/567"
  },
  {
+  "did": "D011",
   "id": "alternation-01",
   "film": "The Rules of the Game",
   "year": "1939",
@@ -532,6 +543,7 @@
   "tmdb": "movie/776"
  },
  {
+  "did": "D012",
   "id": "alternation-02",
   "film": "Lancelot du Lac",
   "year": "1974",
@@ -586,6 +598,7 @@
   "tmdb": "movie/55848"
  },
  {
+  "did": "D013",
   "id": "alternation-03",
   "film": "The Man Who Knew Too Much",
   "year": "1956",
@@ -636,6 +649,7 @@
   "tmdb": "movie/574"
  },
  {
+  "did": "D014",
   "id": "alternation-04",
   "film": "Jaws",
   "year": "1975",
@@ -684,6 +698,7 @@
   "tmdb": "movie/578"
  },
  {
+  "did": "D015",
   "id": "alternation-05",
   "film": "Matchstick Men",
   "year": "2003",
@@ -736,6 +751,7 @@
   "tmdb": "movie/7270"
  },
  {
+  "did": "D016",
   "id": "alternation-06",
   "film": "Last Year in Marienbad",
   "year": "1961",
@@ -779,6 +795,7 @@
   "tmdb": "movie/4024"
  },
  {
+  "did": "D017",
   "id": "alternation-07",
   "film": "Lady Windermere's Fan",
   "year": "1925",
@@ -826,6 +843,7 @@
   "tmdb": "movie/121379"
  },
  {
+  "did": "D018",
   "id": "alternation-08",
   "film": "The End of St. Petersburg",
   "year": "1927",
@@ -877,6 +895,7 @@
   "tmdb": "movie/106254"
  },
  {
+  "did": "D019",
   "id": "alternation-09",
   "film": "The Godfather",
   "year": "1972",
@@ -928,6 +947,7 @@
   "tmdb": "movie/238"
  },
  {
+  "did": "D020",
   "id": "alternation-10",
   "film": "Doctor Zhivago",
   "year": "1965",
@@ -977,6 +997,7 @@
   "tmdb": "movie/907"
  },
  {
+  "did": "D021",
   "id": "privilege-01",
   "film": "Lolita",
   "year": "1962",
@@ -1026,6 +1047,7 @@
   "tmdb": "movie/802"
  },
  {
+  "did": "D022",
   "id": "privilege-02",
   "film": "Touch of Evil",
   "year": "1958",
@@ -1078,6 +1100,7 @@
   "tmdb": "movie/1480"
  },
  {
+  "did": "D023",
   "id": "privilege-03",
   "film": "Grand Illusion",
   "year": "1937",
@@ -1122,6 +1145,7 @@
   "tmdb": "movie/777"
  },
  {
+  "did": "D024",
   "id": "privilege-04",
   "film": "Get Out",
   "year": "2017",
@@ -1168,6 +1192,7 @@
   "tmdb": "movie/419430"
  },
  {
+  "did": "D025",
   "id": "privilege-05",
   "film": "Rear Window",
   "year": "1954",
@@ -1218,6 +1243,7 @@
   "tmdb": "movie/567"
  },
  {
+  "did": "D026",
   "id": "privilege-06",
   "film": "The Avengers",
   "year": "2012",
@@ -1271,6 +1297,7 @@
   "tmdb": "movie/24428"
  },
  {
+  "did": "D027",
   "id": "privilege-07",
   "film": "Inglourious Basterds",
   "year": "2009",
@@ -1319,6 +1346,7 @@
   "tmdb": "movie/16869"
  },
  {
+  "did": "D028",
   "id": "privilege-08",
   "film": "Halloween",
   "year": "1978",
@@ -1361,6 +1389,7 @@
   "tmdb": "movie/948"
  },
  {
+  "did": "D029",
   "id": "privilege-09",
   "film": "No Country for Old Men",
   "year": "2007",
@@ -1408,6 +1437,7 @@
   "tmdb": "movie/6977"
  },
  {
+  "did": "D030",
   "id": "privilege-10",
   "film": "Citizen Kane",
   "year": "1941",
@@ -1460,6 +1490,7 @@
   "tmdb": "movie/15"
  },
  {
+  "did": "D031",
   "id": "distraction-01",
   "film": "Blade Runner",
   "year": "1982",
@@ -1508,6 +1539,7 @@
   "tmdb": "movie/78"
  },
  {
+  "did": "D032",
   "id": "distraction-02",
   "film": "The Life of Oharu",
   "year": "1952",
@@ -1563,6 +1595,7 @@
   "tmdb": "movie/43364"
  },
  {
+  "did": "D033",
   "id": "distraction-03",
   "film": "Goodbye South, Goodbye",
   "year": "1996",
@@ -1611,6 +1644,7 @@
   "tmdb": ""
  },
  {
+  "did": "D034",
   "id": "distraction-04",
   "film": "Young Mr. Lincoln",
   "year": "1939",
@@ -1670,6 +1704,7 @@
   "tmdb": "movie/43838"
  },
  {
+  "did": "D035",
   "id": "distraction-05",
   "film": "The Hunt for Red October",
   "year": "1990",
@@ -1722,6 +1757,7 @@
   "tmdb": "movie/1669"
  },
  {
+  "did": "D036",
   "id": "distraction-06",
   "film": "Elevator to the Gallows",
   "year": "1958",
@@ -1772,6 +1808,7 @@
   "tmdb": "movie/1093"
  },
  {
+  "did": "D037",
   "id": "distraction-07",
   "film": "Late Spring",
   "year": "1949",
@@ -1822,6 +1859,7 @@
   "tmdb": "movie/20530"
  },
  {
+  "did": "D038",
   "id": "distraction-08",
   "film": "Rear Window",
   "year": "1954",
@@ -1866,6 +1904,7 @@
   "tmdb": "movie/567"
  },
  {
+  "did": "D039",
   "id": "distraction-09",
   "film": "Children of Men",
   "year": "2006",
@@ -1913,6 +1952,7 @@
   "tmdb": "movie/9693"
  },
  {
+  "did": "D040",
   "id": "distraction-10",
   "film": "Up in the Air",
   "year": "2009",
@@ -1962,6 +2002,7 @@
   "tmdb": "movie/22947"
  },
  {
+  "did": "D041",
   "id": "foreshadowing-01",
   "film": "The Marriage of Maria Braun",
   "year": "1979",
@@ -2011,6 +2052,7 @@
   "tmdb": "movie/661"
  },
  {
+  "did": "D042",
   "id": "foreshadowing-02",
   "film": "The Piano",
   "year": "1993",
@@ -2056,6 +2098,7 @@
   "tmdb": "movie/713"
  },
  {
+  "did": "D043",
   "id": "foreshadowing-03",
   "film": "Strangers on a Train",
   "year": "1951",
@@ -2107,6 +2150,7 @@
   "tmdb": "movie/845"
  },
  {
+  "did": "D044",
   "id": "foreshadowing-04",
   "film": "A Little Princess",
   "year": "1995",
@@ -2158,6 +2202,7 @@
   "tmdb": "movie/19101"
  },
  {
+  "did": "D045",
   "id": "foreshadowing-05",
   "film": "Nights of Cabiria",
   "year": "1957",
@@ -2207,6 +2252,7 @@
   "tmdb": "movie/19426"
  },
  {
+  "did": "D046",
   "id": "foreshadowing-06",
   "film": "Breakfast at Tiffany's",
   "year": "1961",
@@ -2253,6 +2299,7 @@
   "tmdb": "movie/164"
  },
  {
+  "did": "D047",
   "id": "foreshadowing-07",
   "film": "Be Kind Rewind",
   "year": "2008",
@@ -2297,6 +2344,7 @@
   "tmdb": "movie/4953"
  },
  {
+  "did": "D048",
   "id": "foreshadowing-08",
   "film": "The Shining",
   "year": "1980",
@@ -2347,6 +2395,7 @@
   "tmdb": "movie/694"
  },
  {
+  "did": "D049",
   "id": "foreshadowing-09",
   "film": "In Bruges",
   "year": "2008",
@@ -2393,6 +2442,7 @@
   "tmdb": "movie/8321"
  },
  {
+  "did": "D050",
   "id": "foreshadowing-10",
   "film": "Blade Runner",
   "year": "1982",
@@ -2446,6 +2496,7 @@
   "tmdb": "movie/78"
  },
  {
+  "did": "D051",
   "id": "repetition-01",
   "film": "Jaws",
   "year": "1975",
@@ -2494,6 +2545,7 @@
   "tmdb": "movie/578"
  },
  {
+  "did": "D052",
   "id": "repetition-02",
   "film": "Oldboy",
   "year": "2003",
@@ -2539,6 +2591,7 @@
   "tmdb": "movie/670"
  },
  {
+  "did": "D053",
   "id": "repetition-03",
   "film": "The Conversation",
   "year": "1974",
@@ -2585,6 +2638,7 @@
   "tmdb": "movie/592"
  },
  {
+  "did": "D054",
   "id": "repetition-04",
   "film": "The Happy Ending",
   "year": "1969",
@@ -2632,6 +2686,7 @@
   "tmdb": "movie/94608"
  },
  {
+  "did": "D055",
   "id": "repetition-05",
   "film": "Christine",
   "year": "1983",
@@ -2681,6 +2736,7 @@
   "tmdb": "movie/8769"
  },
  {
+  "did": "D056",
   "id": "repetition-06",
   "film": "Pickpocket",
   "year": "1959",
@@ -2726,6 +2782,7 @@
   "tmdb": "movie/690"
  },
  {
+  "did": "D057",
   "id": "repetition-07",
   "film": "The Insider",
   "year": "1999",
@@ -2774,6 +2831,7 @@
   "tmdb": "movie/9008"
  },
  {
+  "did": "D058",
   "id": "repetition-08",
   "film": "This Is It",
   "year": "2009",
@@ -2821,6 +2879,7 @@
   "tmdb": "movie/13576"
  },
  {
+  "did": "D059",
   "id": "repetition-09",
   "film": "Eyes Wide Shut",
   "year": "1999",
@@ -2865,6 +2924,7 @@
   "tmdb": "movie/345"
  },
  {
+  "did": "D060",
   "id": "repetition-10",
   "film": "Super 8",
   "year": "2011",
@@ -2917,6 +2977,7 @@
   "tmdb": "movie/37686"
  },
  {
+  "did": "D061",
   "id": "concealment-01",
   "film": "The Silence of the Lambs",
   "year": "1991",
@@ -2971,6 +3032,7 @@
   "tmdb": "movie/274"
  },
  {
+  "did": "D062",
   "id": "concealment-02",
   "film": "Se7en",
   "year": "1995",
@@ -3021,6 +3083,7 @@
   "tmdb": "movie/807"
  },
  {
+  "did": "D063",
   "id": "concealment-03",
   "film": "Shadow of a Doubt",
   "year": "1943",
@@ -3072,6 +3135,7 @@
   "tmdb": "movie/21734"
  },
  {
+  "did": "D064",
   "id": "concealment-04",
   "film": "Rosemary's Baby",
   "year": "1968",
@@ -3124,6 +3188,7 @@
   "tmdb": "movie/805"
  },
  {
+  "did": "D065",
   "id": "concealment-05",
   "film": "We Need to Talk about Kevin",
   "year": "2011",
@@ -3170,6 +3235,7 @@
   "tmdb": "movie/71859"
  },
  {
+  "did": "D066",
   "id": "concealment-06",
   "film": "The Third Man",
   "year": "1949",
@@ -3221,6 +3287,7 @@
   "tmdb": "movie/1092"
  },
  {
+  "did": "D067",
   "id": "concealment-07",
   "film": "Jurassic Park",
   "year": "1993",
@@ -3277,6 +3344,7 @@
   "tmdb": "movie/329"
  },
  {
+  "did": "D068",
   "id": "concealment-08",
   "film": "Pulp Fiction",
   "year": "1994",
@@ -3325,6 +3393,7 @@
   "tmdb": "movie/680"
  },
  {
+  "did": "D069",
   "id": "concealment-09",
   "film": "Close Up",
   "year": "1990",
@@ -3371,6 +3440,7 @@
   "tmdb": "movie/30017"
  },
  {
+  "did": "D070",
   "id": "concealment-10",
   "film": "The Silence",
   "year": "1963",
@@ -3425,6 +3495,7 @@
   "tmdb": "movie/11506"
  },
  {
+  "did": "D071",
   "id": "release-01",
   "film": "The Birds",
   "year": "1963",
@@ -3473,6 +3544,7 @@
   "tmdb": "movie/571"
  },
  {
+  "did": "D072",
   "id": "release-02",
   "film": "The Graduate",
   "year": "1967",
@@ -3529,6 +3601,7 @@
   "tmdb": "movie/37247"
  },
  {
+  "did": "D073",
   "id": "release-03",
   "film": "The Artist",
   "year": "2011",
@@ -3575,6 +3648,7 @@
   "tmdb": "movie/74643"
  },
  {
+  "did": "D074",
   "id": "release-04",
   "film": "Deserter",
   "year": "1933",
@@ -3630,6 +3704,7 @@
   "tmdb": "movie/167112"
  },
  {
+  "did": "D075",
   "id": "release-05",
   "film": "Super 8",
   "year": "2011",
@@ -3684,6 +3759,7 @@
   "tmdb": "movie/37686"
  },
  {
+  "did": "D076",
   "id": "release-06",
   "film": "The Little Foxes",
   "year": "1941",
@@ -3739,6 +3815,7 @@
   "tmdb": "movie/43802"
  },
  {
+  "did": "D077",
   "id": "release-07",
   "film": "Nine Lives",
   "year": "2005",
@@ -3787,6 +3864,7 @@
   "tmdb": "movie/16022"
  },
  {
+  "did": "D078",
   "id": "release-08",
   "film": "The Village",
   "year": "2004",
@@ -3834,6 +3912,7 @@
   "tmdb": "movie/6947"
  },
  {
+  "did": "D079",
   "id": "release-09",
   "film": "Saving Private Ryan",
   "year": "1998",
@@ -3889,6 +3968,7 @@
   "tmdb": "movie/857"
  },
  {
+  "did": "D080",
   "id": "gradation-01",
   "film": "Children of Men",
   "year": "2006",
@@ -3937,6 +4017,7 @@
   "tmdb": "movie/9693"
  },
  {
+  "did": "D081",
   "id": "gradation-02",
   "film": "Pulp Fiction",
   "year": "1994",
@@ -3983,6 +4064,7 @@
   "tmdb": "movie/680"
  },
  {
+  "did": "D082",
   "id": "gradation-03",
   "film": "The Shining",
   "year": "1980",
@@ -4029,6 +4111,7 @@
   "tmdb": "movie/694"
  },
  {
+  "did": "D083",
   "id": "gradation-04",
   "film": "The Silence of the Lambs",
   "year": "1991",
@@ -4076,6 +4159,7 @@
   "tmdb": "movie/274"
  },
  {
+  "did": "D084",
   "id": "gradation-05",
   "film": "Inglourious Basterds",
   "year": "2009",
@@ -4124,6 +4208,7 @@
   "tmdb": "movie/16869"
  },
  {
+  "did": "D085",
   "id": "gradation-06",
   "film": "Get Out",
   "year": "2017",
@@ -4177,6 +4262,7 @@
   "tmdb": "movie/419430"
  },
  {
+  "did": "D086",
   "id": "gradation-07",
   "film": "Into the Wild",
   "year": "2007",
@@ -4228,6 +4314,7 @@
   "tmdb": "movie/5915"
  },
  {
+  "did": "D087",
   "id": "gradation-08",
   "film": "October",
   "year": "1928",
@@ -4281,6 +4368,7 @@
   "tmdb": "movie/697"
  },
  {
+  "did": "D088",
   "id": "gradation-09",
   "film": "Do the Right Thing",
   "year": "1989",
@@ -4326,6 +4414,7 @@
   "tmdb": "movie/925"
  },
  {
+  "did": "D089",
   "id": "gradation-10",
   "film": "Chernobyl",
   "year": "2019",
@@ -4388,6 +4477,7 @@
   "tmdb": "tv/87108"
  },
  {
+  "did": "D090",
   "id": "adherence-01",
   "film": "Creation",
   "year": "2009",
@@ -4434,6 +4524,7 @@
   "tmdb": "movie/30431"
  },
  {
+  "did": "D091",
   "id": "adherence-02",
   "film": "Blade Runner",
   "year": "1982",
@@ -4481,6 +4572,7 @@
   "tmdb": "movie/78"
  },
  {
+  "did": "D092",
   "id": "adherence-03",
   "film": "Bicycle Thieves",
   "year": "1948",
@@ -4532,6 +4624,7 @@
   "tmdb": "movie/5156"
  },
  {
+  "did": "D093",
   "id": "adherence-04",
   "film": "Young Mr. Lincoln",
   "year": "1939",
@@ -4589,6 +4682,7 @@
   "tmdb": "movie/43838"
  },
  {
+  "did": "D094",
   "id": "adherence-05",
   "film": "Fame",
   "year": "1980",
@@ -4641,6 +4735,7 @@
   "tmdb": "movie/3537"
  },
  {
+  "did": "D095",
   "id": "adherence-06",
   "film": "The Aviator",
   "year": "2004",
@@ -4688,6 +4783,7 @@
   "tmdb": "movie/2567"
  },
  {
+  "did": "D096",
   "id": "adherence-07",
   "film": "WALL·E",
   "year": "2008",
@@ -4739,6 +4835,7 @@
   "tmdb": "movie/10681"
  },
  {
+  "did": "D097",
   "id": "adherence-08",
   "film": "In Cold Blood",
   "year": "1967",
@@ -4787,6 +4884,7 @@
   "tmdb": "movie/18900"
  },
  {
+  "did": "D098",
   "id": "similarity-01",
   "film": "Unforgiven",
   "year": "1992",
@@ -4842,6 +4940,7 @@
   "tmdb": "movie/33"
  },
  {
+  "did": "D099",
   "id": "similarity-02",
   "film": "Elevator to the Gallows",
   "year": "1958",
@@ -4890,6 +4989,7 @@
   "tmdb": "movie/1093"
  },
  {
+  "did": "D100",
   "id": "similarity-03",
   "film": "Deliverance",
   "year": "1972",
@@ -4939,6 +5039,7 @@
   "tmdb": "movie/10669"
  },
  {
+  "did": "D101",
   "id": "similarity-04",
   "film": "The Lord of the Rings: The Two Towers",
   "year": "2002",
@@ -4985,6 +5086,7 @@
   "tmdb": "movie/121"
  },
  {
+  "did": "D102",
   "id": "similarity-05",
   "film": "October",
   "year": "1928",
@@ -5033,6 +5135,7 @@
   "tmdb": "movie/697"
  },
  {
+  "did": "D103",
   "id": "similarity-06",
   "film": "The Virgin Stripped Bare by Her Bachelors",
   "year": "2000",
@@ -5099,6 +5202,7 @@
   "tmdb": "movie/54690"
  },
  {
+  "did": "D104",
   "id": "similarity-07",
   "film": "Citizen Kane",
   "year": "1941",
@@ -5146,6 +5250,7 @@
   "tmdb": "movie/15"
  },
  {
+  "did": "D105",
   "id": "similarity-08",
   "film": "Fragment of an Empire",
   "year": "1929",
@@ -5193,6 +5298,7 @@
   "tmdb": "movie/167354"
  },
  {
+  "did": "D106",
   "id": "similarity-09",
   "film": "The Royal Tenenbaums",
   "year": "2001",
@@ -5246,6 +5352,7 @@
   "tmdb": "movie/9428"
  },
  {
+  "did": "D107",
   "id": "similarity-10",
   "film": "Women in Love",
   "year": "1969",
@@ -5296,6 +5403,7 @@
   "tmdb": "movie/66027"
  },
  {
+  "did": "D108",
   "id": "variation-01",
   "film": "Far from the Madding Crowd",
   "year": "2015",
@@ -5349,6 +5457,7 @@
   "tmdb": "movie/250734"
  },
  {
+  "did": "D109",
   "id": "variation-02",
   "film": "The Silence",
   "year": "1963",
@@ -5392,6 +5501,7 @@
   "tmdb": "movie/11506"
  },
  {
+  "did": "D110",
   "id": "variation-03",
   "film": "Thelma and Louise",
   "year": "1991",
@@ -5441,6 +5551,7 @@
   "tmdb": "movie/1541"
  },
  {
+  "did": "D111",
   "id": "variation-04",
   "film": "The Omen",
   "year": "1976",
@@ -5483,6 +5594,7 @@
   "tmdb": "movie/794"
  },
  {
+  "did": "D112",
   "id": "variation-05",
   "film": "Klute",
   "year": "1971",
@@ -5542,6 +5654,7 @@
   "tmdb": "movie/466"
  },
  {
+  "did": "D113",
   "id": "variation-06",
   "film": "The Conversation",
   "year": "1974",
@@ -5595,6 +5708,7 @@
   "tmdb": "movie/592"
  },
  {
+  "did": "D114",
   "id": "variation-07",
   "film": "Parasite",
   "year": "2019",
@@ -5641,6 +5755,7 @@
   "tmdb": "movie/496243"
  },
  {
+  "did": "D115",
   "id": "variation-08",
   "film": "Late Spring",
   "year": "1949",
@@ -5693,6 +5808,7 @@
   "tmdb": "movie/20530"
  },
  {
+  "did": "D116",
   "id": "variation-09",
   "film": "Elizabeth",
   "year": "1998",
@@ -5754,6 +5870,7 @@
   "tmdb": "movie/4518"
  },
  {
+  "did": "D117",
   "id": "variation-10",
   "film": "Schindler's List",
   "year": "1993",
@@ -5807,6 +5924,7 @@
   "tmdb": "movie/424"
  },
  {
+  "did": "D118",
   "id": "difference-01",
   "film": "Citizen Kane",
   "year": "1941",
@@ -5857,6 +5975,7 @@
   "tmdb": "movie/15"
  },
  {
+  "did": "D119",
   "id": "difference-02",
   "film": "Harold and Maude",
   "year": "1971",
@@ -5906,6 +6025,7 @@
   "tmdb": "movie/343"
  },
  {
+  "did": "D120",
   "id": "difference-03",
   "film": "Deserter",
   "year": "1933",
@@ -5959,6 +6079,7 @@
   "tmdb": "movie/167112"
  },
  {
+  "did": "D121",
   "id": "difference-04",
   "film": "Jurassic Park",
   "year": "1993",
@@ -6006,6 +6127,7 @@
   "tmdb": "movie/329"
  },
  {
+  "did": "D122",
   "id": "difference-05",
   "film": "Me and Earl and the Dying Girl",
   "year": "2015",
@@ -6057,6 +6179,7 @@
   "tmdb": "movie/308369"
  },
  {
+  "did": "D123",
   "id": "difference-06",
   "film": "The Silence of the Lambs",
   "year": "1991",
@@ -6102,6 +6225,7 @@
   "tmdb": "movie/274"
  },
  {
+  "did": "D124",
   "id": "difference-07",
   "film": "In the Mouth of Madness",
   "year": "1994",
@@ -6156,6 +6280,7 @@
   "tmdb": "movie/2654"
  },
  {
+  "did": "D125",
   "id": "difference-08",
   "film": "Oldboy",
   "year": "2003",
@@ -6209,6 +6334,7 @@
   "tmdb": "movie/670"
  },
  {
+  "did": "D126",
   "id": "difference-09",
   "film": "The Godfather Part II",
   "year": "1974",
@@ -6259,6 +6385,7 @@
   "tmdb": "movie/240"
  },
  {
+  "did": "D127",
   "id": "difference-10",
   "film": "Heat",
   "year": "1995",
@@ -6311,6 +6438,7 @@
   "tmdb": "movie/949"
  },
  {
+  "did": "D128",
   "id": "subjectivity-01",
   "film": "Breaking the Waves",
   "year": "1996",
@@ -6355,6 +6483,7 @@
   "tmdb": "movie/145"
  },
  {
+  "did": "D129",
   "id": "subjectivity-02",
   "film": "Saving Private Ryan",
   "year": "1998",
@@ -6409,6 +6538,7 @@
   "tmdb": "movie/857"
  },
  {
+  "did": "D130",
   "id": "subjectivity-03",
   "film": "Reservation Dogs, Episode 303 \"Deer Lady\"",
   "year": "2023",
@@ -6452,6 +6582,7 @@
   "tmdb": "tv/95215"
  },
  {
+  "did": "D131",
   "id": "subjectivity-04",
   "film": "Far from Heaven",
   "year": "2001",
@@ -6503,6 +6634,7 @@
   "tmdb": "movie/10712"
  },
  {
+  "did": "D132",
   "id": "subjectivity-05",
   "film": "Schindler's List",
   "year": "1993",
@@ -6557,6 +6689,7 @@
   "tmdb": "movie/424"
  },
  {
+  "did": "D133",
   "id": "subjectivity-06",
   "film": "Jaws",
   "year": "1975",
@@ -6604,6 +6737,7 @@
   "tmdb": "movie/578"
  },
  {
+  "did": "D134",
   "id": "subjectivity-07",
   "film": "Phantom Thread",
   "year": "2017",
@@ -6650,6 +6784,7 @@
   "tmdb": "movie/400617"
  },
  {
+  "did": "D135",
   "id": "subjectivity-08",
   "film": "Thelma and Louise",
   "year": "1991",
@@ -6693,6 +6828,7 @@
   "tmdb": "movie/1541"
  },
  {
+  "did": "D136",
   "id": "attraction-01",
   "film": "Schindler's List",
   "year": "1993",
@@ -6742,6 +6878,7 @@
   "tmdb": "movie/424"
  },
  {
+  "did": "D137",
   "id": "attraction-02",
   "film": "There Will Be Blood",
   "year": "2007",
@@ -6789,6 +6926,7 @@
   "tmdb": "movie/7345"
  },
  {
+  "did": "D138",
   "id": "attraction-03",
   "film": "The Graduate",
   "year": "1967",
@@ -6837,6 +6975,7 @@
   "tmdb": "movie/37247"
  },
  {
+  "did": "D139",
   "id": "attraction-04",
   "film": "Network",
   "year": "1976",
@@ -6887,6 +7026,7 @@
   "tmdb": "movie/10774"
  },
  {
+  "did": "D140",
   "id": "attraction-05",
   "film": "Mank",
   "year": "2020",
@@ -6933,6 +7073,7 @@
   "tmdb": "movie/614560"
  },
  {
+  "did": "D141",
   "id": "attraction-06",
   "film": "Gone Girl",
   "year": "2014",
@@ -6979,6 +7120,7 @@
   "tmdb": "movie/210577"
  },
  {
+  "did": "D142",
   "id": "attraction-07",
   "film": "Intolerance",
   "year": "1916",
@@ -7030,6 +7172,7 @@
   "tmdb": "movie/3059"
  },
  {
+  "did": "D143",
   "id": "attraction-08",
   "film": "Die Another Day",
   "year": "2002",
@@ -7074,6 +7217,7 @@
   "tmdb": "movie/36669"
  },
  {
+  "did": "D144",
   "id": "attraction-09",
   "film": "Election",
   "year": "1999",
@@ -7119,6 +7263,7 @@
   "tmdb": "movie/9451"
  },
  {
+  "did": "D145",
   "id": "suspension-01",
   "film": "Stand by Me",
   "year": "1986",
@@ -7161,6 +7306,7 @@
   "tmdb": "movie/235"
  },
  {
+  "did": "D146",
   "id": "suspension-02",
   "film": "Children of Men",
   "year": "2006",
@@ -7210,6 +7356,7 @@
   "tmdb": "movie/9693"
  },
  {
+  "did": "D147",
   "id": "suspension-03",
   "film": "It Follows",
   "year": "2014",
@@ -7256,6 +7403,7 @@
   "tmdb": "movie/270303"
  },
  {
+  "did": "D148",
   "id": "suspension-04",
   "film": "Munich",
   "year": "2005",
@@ -7303,6 +7451,7 @@
   "tmdb": "movie/612"
  },
  {
+  "did": "D149",
   "id": "suspension-05",
   "film": "That's Life!",
   "year": "1986",
@@ -7348,6 +7497,7 @@
   "tmdb": "movie/52961"
  },
  {
+  "did": "D150",
   "id": "suspension-06",
   "film": "The Little Foxes",
   "year": "1941",
@@ -7398,6 +7548,7 @@
   "tmdb": "movie/43802"
  },
  {
+  "did": "D151",
   "id": "suspension-07",
   "film": "Drive",
   "year": "2011",
@@ -7444,6 +7595,7 @@
   "tmdb": "movie/64690"
  },
  {
+  "did": "D152",
   "id": "abstraction-01",
   "film": "The Graduate",
   "year": "1967",
@@ -7491,6 +7643,7 @@
   "tmdb": "movie/37247"
  },
  {
+  "did": "D153",
   "id": "abstraction-02",
   "film": "The Age of Innocence",
   "year": "1993",
@@ -7543,6 +7696,7 @@
   "tmdb": "movie/10436"
  },
  {
+  "did": "D154",
   "id": "abstraction-03",
   "film": "Deserter",
   "year": "1933",
@@ -7597,6 +7751,7 @@
   "tmdb": "movie/167112"
  },
  {
+  "did": "D155",
   "id": "abstraction-04",
   "film": "Anora",
   "year": "2024",
@@ -7638,6 +7793,7 @@
   "tmdb": "movie/1064213"
  },
  {
+  "did": "D156",
   "id": "abstraction-05",
   "film": "M",
   "year": "1931",
@@ -7685,6 +7841,7 @@
   "tmdb": "movie/832"
  },
  {
+  "did": "D157",
   "id": "abstraction-06",
   "film": "American Beauty",
   "year": "1999",
@@ -7737,6 +7894,7 @@
   "tmdb": "movie/14"
  },
  {
+  "did": "D158",
   "id": "abstraction-07",
   "film": "Alien",
   "year": "1979",
@@ -7780,6 +7938,7 @@
   "tmdb": "movie/348"
  },
  {
+  "did": "D159",
   "id": "abstraction-08",
   "film": "Rear Window",
   "year": "1954",
@@ -7827,6 +7986,7 @@
   "tmdb": "movie/567"
  },
  {
+  "did": "D160",
   "id": "symbolism-01",
   "film": "Punch-Drunk Love",
   "year": "2002",
@@ -7873,6 +8033,7 @@
   "tmdb": "movie/8051"
  },
  {
+  "did": "D161",
   "id": "symbolism-02",
   "film": "Battleship Potemkin",
   "year": "1925",
@@ -7926,6 +8087,7 @@
   "tmdb": "movie/643"
  },
  {
+  "did": "D162",
   "id": "symbolism-03",
   "film": "The Graduate",
   "year": "1967",
@@ -7974,6 +8136,7 @@
   "tmdb": "movie/37247"
  },
  {
+  "did": "D163",
   "id": "symbolism-04",
   "film": "Forrest Gump",
   "year": "1994",
@@ -8018,6 +8181,7 @@
   "tmdb": "movie/13"
  },
  {
+  "did": "D164",
   "id": "symbolism-05",
   "film": "Parasite",
   "year": "2019",
@@ -8067,6 +8231,7 @@
   "tmdb": "movie/496243"
  },
  {
+  "did": "D165",
   "id": "symbolism-06",
   "film": "The Ghost That Never Returns",
   "year": "1930",
@@ -8127,6 +8292,7 @@
   "tmdb": "movie/128383"
  },
  {
+  "did": "D166",
   "id": "symbolism-07",
   "film": "Eyes Wide Shut",
   "year": "1999",
@@ -8171,6 +8337,7 @@
   "tmdb": "movie/345"
  },
  {
+  "did": "D167",
   "id": "symbolism-08",
   "film": "The Conformist",
   "year": "1970",
@@ -8226,6 +8393,7 @@
   "tmdb": "movie/8416"
  },
  {
+  "did": "D168",
   "id": "symbolism-09",
   "film": "The Searchers",
   "year": "1956",
@@ -8272,6 +8440,7 @@
   "tmdb": "movie/3114"
  },
  {
+  "did": "D169",
   "id": "symbolism-10",
   "film": "Inglourious Basterds",
   "year": "2009",
@@ -8321,6 +8490,7 @@
   "tmdb": "movie/16869"
  },
  {
+  "did": "D170",
   "id": "deviation-01",
   "film": "The Little Foxes",
   "year": "1941",
@@ -8370,6 +8540,7 @@
   "tmdb": "movie/43802"
  },
  {
+  "did": "D171",
   "id": "deviation-02",
   "film": "Deserter",
   "year": "1933",
@@ -8424,6 +8595,7 @@
   "tmdb": "movie/167112"
  },
  {
+  "did": "D172",
   "id": "deviation-03",
   "film": "Oldboy",
   "year": "2003",
@@ -8476,6 +8648,7 @@
   "tmdb": "movie/670"
  },
  {
+  "did": "D173",
   "id": "deviation-04",
   "film": "The Godfather",
   "year": "1972",
@@ -8526,6 +8699,7 @@
   "tmdb": "movie/238"
  },
  {
+  "did": "D174",
   "id": "deviation-05",
   "film": "Last Year in Marienbad",
   "year": "1961",
@@ -8574,6 +8748,7 @@
   "tmdb": "movie/4024"
  },
  {
+  "did": "D175",
   "id": "deviation-06",
   "film": "Children of Men",
   "year": "2006",
@@ -8626,6 +8801,7 @@
   "tmdb": "movie/9693"
  },
  {
+  "did": "D176",
   "id": "deviation-07",
   "film": "Manhunter",
   "year": "1986",
@@ -8677,6 +8853,7 @@
   "tmdb": "movie/11454"
  },
  {
+  "did": "D177",
   "id": "deviation-08",
   "film": "Last Year in Marienbad",
   "year": "1961",
@@ -8723,6 +8900,7 @@
   "tmdb": "movie/4024"
  },
  {
+  "did": "D178",
   "id": "deviation-09",
   "film": "Citizen Kane",
   "year": "1941",

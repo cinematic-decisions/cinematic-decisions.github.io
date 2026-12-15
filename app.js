@@ -90,7 +90,7 @@ function drawGrid() {
     (!q || `${d.film} ${d.year} ${d.scene} ${d.decision} ${d.effect}`.toLowerCase().includes(q)));
   $('#count').textContent = rows.length === D.length ? `${D.length} decisions` : `${rows.length} of ${D.length} decisions`;
   $('#clear').hidden = !(q || Object.values(sel).some(Boolean));
-  $('#grid').innerHTML = rows.map((d) => `<button type="button" class="card" data-id="${d.id}">${frame(d)}<p class="why">${esc(d.decision)}</p><span class="film"><i>${esc(d.film)}</i>${d.year ? ` (${d.year})` : ''}</span>${chips(d)}</button>`).join('') ||
+  $('#grid').innerHTML = rows.map((d) => `<button type="button" class="card" data-id="${d.did}">${frame(d)}<p class="why">${esc(d.decision)}</p><span class="film"><i>${esc(d.film)}</i>${d.year ? ` (${d.year})` : ''}</span>${chips(d)}</button>`).join('') ||
     '<p class="muted">No decision matches these filters. Clear one to see more.</p>';
 }
 $('#grid').addEventListener('click', (e) => { const c = e.target.closest('.card'); if (c) location.hash = `decisions/${c.dataset.id}`; });
@@ -98,7 +98,7 @@ $('#grid').addEventListener('click', (e) => { const c = e.target.closest('.card'
 // ---------- Detail ----------
 const dlg = $('#detail');
 function openDetail(id) {
-  const d = D.find((x) => x.id === id); if (!d) return;
+  const d = D.find((x) => x.did === id || x.id === id); if (!d) return;
   const row = (k, v) => (v ? `<dt>${k}</dt><dd>${v}</dd>` : '');
   const tag = (cls, xs) => [].concat(xs).filter((x) => x !== 'unknown').map((x) => `<span class="chip ${cls}">${ic(cls, x)}${cap(x)}</span>`).join(' ');
   dlg.innerHTML = `<button type="button" class="close" aria-label="Close">×</button><div class="detail">
