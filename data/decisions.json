@@ -5870,60 +5870,6 @@
   "tmdb": "movie/4518"
  },
  {
-  "did": "D117",
-  "id": "variation-10",
-  "film": "Schindler's List",
-  "year": "1993",
-  "film_note": "",
-  "scene": "The liquidation of the Krakow ghetto is shown in black and white, but a small girl in a red coat is shown in colour. In a later scene her coat is glimpsed among a pile of dead bodies.",
-  "decision": "The filmmakers render the girl's coat alone in full red against the monochrome image. The same coat returns later on a pile of corpses.",
-  "effect": "The colour contrast singles her out of the chaotic crowd and speeds gaze to her. The coat's return among the dead marks her fate. It singles out one character from the faceless mass of victims.",
-  "approach": "variation",
-  "also": [
-   "attraction"
-  ],
-  "intent": [
-   "affective",
-   "narrative"
-  ],
-  "craft": [
-   "grading",
-   "character"
-  ],
-  "parameter": [
-   "Grading ▸ Color scheme",
-   "Grading ▸ Saturation",
-   "Character ▸ Color"
-  ],
-  "preset": [],
-  "effect_type": [
-   "perceptual",
-   "affective",
-   "cognitive"
-  ],
-  "reach": [
-   "between-sequences"
-  ],
-  "entry_point": [
-   "unknown"
-  ],
-  "source": "shimamura2013psychocinematics",
-  "source_also": "",
-  "location": "Matching Action (mise en scène and attention)",
-  "quote": "In one striking scene, Spielberg picks out a small girl in the chaos of Krakéw’s ghetto by depicting her red coat in full color against the monochrome background. […]",
-  "image": "assets/stills/variation-10.jpg",
-  "credit": "Frame from Schindler's List (1993), from a YouTube clip at 1:40.",
-  "credit_html": "Frame from Schindler&#x27;s List (1993), from a <a href=\"https://youtu.be/h0t8hJvgzi0?t=100\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:40.",
-  "clips": [
-   {
-    "video": "h0t8hJvgzi0",
-    "start": 100
-   }
-  ],
-  "plot": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives from the Nazis while they worked as slaves in his factory during World War II.",
-  "tmdb": "movie/424"
- },
- {
   "did": "D118",
   "id": "difference-01",
   "film": "Citizen Kane",
@@ -7261,6 +7207,69 @@
   "clips": [],
   "plot": "A high school teacher meets his match in an over-achieving student politician.",
   "tmdb": "movie/9451"
+ },
+ {
+  "did": "D117",
+  "id": "attraction-10",
+  "film": "Schindler's List",
+  "year": "1993",
+  "film_note": "",
+  "scene": "The liquidation of the Krakow ghetto is shown in black and white, but a small girl in a red coat is shown in colour. In a later scene her coat is glimpsed among a pile of dead bodies.",
+  "decision": "The filmmakers render the girl's coat alone in full red against the monochrome image. The same coat returns later on a pile of corpses.",
+  "effect": "The colour contrast singles her out of the chaotic crowd and speeds gaze to her. The coat's return among the dead marks her fate. It singles out one character from the faceless mass of victims.",
+  "approach": "attraction",
+  "also": [
+   "difference",
+   "repetition"
+  ],
+  "intent": [
+   "narrative"
+  ],
+  "craft": [
+   "grading",
+   "character"
+  ],
+  "parameter": [
+   "Grading ▸ Color scheme",
+   "Grading ▸ Saturation",
+   "Character ▸ Color"
+  ],
+  "preset": [
+   "Character ▸ Color ▸ Red",
+   "Grading ▸ Color scheme ▸ Monochromatic with selective red",
+   "Grading ▸ Saturation ▸ Desaturated background, red coat in full color"
+  ],
+  "effect_type": [
+   "perceptual",
+   "affective",
+   "cognitive"
+  ],
+  "reach": [
+   "frame",
+   "between-sequences"
+  ],
+  "entry_point": [
+   "unknown"
+  ],
+  "source": "shimamura2013psychocinematics",
+  "source_also": "",
+  "location": "Matching Action (mise en scène and attention)",
+  "quote": "In one striking scene, Spielberg picks out a small girl in the chaos of Krakéw’s ghetto by depicting her red coat in full color against the monochrome background. […]",
+  "image": "assets/stills/attraction-10.jpg",
+  "credit": "Frames from Schindler's List (1993), from a YouTube clip at 1:41 and a YouTube clip at 0:27.",
+  "credit_html": "Frames from Schindler&#x27;s List (1993), from a <a href=\"https://youtu.be/4uV22bzuTEk?t=101\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:41 and a <a href=\"https://youtu.be/ZY6fASwUJ2Y?t=27\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:27.",
+  "clips": [
+   {
+    "video": "4uV22bzuTEk",
+    "start": 101
+   },
+   {
+    "video": "ZY6fASwUJ2Y",
+    "start": 27
+   }
+  ],
+  "plot": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives from the Nazis while they worked as slaves in his factory during World War II.",
+  "tmdb": "movie/424"
  },
  {
   "did": "D145",
