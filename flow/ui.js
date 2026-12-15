@@ -19,6 +19,25 @@ function init() {
 	document.addEventListener("keydown", function (e) {
 		if (e.key === "Escape") closeLightbox();
 	});
+	openFromHash();
+	window.addEventListener("hashchange", openFromHash);
+}
+
+// The address names the open decision (#foreshadowing-08), as the gallery does, so a
+// decision seen here can be linked to and reopened.
+function sceneByKey(k) {
+	for (var i = 0; i < SCENES.length; i++) if (SCENES[i].key === k) return SCENES[i];
+	return null;
+}
+
+function openFromHash() {
+	var s = sceneByKey(decodeURIComponent(location.hash.slice(1)));
+	if (s) openDecision(s);
+}
+
+function setAddress(s) {
+	var want = s ? "#" + s.key : location.pathname + location.search;
+	if (s ? location.hash !== want : location.hash) history.replaceState(null, "", want);
 }
 
 function setPanelWidth(px) {
@@ -152,6 +171,7 @@ function clearSelection() {
 		markAll("sel", function () { return false; });
 	}
 	document.getElementById("panel-body").innerHTML = "";
+	setAddress(null);
 }
 
 function touches(b, set) {
@@ -420,6 +440,7 @@ function toggleDetails() {
 
 function listScenes(title, sub, scenes) {
 	var p = panel();
+	setAddress(null);
 	scenes.forEach(function (s) {
 		var d = document.createElement("div");
 		d.className = "scene";
@@ -455,6 +476,7 @@ function chips(s) {
 
 function showScene(s, backTitle, backSub, backScenes) {
 	var p = panel();
+	setAddress(s);
 	if (backTitle) {
 		var b = h("span", "back", "\u2039 Back");
 		b.onclick = function (e) {
