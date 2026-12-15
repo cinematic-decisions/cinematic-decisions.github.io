@@ -4050,10 +4050,12 @@
   "approach": "gradation",
   "also": [
    "variation",
-   "symbolism"
+   "symbolism",
+   "adherence",
+   "deviation"
   ],
   "intent": [
-   "affective",
+   "narrative",
    "aesthetic"
   ],
   "craft": [
@@ -4063,10 +4065,12 @@
    "Character ▸ Condition",
    "Character ▸ Color"
   ],
-  "preset": [],
+  "preset": [
+   "Character ▸ Color ▸ Black",
+   "Character ▸ Condition ▸ Clean → Dirty, bloody, and wrinkled"
+  ],
   "effect_type": [
-   "cognitive",
-   "affective"
+   "cognitive"
   ],
   "reach": [
    "film"
@@ -4079,24 +4083,24 @@
   "location": "Answer on the opening coffee shop and the black suits",
   "quote": "I also liked developing my own personal mythology by having the first scene in a coffee shop and the second with Jules and Vincent in black suits, like the gangsters in _Reservoir Dogs._ It’s like wearing armor, when you see […]",
   "image": "assets/stills/gradation-02.jpg",
-  "credit": "Frames from Pulp Fiction (1994), composed by the authors. Frames from a YouTube clip at 1:30, a YouTube clip at 1:32, a YouTube clip at 0:09, and a YouTube clip at 0:40.",
-  "credit_html": "Frames from Pulp Fiction (1994), composed by the authors. Frames from a <a href=\"https://youtu.be/qo5jnBJvGUs?t=90\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:30, a <a href=\"https://youtu.be/LBBni_-tMNs?t=92\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:32, a <a href=\"https://youtu.be/idV4GQRflHM?t=9\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:09, and a <a href=\"https://youtu.be/YDiRZ2xx9xI?t=40\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:40.",
+  "credit": "Frames from Pulp Fiction (1994), composed by the authors. Frames from a YouTube clip at 0:31, a YouTube clip at 1:03, a YouTube clip at 0:10, and a YouTube clip at 0:29.",
+  "credit_html": "Frames from Pulp Fiction (1994), composed by the authors. Frames from a <a href=\"https://youtu.be/qo5jnBJvGUs?t=31\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:31, a <a href=\"https://youtu.be/LBBni_-tMNs?t=63\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:03, a <a href=\"https://youtu.be/idV4GQRflHM?t=10\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:10, and a <a href=\"https://youtu.be/YDiRZ2xx9xI?t=29\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:29.",
   "clips": [
    {
     "video": "qo5jnBJvGUs",
-    "start": 90
+    "start": 31
    },
    {
     "video": "LBBni_-tMNs",
-    "start": 92
+    "start": 63
    },
    {
     "video": "idV4GQRflHM",
-    "start": 9
+    "start": 10
    },
    {
     "video": "YDiRZ2xx9xI",
-    "start": 40
+    "start": 29
    }
   ],
   "plot": "A burger-loving hit man, his philosophical partner, a drug-addled gangster's moll and a washed-up boxer converge in this sprawling, comedic crime caper. Their adventures unfurl in three stories that ingeniously trip back and forth in time.",
