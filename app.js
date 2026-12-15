@@ -103,7 +103,7 @@ function openDetail(id) {
   const tag = (cls, xs) => [].concat(xs).filter((x) => x !== 'unknown').map((x) => `<span class="chip ${cls}">${ic(cls, x)}${cap(x)}</span>`).join(' ');
   dlg.innerHTML = `<button type="button" class="close" aria-label="Close">×</button><div class="detail">
     <div class="shotcol"><div class="shot">${d.image ? `<img src="${d.image}" alt="${esc(d.film)}">` : '<span class="noframe">No frame yet</span>'}</div>
-    ${(d.clips || []).length ? `<div class="plays">${d.clips.map((c, k) => `<button type="button" class="play" data-v="${c.video}" data-s="${c.start}">▶ Play the scene${d.clips.length > 1 ? ` (clip ${k + 1})` : ''}</button>`).join('')}</div>` : ''}</div>
+    ${(d.clips || []).length ? `<div class="plays">${d.clips.map((c, k) => `<button type="button" class="play" data-v="${c.video}" data-s="${c.start}" data-e="${c.end || ''}">▶ Play the scene${d.clips.length > 1 ? ` (clip ${k + 1})` : ''}</button>`).join('')}</div>` : ''}</div>
     <div class="info">
       <h2><i>${esc(d.film)}</i>${d.year ? ` (${d.year})` : ''}</h2>${d.film_note ? `<p class="filmnote">${esc(d.film_note)}</p>` : ''}
       <dl>
@@ -123,7 +123,7 @@ function openDetail(id) {
       ${d.credit_html ? `<p class="credit">${d.credit_html} Reproduced for scholarly analysis.</p>` : ''}
     </div></div>`;
   dlg.querySelectorAll('.play').forEach((b) => b.addEventListener('click', () => {
-    $('.shot', dlg).innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.v}?start=${b.dataset.s}&autoplay=1&rel=0" title="${esc(d.film)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+    $('.shot', dlg).innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.v}?start=${b.dataset.s}${b.dataset.e ? `&end=${b.dataset.e}` : ''}&autoplay=1&rel=0" title="${esc(d.film)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
   }));
   if (!dlg.open) dlg.showModal();
   $('.close', dlg).addEventListener('click', () => dlg.close());

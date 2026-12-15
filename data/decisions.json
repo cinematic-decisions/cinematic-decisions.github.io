@@ -8894,7 +8894,8 @@
    "Camera ▸ Stabilization"
   ],
   "preset": [
-   "Camera ▸ Camera movement ▸ Pan"
+   "Camera ▸ Camera movement ▸ Pan",
+   "Camera ▸ Stabilization ▸ Unstabilized"
   ],
   "effect_type": [
    "perceptual",
@@ -8911,12 +8912,13 @@
   "location": "Paragraph on the handheld camera's independent path (two cops stop the car)",
   "quote": "When the cops are gunned down and Faron runs back to the car, the camera stays behind to film the car speeding away, and then pans to linger on the two dead cops. […]",
   "image": "assets/stills/deviation-06.jpg",
-  "credit": "Frame from Children of Men (2006), from a YouTube clip at 4:05.",
-  "credit_html": "Frame from Children of Men (2006), from a <a href=\"https://youtu.be/pOyAXPn1V9k?t=245\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:05.",
+  "credit": "Frame from Children of Men (2006), from a YouTube clip at 4:05. Scene from a YouTube clip between 3:23 and 4:06.",
+  "credit_html": "Frame from Children of Men (2006), from a <a href=\"https://youtu.be/pOyAXPn1V9k?t=245\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:05. Scene from a <a href=\"https://youtu.be/pOyAXPn1V9k?t=203\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> between 3:23 and 4:06.",
   "clips": [
    {
     "video": "pOyAXPn1V9k",
-    "start": 245
+    "start": 203,
+    "end": 246
    }
   ],
   "plot": "In 2027, in a chaotic world in which humans can no longer procreate, a former activist agrees to help transport a miraculously pregnant woman to a sanctuary at sea, where her child's birth may help scientists save the future of humankind.",
