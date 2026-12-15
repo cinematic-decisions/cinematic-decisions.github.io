@@ -2541,7 +2541,8 @@
   "effect": "The audience learns the rule in the exposition. It comes to associate the music and camera angle with the shark so completely that showing the shark becomes unnecessary. The music and angle alone trigger fear.",
   "approach": "repetition",
   "also": [
-   "subjectivity"
+   "subjectivity",
+   "symbolism"
   ],
   "intent": [
    "affective",
@@ -2557,7 +2558,12 @@
    "Camera ▸ Camera movement",
    "Camera ▸ Camera movement speed"
   ],
-  "preset": [],
+  "preset": [
+   "Camera ▸ Camera angle ▸ Low",
+   "Camera ▸ Camera movement ▸ Track",
+   "Camera ▸ Camera movement speed ▸ Slow",
+   "Music ▸ Mood ▸ Ominous"
+  ],
   "effect_type": [
    "cognitive",
    "affective"
@@ -5458,8 +5464,7 @@
    "repetition"
   ],
   "intent": [
-   "narrative",
-   "affective"
+   "narrative"
   ],
   "craft": [
    "camera",
@@ -5474,6 +5479,8 @@
    "Lighting ▸ Screen presence"
   ],
   "preset": [
+   "Lighting ▸ Direction ▸ Back",
+   "Lighting ▸ Screen presence ▸ Onscreen",
    "Camera ▸ Camera angle ▸ Low",
    "Camera ▸ Shot size ▸ Medium close-up"
   ],
@@ -5491,12 +5498,16 @@
   "location": "FLARES / attachment",
   "quote": "The flare in this shot serves the dual purpose of signaling that the story has come full circle by visually recalling the opening of the film (a point reinforced by the nearly identical location and the repetition of the musical […]",
   "image": "assets/stills/variation-01.jpg",
-  "credit": "Frames from Far from the Madding Crowd (2015), composed by the authors. Scene from a YouTube clip.",
-  "credit_html": "Frames from Far from the Madding Crowd (2015), composed by the authors. Scene from a <a href=\"https://youtu.be/vp5paVxoNbw\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "credit": "Frames from Far from the Madding Crowd (2015) at 0:07 of a YouTube upload of the opening and at 2:17 of a 'Confession of love' clip, composed by the authors. Scene from a YouTube clip at 0:00. Scene from a YouTube clip at 2:00.",
+  "credit_html": "Frames from Far from the Madding Crowd (2015) at 0:07 of a YouTube upload of the opening and at 2:17 of a &#x27;Confession of love&#x27; clip, composed by the authors. Scene from a <a href=\"https://youtu.be/--xnZi3PxMo?t=0\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:00. Scene from a <a href=\"https://youtu.be/vp5paVxoNbw?t=120\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:00.",
   "clips": [
    {
-    "video": "vp5paVxoNbw",
+    "video": "--xnZi3PxMo",
     "start": 0
+   },
+   {
+    "video": "vp5paVxoNbw",
+    "start": 120
    }
   ],
   "plot": "In Victorian England, the independent and headstrong Bathsheba Everdene attracts three very different suitors: Gabriel Oak, a hardworking young sheep farmer; Frank Troy, a handsome and reckless Sergeant; and William Boldwood, a prosperous and mature bachelor.",
