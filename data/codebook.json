@@ -286,7 +286,7 @@
  {
   "id": "craft",
   "name": "Craft",
-  "question": "What does the director operate on?",
+  "question": "What is controlled and how?",
   "definition": "**A craft is an activity through which a film is made** — what a crew manipulates (distinct from `craft_approach`, how you use it). The dimension has two levels. A **craft area** is one of the four divisions of film style; a **craft subarea** is one thing within an area that the director gives directions to. The nine subareas are the coded values; a row is never tagged with an area. Crafts overlap and constrain one another rather than sitting in non-overlapping lanes (a set piece can push actor spacing; a lit prop is both a light source and set dressing) — hence `craft`, not `channel`, which implies lanes that do not touch (`dimension` was rejected here for the same reason, and is used in this codebook only for the classification blocks, never for the crafts). One dimension shared by the cascade and the landscape. Rooted in Cutting's *\"staging, framing, editing, sound, focus, and color\"*, extended by the directing side.",
   "codes": [
    {
