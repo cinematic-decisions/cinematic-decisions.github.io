@@ -1400,8 +1400,8 @@
   "location": "[13:48]-[14:31]",
   "quote": "And dimmer in the hallway where Jamie leaves there, cowering. […]",
   "image": "assets/stills/privilege-08.jpg",
-  "credit": "Frame from Halloween (1978), from a Binge Society clip on YouTube. Scene from a YouTube clip at 1:54.",
-  "credit_html": "Frame from Halloween (1978), from a Binge Society clip on YouTube. Scene from a <a href=\"https://youtu.be/k2BWofSEas8?t=114\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:54.",
+  "credit": "Frames from Halloween (1978) at 1:54 and 1:58 of a Binge Society clip on YouTube, composed by the authors. Scene from a YouTube clip at 1:54.",
+  "credit_html": "Frames from Halloween (1978) at 1:54 and 1:58 of a Binge Society clip on YouTube, composed by the authors. Scene from a <a href=\"https://youtu.be/k2BWofSEas8?t=114\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:54.",
   "clips": [
    {
     "video": "k2BWofSEas8",
@@ -6163,10 +6163,10 @@
   "effect": "The jarring change in apparent distance turns their awkwardness and emotional distance into physical space.",
   "approach": "difference",
   "also": [
-   "abstraction"
+   "abstraction",
+   "symbolism"
   ],
   "intent": [
-   "affective",
    "narrative"
   ],
   "craft": [
@@ -6175,19 +6175,24 @@
   ],
   "parameter": [
    "Camera ▸ Camera angle",
-   "Camera ▸ Field of view",
    "Camera ▸ Position",
+   "Camera ▸ Distance",
+   "Camera ▸ Field of view",
    "Editing ▸ Order"
   ],
   "preset": [
    "Camera ▸ Camera angle ▸ High",
-   "Camera ▸ Field of view ▸ Wide"
+   "Camera ▸ Position ▸ External reverse",
+   "Camera ▸ Distance ▸ Near foreground subject, distant background subject",
+   "Camera ▸ Field of view ▸ Wide",
+   "Editing ▸ Order ▸ High-angle shot → Wide-angle over-the-shoulder shots"
   ],
   "effect_type": [
    "perceptual",
    "cognitive"
   ],
   "reach": [
+   "frame",
    "between-shots"
   ],
   "entry_point": [
@@ -6198,12 +6203,12 @@
   "location": "Space / awkwardness",
   "quote": "the composition of the high-angle shot is designed to minimize depth, and establish both characters as essentially the same size, while the over-the-shoulder shots exaggerate the distance between them, and, by placing one character close to the camera and the […]",
   "image": "assets/stills/difference-05.jpg",
-  "credit": "Frames from Me and Earl and the Dying Girl (2015), composed by the authors. Scene from a YouTube clip.",
-  "credit_html": "Frames from Me and Earl and the Dying Girl (2015), composed by the authors. Scene from a <a href=\"https://youtu.be/ikTeRazhEFg\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "credit": "Frames from Me and Earl and the Dying Girl (2015) at 0:32, 0:43 and 0:51, composed by the authors. Scene from a YouTube clip at 0:32.",
+  "credit_html": "Frames from Me and Earl and the Dying Girl (2015) at 0:32, 0:43 and 0:51, composed by the authors. Scene from a <a href=\"https://youtu.be/ikTeRazhEFg?t=32\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:32.",
   "clips": [
    {
     "video": "ikTeRazhEFg",
-    "start": 0
+    "start": 32
    }
   ],
   "plot": "Greg is coasting through senior year of high school as anonymously as possible, avoiding social interactions like the plague while secretly making spirited, bizarre films with Earl, his only friend. But both his anonymity and friendship threaten to unravel when his mother forces him to befriend a classmate with leukemia.",
@@ -6464,8 +6469,8 @@
   "location": "Mise-en-scène, narrative and the breathing body",
   "quote": "Suddenly, the static framing of the image is affected by Bess’s breathing: it slips slightly out of focus and then recovers composure. […]",
   "image": "assets/stills/subjectivity-01.jpg",
-  "credit": "Frames from Breaking the Waves (1996), composed by the authors. Frames from a YouTube clip at 0:05.",
-  "credit_html": "Frames from Breaking the Waves (1996), composed by the authors. Frames from a <a href=\"https://youtu.be/bfe-HkIz2y8?t=5\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:05.",
+  "credit": "Frames from Breaking the Waves (1996) at 0:05, 0:06 and 0:07, composed by the authors. Frames from a YouTube clip at 0:05.",
+  "credit_html": "Frames from Breaking the Waves (1996) at 0:05, 0:06 and 0:07, composed by the authors. Frames from a <a href=\"https://youtu.be/bfe-HkIz2y8?t=5\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:05.",
   "clips": [
    {
     "video": "bfe-HkIz2y8",
