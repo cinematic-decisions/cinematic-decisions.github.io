@@ -103,12 +103,13 @@ function openDetail(id) {
   const tag = (cls, xs) => [].concat(xs).filter((x) => x !== 'unknown').map((x) => `<span class="chip ${cls}">${ic(cls, x)}${cap(x)}</span>`).join(' ');
   dlg.innerHTML = `<button type="button" class="close" aria-label="Close">×</button><div class="detail">
     <div class="shotcol"><div class="shot">${d.image ? `<img src="${d.image}" alt="${esc(d.film)}">` : '<span class="noframe">No frame yet</span>'}</div>
-    ${(d.clips || []).length ? `<div class="plays">${d.clips.map((c, k) => `<button type="button" class="play" data-v="${c.video}" data-s="${c.start}" data-e="${c.end || ''}">▶ Play the scene${d.clips.length > 1 ? ` (clip ${k + 1})` : ''}</button>`).join('')}</div>` : ''}</div>
+    </div>
     <div class="info">
       <h2><i>${esc(d.film)}</i>${d.year ? ` (${d.year})` : ''}</h2>${d.film_note ? `<p class="filmnote">${esc(d.film_note)}</p>` : ''}
       <dl>
         ${row('Film', d.plot ? `${esc(d.plot)} <span class="tmdb">(${d.tmdb ? `<a href="https://www.themoviedb.org/${d.tmdb}" target="_blank" rel="noopener">TMDB</a>` : 'TMDB'})</span>` : '')}
         ${row('Scene', esc(d.scene))}
+        ${row('Video', (d.clips || []).map((c, k) => `<button type="button" class="play" data-v="${c.video}" data-s="${c.start}" data-e="${c.end || ''}">▶ Play${d.clips.length > 1 ? ` clip ${k + 1}` : ''}</button>`).join(' '))}
         ${row('Decision', esc(d.decision))}
         ${row('Effect', esc(d.effect))}
         ${row('Intent', tag('intent', d.intent))}
@@ -122,7 +123,15 @@ function openDetail(id) {
       ${d.quote ? `<blockquote>“${esc(d.quote)}”</blockquote>` : ''}
       ${d.credit_html ? `<p class="credit">${d.credit_html} Reproduced for scholarly analysis.</p>` : ''}
     </div></div>`;
-  dlg.querySelectorAll('.play').forEach((b) => b.addEventListener('click', () => {
+  // The scene plays where the frame was; pressing the playing button again brings the frame back.
+  const frame = $('.shot', dlg).innerHTML;
+  const plays = [...dlg.querySelectorAll('.play')];
+  const labels = plays.map((b) => b.textContent);
+  plays.forEach((b, k) => b.addEventListener('click', () => {
+    const on = b.classList.contains('on');
+    plays.forEach((x, j) => { x.classList.remove('on'); x.textContent = labels[j]; });
+    if (on) { $('.shot', dlg).innerHTML = frame; return; }
+    b.classList.add('on'); b.textContent = '■ Show frame';
     $('.shot', dlg).innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.v}?start=${b.dataset.s}${b.dataset.e ? `&end=${b.dataset.e}` : ''}&autoplay=1&rel=0" title="${esc(d.film)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
   }));
   if (!dlg.open) dlg.showModal();
