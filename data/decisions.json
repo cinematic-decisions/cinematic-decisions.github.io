@@ -8054,18 +8054,24 @@
   ],
   "craft": [
    "camera",
-   "setting"
+   "setting",
+   "voice"
   ],
   "parameter": [
    "Camera ▸ Camera movement",
    "Setting ▸ Type"
   ],
-  "preset": [],
+  "preset": [
+   "Setting ▸ Type ▸ Leg cast, shattered press camera, photographs, cameras, flashbulbs, framed negative, magazines",
+   "Camera ▸ Camera movement ▸ Pan",
+   "Camera ▸ Camera movement ▸ Track"
+  ],
   "effect_type": [
    "cognitive"
   ],
   "reach": [
-   "shot"
+   "shot",
+   "between-sequences"
   ],
   "entry_point": [
    "unknown"
@@ -8075,12 +8081,12 @@
   "location": "Chapter 3, The Viewer's Activity, section 'Believing and Seeing'",
   "quote": "Track left to reveal his leg in a cast. (How did the leg get injured?) Then to a shattered press camera. (He’s a photographer. […]",
   "image": "assets/stills/abstraction-08.jpg",
-  "credit": "Frame from Rear Window (1954), from a YouTube clip at 2:32.",
-  "credit_html": "Frame from Rear Window (1954), from a <a href=\"https://youtu.be/I5It0nmoYE4?t=152\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:32.",
+  "credit": "Frame from Rear Window (1954), from a YouTube clip at 2:32. Scene from a YouTube clip at 2:26.",
+  "credit_html": "Frame from Rear Window (1954), from a <a href=\"https://youtu.be/I5It0nmoYE4?t=152\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:32. Scene from a <a href=\"https://youtu.be/I5It0nmoYE4?t=146\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:26.",
   "clips": [
    {
     "video": "I5It0nmoYE4",
-    "start": 152
+    "start": 146
    }
   ],
   "plot": "A wheelchair-bound photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder.",
