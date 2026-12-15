@@ -7913,22 +7913,25 @@
   "effect": "The film shows nothing explicit. The audience still understands that Elsie is the killer's latest victim, and it is shattering.",
   "approach": "abstraction",
   "also": [
-   "symbolism",
-   "concealment"
+   "symbolism"
   ],
   "intent": [
    "narrative",
    "affective"
   ],
   "craft": [
+   "setting",
    "editing",
-   "setting"
+   "voice"
   ],
   "parameter": [
    "Editing ▸ Order",
    "Setting ▸ Type"
   ],
-  "preset": [],
+  "preset": [
+   "Setting ▸ Type ▸ Empty chair, ball, balloon",
+   "Editing ▸ Order ▸ Mother calling → Empty staircase → Empty attic → Empty chair → Ball → Balloon"
+  ],
   "effect_type": [
    "cognitive",
    "affective"
@@ -7946,7 +7949,12 @@
   "image": "",
   "credit": "",
   "credit_html": "",
-  "clips": [],
+  "clips": [
+   {
+    "video": "r88MRozUxIE",
+    "start": 0
+   }
+  ],
   "plot": "In this classic German thriller, Hans Beckert, a serial killer who preys on children, becomes the focus of a massive Berlin police manhunt. Beckert's heinous crimes are so repellant and disruptive to city life that he is even targeted by others in the seedy underworld network. With both cops and criminals in pursuit, the murderer soon realizes that people are on his trail, sending him into a tense, panicked attempt to escape justice.",
   "tmdb": "movie/832"
  },
