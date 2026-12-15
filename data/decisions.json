@@ -1996,7 +1996,9 @@
   "parameter": [
    "Editing ▸ Order"
   ],
-  "preset": [],
+  "preset": [
+   "Editing ▸ Order ▸ Main plot → Secondary subplot → Main plot"
+  ],
   "effect_type": [
    "affective",
    "perceptual"
