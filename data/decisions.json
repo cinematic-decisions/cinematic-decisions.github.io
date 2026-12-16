@@ -7438,12 +7438,14 @@
   "film": "The Little Foxes",
   "year": "1941",
   "film_note": "",
-  "scene": "Horace has a heart attack. Regina refuses to fetch his medicine and sits motionless facing the camera. He staggers to the stairs and collapses behind her, dark and out of focus. Only when she rises and runs to him does the focus shift to show him clearly.",
-  "decision": "The rest of the film is shot in deep focus. Here Wyler and Toland keep the background soft and dark during Horace's collapse and hold on the immobile Regina in the foreground. They rack focus to the staircase only once he has lost consciousness and she turns.",
-  "effect": "The crucial action is all but indiscernible. The viewer feels extra anxiety and wants to push Regina aside to see. The film holds back the clear view of the outcome until she moves.",
+  "scene": "Horace has a heart attack. Regina refuses to fetch his medicine and sits motionless facing the camera. He staggers to the stairs and collapses behind her. Only when she rises and runs to him is he shown clearly.",
+  "decision": "Wyler and Toland depart from the film's predominantly deep-focus style by keeping Regina in sharp focus while Horace collapses in the dark, out-of-focus background. Only after Horace loses consciousness and Regina rises do they rack focus to reveal him clearly. The choice originated from a physical limitation of Herbert Marshall, the actor playing Horace, which required a double on the stairs.",
+  "effect": "The crucial action is all but indiscernible. The viewer feels extra anxiety and wants to push Regina aside to see. Holding focus on her emphasizes her stern indifference, and the contrast with the film's deep-focus style marks the moment as a crisis.",
   "approach": "suspension",
   "also": [
    "release",
+   "attraction",
+   "difference",
    "deviation"
   ],
   "intent": [
@@ -7458,36 +7460,44 @@
   "parameter": [
    "Camera ▸ Focus",
    "Camera ▸ Depth of field",
+   "Camera ▸ Camera movement",
    "Character ▸ Depth",
    "Character ▸ Movement",
-   "Lighting ▸ Intensity",
-   "Character ▸ Body orientation"
+   "Character ▸ Body orientation",
+   "Lighting ▸ Intensity"
   ],
   "preset": [
-   "Camera ▸ Focus ▸ Foreground",
-   "Camera ▸ Focus ▸ Background"
+   "Camera ▸ Focus ▸ Foreground → Background",
+   "Camera ▸ Depth of field ▸ Shallow",
+   "Camera ▸ Camera movement ▸ Static",
+   "Character ▸ Depth ▸ Foreground (Regina), Background (Horace)",
+   "Character ▸ Movement ▸ Still → Moving",
+   "Character ▸ Body orientation ▸ Front",
+   "Lighting ▸ Intensity ▸ Low (background)"
   ],
   "effect_type": [
+   "affective",
    "perceptual",
-   "affective"
+   "cognitive"
   ],
   "reach": [
-   "shot"
+   "shot",
+   "film"
   ],
   "entry_point": [
-   "unknown"
+   "constraint"
   ],
   "source": "bordwell2018style",
   "source_also": "",
-  "location": "Chapter 3, Bazin section (Figs. 3.25-3.29)",
+  "location": "Chapter 3, pp. 65–67 (Figs. 3.25-3.29); Afterword, p. 283 (Fig. A.7)",
   "quote": "As Regina sits unmoving, facing the audience, Horace can be glimpsed collapsing on the steps in the background; he is in darkness, and his figure is out of focus (Fig. 3.27). […]",
   "image": "assets/stills/suspension-06.jpg",
-  "credit": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 77, fig. 3.27. Scene from a YouTube clip.",
-  "credit_html": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 77, fig. 3.27. Scene from a <a href=\"https://youtu.be/b7aEQCIGxrA\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "credit": "Frames from The Little Foxes (1941), from a YouTube clip at 2:45 and 3:10 and a YouTube clip at 3:16. Scene from a YouTube clip at 1:43.",
+  "credit_html": "Frames from The Little Foxes (1941), from a <a href=\"https://youtu.be/8D-PIVA0-ss?t=165\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:45 and 3:10 and a <a href=\"https://youtu.be/b7aEQCIGxrA?t=196\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 3:16. Scene from a <a href=\"https://youtu.be/b7aEQCIGxrA?t=103\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:43.",
   "clips": [
    {
     "video": "b7aEQCIGxrA",
-    "start": 0
+    "start": 103
    }
   ],
   "plot": "In 1900, a clan attempts to strike a deal with a Chicago industrialist to get him to build cotton mills in their Deep South town.",
@@ -8354,63 +8364,8 @@
   "tmdb": "movie/16869"
  },
  {
-  "did": "D170",
-  "id": "deviation-01",
-  "film": "The Little Foxes",
-  "year": "1941",
-  "film_note": "",
-  "scene": "This is the staircase scene. Regina refuses to fetch Horace's medicine. He staggers out of the parlor behind her and collapses on the stairs. She sits motionless on the settee in the foreground.",
-  "decision": "Wyler keeps a fixed shot focused on Regina's face in the foreground. He lets Horace's collapse play in the dim, out-of-focus background. A double takes over on the stairs after Herbert Marshall briefly leaves the frame. Wyler does not use the film's usual Toland deep focus, and he does not cut between the two. He puts a crucial story event in the plane that is normally left soft because it is inconsequential.",
-  "effect": "The shot contrasts with the film's predominantly deep-focus style, and this marks the moment as a crisis. Holding focus on Regina emphasises her stern indifference. The blurred husband makes the audience squint. They feel they are seeing something they were not supposed to see.",
-  "approach": "deviation",
-  "also": [
-   "attraction"
-  ],
-  "intent": [
-   "affective",
-   "narrative"
-  ],
-  "craft": [
-   "camera",
-   "character"
-  ],
-  "parameter": [
-   "Camera ▸ Focus",
-   "Camera ▸ Depth of field",
-   "Camera ▸ Camera movement",
-   "Character ▸ Depth"
-  ],
-  "preset": [],
-  "effect_type": [
-   "perceptual",
-   "affective",
-   "cognitive"
-  ],
-  "reach": [
-   "film"
-  ],
-  "entry_point": [
-   "constraint"
-  ],
-  "source": "bordwell2018style",
-  "source_also": "",
-  "location": "Afterword, 'Schemas as solutions' (Figs. A.7-A.10)",
-  "quote": "But this choice provided an expressive contrast to the predominantly deep-focus style of the film. […]",
-  "image": "assets/stills/deviation-01.jpg",
-  "credit": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 293, fig. A.7. Scene from a YouTube clip at 1:50.",
-  "credit_html": "Frame from The Little Foxes (1941), as reproduced in Bordwell (2018), p. 293, fig. A.7. Scene from a <a href=\"https://youtu.be/8D-PIVA0-ss?t=110\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:50.",
-  "clips": [
-   {
-    "video": "8D-PIVA0-ss",
-    "start": 110
-   }
-  ],
-  "plot": "In 1900, a clan attempts to strike a deal with a Chicago industrialist to get him to build cotton mills in their Deep South town.",
-  "tmdb": "movie/43802"
- },
- {
   "did": "D172",
-  "id": "deviation-02",
+  "id": "deviation-01",
   "film": "Oldboy",
   "year": "2003",
   "film_note": "",
@@ -8451,7 +8406,7 @@
   "source_also": "",
   "location": "[05:58]",
   "quote": "By the time the first act is over, we are moving in sync with his rhythm. […]",
-  "image": "assets/stills/deviation-02.jpg",
+  "image": "assets/stills/deviation-01.jpg",
   "credit": "Frame from Oldboy (2003), from a YouTube clip at 6:30. Scene from a YouTube clip.",
   "credit_html": "Frame from Oldboy (2003), from a <a href=\"https://youtu.be/AlSvvC74WY4?t=390\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 6:30. Scene from a <a href=\"https://youtu.be/gvQ7Z6ZCxTc\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
   "clips": [
@@ -8465,7 +8420,7 @@
  },
  {
   "did": "D173",
-  "id": "deviation-03",
+  "id": "deviation-02",
   "film": "The Godfather",
   "year": "1972",
   "film_note": "",
@@ -8510,7 +8465,7 @@
   "source_also": "",
   "location": "[03:43]",
   "quote": "I got a lot of criticism because they said, Well, you can't see Brando's eyes. […]",
-  "image": "assets/stills/deviation-03.jpg",
+  "image": "assets/stills/deviation-02.jpg",
   "credit": "Frame from The Godfather (1972), from a YouTube clip at 2:56. Scene from a YouTube clip.",
   "credit_html": "Frame from The Godfather (1972), from a <a href=\"https://youtu.be/MJRTKrU8YNs?t=176\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:56. Scene from a <a href=\"https://youtu.be/MJRTKrU8YNs\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
   "clips": [
@@ -8524,7 +8479,7 @@
  },
  {
   "did": "D174",
-  "id": "deviation-04",
+  "id": "deviation-03",
   "film": "Last Year at Marienbad",
   "year": "1961",
   "film_note": "",
@@ -8573,7 +8528,7 @@
  },
  {
   "did": "D175",
-  "id": "deviation-05",
+  "id": "deviation-04",
   "film": "Children of Men",
   "year": "2006",
   "film_note": "",
@@ -8613,7 +8568,7 @@
   "source_also": "",
   "location": "Paragraph on the handheld camera's independent path (two cops stop the car)",
   "quote": "When the cops are gunned down and Faron runs back to the car, the camera stays behind to film the car speeding away, and then pans to linger on the two dead cops. […]",
-  "image": "assets/stills/deviation-05.jpg",
+  "image": "assets/stills/deviation-04.jpg",
   "credit": "Frame from Children of Men (2006), from a YouTube clip at 4:05. Scene from a YouTube clip between 3:23 and 4:06.",
   "credit_html": "Frame from Children of Men (2006), from a <a href=\"https://youtu.be/pOyAXPn1V9k?t=245\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 4:05. Scene from a <a href=\"https://youtu.be/pOyAXPn1V9k?t=203\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> between 3:23 and 4:06.",
   "clips": [
@@ -8628,7 +8583,7 @@
  },
  {
   "did": "D176",
-  "id": "deviation-06",
+  "id": "deviation-05",
   "film": "Manhunter",
   "year": "1986",
   "film_note": "",
@@ -8666,7 +8621,7 @@
   "source_also": "",
   "location": "[17:14]-[17:46]",
   "quote": "Dahlaheid's house, the architecture of the whole place, there's nothing symmetrical. […]",
-  "image": "assets/stills/deviation-06.jpg",
+  "image": "assets/stills/deviation-05.jpg",
   "credit": "Frame from Manhunter (1986), from a YouTube clip at 2:35.",
   "credit_html": "Frame from Manhunter (1986), from a <a href=\"https://youtu.be/HKPN5Es-Ua4?t=155\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:35.",
   "clips": [
@@ -8680,7 +8635,7 @@
  },
  {
   "did": "D177",
-  "id": "deviation-07",
+  "id": "deviation-06",
   "film": "Last Year at Marienbad",
   "year": "1961",
   "film_note": "",
@@ -8727,7 +8682,7 @@
  },
  {
   "did": "D178",
-  "id": "deviation-08",
+  "id": "deviation-07",
   "film": "Citizen Kane",
   "year": "1941",
   "film_note": "",
@@ -8769,7 +8724,7 @@
   "source_also": "",
   "location": "Chapter 3, THE EVOLUTION OF FILM LANGUAGE, Fig. 3.21",
   "quote": "A 1930s decoupage-based director would have cut from Kane outside Susan's room, banging on the door, to Susan gasping in bed, and then to the glass and bottle. […]",
-  "image": "assets/stills/deviation-08.jpg",
+  "image": "assets/stills/deviation-07.jpg",
   "credit": "Frame from Citizen Kane (1941), as reproduced in Bordwell (2018), p. 74, fig. 3.21. Scene from a YouTube clip.",
   "credit_html": "Frame from Citizen Kane (1941), as reproduced in Bordwell (2018), p. 74, fig. 3.21. Scene from a <a href=\"https://youtu.be/J8homvzeQlg\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
   "clips": [
