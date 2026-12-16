@@ -6533,7 +6533,9 @@
   "parameter": [
    "Voice ▸ Intelligibility"
   ],
-  "preset": [],
+  "preset": [
+   "Voice ▸ Intelligibility ▸ Unintelligible (gibberish)"
+  ],
   "effect_type": [
    "affective",
    "cognitive"
@@ -6548,13 +6550,14 @@
   "source_also": "",
   "location": "[11:19]-[14:29]",
   "quote": "One of those things was, I felt like we weren't in young Deer Lady's POV enough... […]",
-  "image": "",
-  "credit": "",
-  "credit_html": "",
+  "image": "assets/stills/subjectivity-02.jpg",
+  "credit": "Frames from Reservation Dogs, Episode 303 \"Deer Lady\" (2023), final version as shown in a YouTube clip at 12:02 and 12:06. Scene from a YouTube clip between 11:37 and 12:21.",
+  "credit_html": "Frames from Reservation Dogs, Episode 303 &quot;Deer Lady&quot; (2023), final version as shown in a <a href=\"https://youtu.be/RoxarZ_eZlg?t=722\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 12:02 and 12:06. Scene from a <a href=\"https://youtu.be/RoxarZ_eZlg?t=697\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> between 11:37 and 12:21.",
   "clips": [
    {
     "video": "RoxarZ_eZlg",
-    "start": 679
+    "start": 697,
+    "end": 741
    }
   ],
   "plot": "Four Indigenous teenagers in rural Oklahoma steal, rob and save in order to get to the exotic, mysterious and faraway land of California.",
