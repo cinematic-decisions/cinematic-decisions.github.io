@@ -8493,12 +8493,12 @@
   "location": "[03:43]",
   "quote": "I got a lot of criticism because they said, Well, you can't see Brando's eyes. […]",
   "image": "assets/stills/deviation-03.jpg",
-  "credit": "Frame from The Godfather (1972), as reproduced in StudioBinder (2024) at 3:43, with the video's title label cropped out.",
-  "credit_html": "Frame from The Godfather (1972), as reproduced in StudioBinder (2024) at 3:43, with the video&#x27;s title label cropped out.",
+  "credit": "Frame from The Godfather (1972), as reproduced in StudioBinder (2024) at 3:43, with the video's title label cropped out. Scene from a YouTube clip.",
+  "credit_html": "Frame from The Godfather (1972), as reproduced in StudioBinder (2024) at 3:43, with the video&#x27;s title label cropped out. Scene from a <a href=\"https://youtu.be/MJRTKrU8YNs\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
   "clips": [
    {
-    "video": "_8J8zilgSIY",
-    "start": 223
+    "video": "MJRTKrU8YNs",
+    "start": 0
    }
   ],
   "plot": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
