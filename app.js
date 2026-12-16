@@ -265,7 +265,6 @@ function copyrightView() {
       <li>Only frames from the films are shown. Figures, diagrams, and annotations made by the authors of the sources are not reproduced. Where a frame carries our own marks, such as numbered tags or boxes, we added them for the analysis.</li>
       <li>Frames are shown at a reduced size of at most 640 pixels wide, enough to see the decision.</li>
       <li>Quotes are kept to one short sentence, with the location of the full passage in the source.</li>
-      <li>${D.length - D.filter((d) => d.image).length} decisions have no frame yet, because the images we had carried a source's own figure or a channel's marks, or were not frames of the film.</li>
     </ul>
     <p>If you hold rights to material shown here and want it changed or removed, <a href="mailto:hye-young.jo@colorado.edu">write to us</a>.</p>`;
 }
