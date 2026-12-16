@@ -275,7 +275,7 @@
   "approach": "objectivity",
   "also": [],
   "intent": [
-   "affective"
+   "narrative"
   ],
   "craft": [
    "music"
@@ -285,7 +285,11 @@
    "Music ▸ Style",
    "Music ▸ Diegesis"
   ],
-  "preset": [],
+  "preset": [
+   "Music ▸ Style ▸ Horror score",
+   "Music ▸ Mood ▸ Ominous",
+   "Music ▸ Diegesis ▸ Nondiegetic"
+  ],
   "effect_type": [
    "cognitive"
   ],
@@ -8293,13 +8297,17 @@
    "Setting ▸ Type",
    "Setting ▸ Scale"
   ],
-  "preset": [],
+  "preset": [
+   "Setting ▸ Type ▸ Calabash pipe",
+   "Setting ▸ Scale ▸ Small",
+   "Setting ▸ Scale ▸ Large"
+  ],
   "effect_type": [
    "affective",
    "cognitive"
   ],
   "reach": [
-   "between-shots"
+   "frame"
   ],
   "entry_point": [
    "reference"
