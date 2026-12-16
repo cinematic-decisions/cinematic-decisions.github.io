@@ -617,9 +617,9 @@
   "source_also": "",
   "location": "Royal S. Brown, 'Herrmann, Hitchcock, and the Music of the Irrational', Ambrose Chapel passage",
   "quote": "Given the two contrasting sections of the cue, one might expect that their alternation would fol¬ low the editing, which mixes shots of Doris Day waiting out¬ side the chapel with shots inside revealing the place where the kidnapped boy […]",
-  "image": "",
-  "credit": "",
-  "credit_html": "",
+  "image": "assets/stills/alternation-03.jpg",
+  "credit": "Frames from The Man Who Knew Too Much (1956), from a making-of documentary, from a YouTube clip at 14:01 and 14:15. No scene clip.",
+  "credit_html": "Frames from The Man Who Knew Too Much (1956), from a making-of documentary, from a <a href=\"https://youtu.be/UAA6DFY-Kd4?t=841\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 14:01 and 14:15. No scene clip.",
   "clips": [],
   "plot": "An American doctor and his wife, a former singing star, witness a murder while vacationing in Morocco, and are drawn into a twisting plot of international intrigue when their young son is kidnapped.",
   "tmdb": "movie/574"
@@ -2120,9 +2120,9 @@
   "source_also": "",
   "location": "34. Film Element: Visual Foreshadowing",
   "quote": "The brutal scene is foreshadowed earlier in the film in a shadow play. […]",
-  "image": "",
-  "credit": "",
-  "credit_html": "",
+  "image": "assets/stills/foreshadowing-02.jpg",
+  "credit": "Frame from The Piano (1993), from a Movieclips video on YouTube; the channel logo is cropped out.",
+  "credit_html": "Frame from The Piano (1993), from a Movieclips video on YouTube; the channel logo is cropped out.",
   "clips": [],
   "plot": "When an arranged marriage brings Ada and her spirited pre-teen daughter Flora to the wilderness of 19th-century New Zealand, she finds herself locked in a battle of wills with both her controlling husband and a rugged frontiersman to whom she develops a forbidden attraction.",
   "tmdb": "movie/713"
@@ -7433,10 +7433,16 @@
   "source_also": "",
   "location": "Chapter 14, Pedal Point; 01:13:24",
   "quote": "Henry Mancini composed a pedal-point figure for two synthesizers, set in the middle of the orchestra, to convey a feeling of anxiety while Gillian (Julie Andrews) and the audience wait to learn if her biopsy is negative or positive (see […]",
-  "image": "",
-  "credit": "",
-  "credit_html": "",
-  "clips": [],
+  "image": "assets/stills/suspension-05.jpg",
+  "credit": "Frames from That's Life! (1986), from a YouTube clip at 73:23 and 73:31. Scene from a YouTube clip between 73:16 and 74:00.",
+  "credit_html": "Frames from That&#x27;s Life! (1986), from a <a href=\"https://youtu.be/HbpqL1P1xeA?t=4403\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 73:23 and 73:31. Scene from a <a href=\"https://youtu.be/HbpqL1P1xeA?t=4396\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> between 73:16 and 74:00.",
+  "clips": [
+   {
+    "video": "HbpqL1P1xeA",
+    "start": 4396,
+    "end": 4440
+   }
+  ],
   "plot": "A wealthy architect struggles with a severe case of male menopause at the approach of his 60th birthday.",
   "tmdb": "movie/52961"
  },
@@ -8530,10 +8536,16 @@
   "source_also": "",
   "location": "Establishing Shot and Shot/Reverse-Shot Sequence",
   "quote": "As the conversation shifts to the standing man on the right a cut carries us to a close-up with the man framed in the same screen location and facing the same direction. […]",
-  "image": "",
-  "credit": "",
-  "credit_html": "",
-  "clips": [],
+  "image": "assets/stills/deviation-03.jpg",
+  "credit": "Frames from Last Year at Marienbad (1961), from a YouTube clip at 0:31, 0:35 and 0:56. Scene from a YouTube clip between 0:24 and 1:00.",
+  "credit_html": "Frames from Last Year at Marienbad (1961), from a <a href=\"https://youtu.be/Qd3UReES_QI?t=31\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:31, 0:35 and 0:56. Scene from a <a href=\"https://youtu.be/Qd3UReES_QI?t=24\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> between 0:24 and 1:00.",
+  "clips": [
+   {
+    "video": "Qd3UReES_QI",
+    "start": 24,
+    "end": 60
+   }
+  ],
   "plot": "At a weekend gathering, a man tells a woman that they had spent time there together a year prior. But, the woman has no recollection whatsoever and is convinced that he is simply fabricating the encounter. The more he speaks about their activities the previous year however, the more compelling he becomes. The question remains however – did they meet previously or not?",
   "tmdb": "movie/4024"
  },
