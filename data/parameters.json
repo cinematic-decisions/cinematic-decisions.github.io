@@ -462,6 +462,19 @@
  {
   "area": "Mise-en-scene",
   "subarea": "Lighting",
+  "group": "Form",
+  "name": "Shape",
+  "question": "How is the light shaped?",
+  "presets": [
+   "Slash",
+   "Window bars",
+   "Shaft"
+  ],
+  "operation": {}
+ },
+ {
+  "area": "Mise-en-scene",
+  "subarea": "Lighting",
   "group": "Color",
   "name": "Hue",
   "question": "What color is the light?",
@@ -515,19 +528,6 @@
   "operation": {
    "High": "e.g., 2:1 / 4:1 / 8:1–16:1"
   }
- },
- {
-  "area": "Mise-en-scene",
-  "subarea": "Lighting",
-  "group": "Form",
-  "name": "Shape",
-  "question": "How is the light shaped?",
-  "presets": [
-   "Slash",
-   "Window bars",
-   "Shaft"
-  ],
-  "operation": {}
  },
  {
   "area": "Cinematography",
