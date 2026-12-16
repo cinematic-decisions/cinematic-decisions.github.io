@@ -4225,9 +4225,7 @@
   "decision": "Richardson first sets a soft baseline with tungsten bulbs hung from the ceiling, diffused through two layers of muslin. As tension rises he adds harsher top lights and backlights, which raise contrast and pull the principal actors off the background. When the shootout starts, the light becomes even more directional through the smoke.",
   "effect": "The lighting escalates in step with the dramatic beats, so the growing tension can be seen.",
   "approach": "gradation",
-  "also": [
-   "variation"
-  ],
+  "also": [],
   "intent": [
    "affective"
   ],
@@ -4241,7 +4239,10 @@
   ],
   "preset": [
    "Lighting ▸ Direction ▸ Top",
-   "Lighting ▸ Direction ▸ Back"
+   "Lighting ▸ Direction ▸ Back",
+   "Lighting ▸ Quality ▸ Soft",
+   "Lighting ▸ Quality ▸ Hard",
+   "Lighting ▸ Intensity ratio ▸ Increasing contrast"
   ],
   "effect_type": [
    "affective",
@@ -4262,7 +4263,7 @@
   "credit_html": "",
   "clips": [
    {
-    "video": "7LFtoz9sERo",
+    "video": "a6IVkQ8-Lx8",
     "start": 0
    }
   ],
