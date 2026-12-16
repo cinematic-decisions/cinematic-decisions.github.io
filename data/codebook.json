@@ -43,7 +43,7 @@
   "id": "craft_approach",
   "name": "Approach",
   "question": "What strategy does the director use?",
-  "definition": "Ask what abstract relation the decision creates, whichever craft realizes it. An **element** is anything a craft puts into the film: something seen, something heard, or something structural such as a cut or a motif that returns. An approach names the relation that element is set in, and the second term of that relation is what the four groups divide: another element (including the element's own other occurrences), the real world, the story, or the viewer. Not the perceptual mechanism behind it, and not the craft itself.",
+  "definition": "Ask what abstract relation the decision creates, whichever craft realizes it. An **element** is anything a craft puts into the film: something seen, something heard, or something structural such as a cut or a motif that returns. An approach names the relation that element is set in, and the second term of that relation is what the four groups divide: another element (including the element's own other occurrences), a norm, the story, or the viewer. Not the perceptual mechanism behind it, and not the craft itself.",
   "codes": [
    {
     "id": "similarity",
@@ -207,7 +207,7 @@
    {
     "id": "norm",
     "label": "Norm",
-    "gloss": "what it is set against is what is usually so — the everyday world, social assumptions, or other artworks"
+    "gloss": "what it is set against is what is usually so, in filmmaking conventions, in everyday life, or in the film itself"
    },
    {
     "id": "story",
@@ -425,7 +425,7 @@
   "codes": [
    {
     "id": "frame",
-    "definition": "both elements are present at once, no time involved",
+    "definition": "a relationship established within a single frame, without the passage of time",
     "question": "Are the related elements present at the same time?",
     "example": "In Inglourious Basterds a plain pipe and an oversized one are in two men's hands in one frame.",
     "group": "in the frame",
@@ -433,7 +433,7 @@
    },
    {
     "id": "shot",
-    "definition": "time passes without a cut; the camera or something in the frame moves and the second element arrives",
+    "definition": "a relationship that develops within a continuous shot",
     "question": "Do the related elements occur in the same shot but at different times?",
     "example": "A push in reaches a face that was small when the shot began.",
     "group": "over the shot",
@@ -441,7 +441,7 @@
    },
    {
     "id": "between-shots",
-    "definition": "two adjacent shots",
+    "definition": "a relationship between elements appearing in adjacent shots",
     "question": "Do the related elements occur in adjacent shots?",
     "example": "Two opposed actions are cut against each other.",
     "group": "across the cut",
@@ -449,7 +449,7 @@
    },
    {
     "id": "sequence",
-    "definition": "a pattern held over one run of shots",
+    "definition": "a relationship or pattern that develops across a sequence of shots",
     "question": "Does the relation extend across a sequence of shots?",
     "example": "A colour is held on one faction over a run of shots.",
     "group": "across the sequence",
@@ -457,7 +457,7 @@
    },
    {
     "id": "between-sequences",
-    "definition": "the two elements are whole runs of shots, set against each other",
+    "definition": "a relationship established between separate sequences",
     "question": "Does the relation connect two distinct sequences?",
     "example": "A sunlit wedding sequence cut against the dark interior sequence that follows it.",
     "group": "",
@@ -465,7 +465,7 @@
    },
    {
     "id": "film",
-    "definition": "accumulates over the running time",
+    "definition": "a relationship that develops or accumulates across the film as a whole",
     "question": "Does the relation become legible only across the film as a whole?",
     "example": "High and Low keeps ninety minutes of monochrome so one colour reads when it comes.",
     "group": "across the film",
@@ -481,7 +481,7 @@
   "codes": [
    {
     "id": "goal",
-    "definition": "the audience experience was decided first and the means found after",
+    "definition": "a decision begins with a desired outcome or intention",
     "question": "What do I want the audience to experience or understand?",
     "example": "\"I wanted the audience to feel trapped, so we shot it all in the one room.\"",
     "group": "",
@@ -489,7 +489,7 @@
    },
    {
     "id": "reference",
-    "definition": "another work, image, or convention taken as the point of departure",
+    "definition": "a decision begins with an existing work, image, technique, or convention",
     "question": "What existing work or example do I want to start from?",
     "example": "\"We looked at the Dutch painters for the light in that scene.\"",
     "group": "",
@@ -497,7 +497,7 @@
    },
    {
     "id": "action",
-    "definition": "the choice found by trying, rehearsing, or keeping an accident",
+    "definition": "a decision emerges through making, trying, rehearsing, or experimentation",
     "question": "What can I discover by trying something?",
     "example": "\"He improvised it in the third take and we kept it.\"",
     "group": "",
@@ -505,7 +505,7 @@
    },
    {
     "id": "constraint",
-    "definition": "a limit of time, money, space, or cast taken as the ground",
+    "definition": "a decision emerges in response to a limitation, such as time, budget, space, or cast",
     "question": "What boundaries am I working within?",
     "example": "\"We had the location for one night, so it became a single take.\"",
     "group": "",
