@@ -3501,7 +3501,7 @@
  {
   "did": "D069",
   "id": "concealment-09",
-  "film": "Close Up",
+  "film": "Close-Up",
   "year": "1990",
   "film_note": "",
   "scene": "This is the climax. Sabzian meets the real Makhmalbaf outside the jail, breaks down and embraces him. They ride a motorcycle, and a telephoto lens films them from a trailing van.",
@@ -3524,7 +3524,11 @@
    "Voice ▸ Intelligibility",
    "Voice ▸ Screen presence"
   ],
-  "preset": [],
+  "preset": [
+   "Sound effects ▸ Type ▸ Microphone static",
+   "Voice ▸ Intelligibility ▸ Intermittently unintelligible",
+   "Voice ▸ Screen presence ▸ Offscreen"
+  ],
   "effect_type": [
    "affective"
   ],
@@ -3539,12 +3543,12 @@
   "location": "Sound Design Saves the Picture, Figure 21-4",
   "quote": "Kiarostami created a staticky sound effect as if there was a bad microphone connection, which allowed him to simply cut the sound intermittently whenever he chose. […]",
   "image": "assets/stills/concealment-09.jpg",
-  "credit": "Frame from Close Up (1990), as reproduced in Hurbis-Cherrier (2018), p. 532, fig. 21-4. Scene from a YouTube clip.",
-  "credit_html": "Frame from Close Up (1990), as reproduced in Hurbis-Cherrier (2018), p. 532, fig. 21-4. Scene from a <a href=\"https://youtu.be/BszH4EX4iP4\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "credit": "Frame from Close-Up (1990), as reproduced in Hurbis-Cherrier (2018), p. 532, fig. 21-4. Scene from a YouTube clip at 0:56.",
+  "credit_html": "Frame from Close-Up (1990), as reproduced in Hurbis-Cherrier (2018), p. 532, fig. 21-4. Scene from a <a href=\"https://youtu.be/BszH4EX4iP4?t=56\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:56.",
   "clips": [
    {
     "video": "BszH4EX4iP4",
-    "start": 0
+    "start": 56
    }
   ],
   "plot": "This fiction-documentary hybrid uses a sensational real-life event—the arrest of a young man on charges that he fraudulently impersonated the well-known filmmaker Mohsen Makhmalbaf—as the basis for a stunning, multilayered investigation into movies, identity, artistic creation, and existence, in which the real people from the case play themselves.",
