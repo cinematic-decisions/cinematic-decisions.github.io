@@ -16,7 +16,7 @@
    {
     "id": "narrative",
     "definition": "what the story should get across to the viewer",
-    "question": "What should the story get across?",
+    "question": "What should the viewer understand about the story?",
     "example": "The director cuts to an insert of a photograph so the viewer will learn that the two men have met before.",
     "group": "",
     "subgroup": ""
@@ -24,7 +24,7 @@
    {
     "id": "aesthetic",
     "definition": "what the director wants the finished work to be like as a made thing",
-    "question": "What should the finished work be like?",
+    "question": "What should the film look or sound like?",
     "example": "The director crushes the blacks throughout 300 so the film will carry the look of a graphic novel.",
     "group": "",
     "subgroup": ""
@@ -64,7 +64,7 @@
    {
     "id": "repetition",
     "definition": "the same element occurring more than once",
-    "question": "Does the decision bring an element back unchanged?",
+    "question": "Does the decision bring back an element while preserving its salient qualities?",
     "example": "A motif returning at the same size and in the same light each time it appears.",
     "group": "element",
     "subgroup": "recurrence"
@@ -80,7 +80,7 @@
    {
     "id": "alternation",
     "definition": "the same element recurring in an order that cycles, coming back after each new element rather than running one way",
-    "question": "Do an element's returns cycle, coming back after each new element?",
+    "question": "Does the decision establish a pattern of alternating elements?",
     "example": "A motif brought back between each new element, so the series runs A B A C A.",
     "group": "element",
     "subgroup": "progression"
@@ -402,7 +402,7 @@
    {
     "id": "perceptual",
     "definition": "a shift in the viewer's attention or awareness of visual or auditory information",
-    "question": "What shifts in the viewer's awareness?",
+    "question": "What does the viewer perceive or attend to?",
     "example": "The viewer's eye follows the ropes toward the fighter.",
     "group": "",
     "subgroup": ""
@@ -410,7 +410,7 @@
    {
     "id": "cognitive",
     "definition": "an interpretation, inference, or expectation formed by the viewer",
-    "question": "What does the viewer form?",
+    "question": "What does the viewer understand, infer, or think about?",
     "example": "The viewer knows there is a bomb under the table and the characters do not, which is what the field calls dramatic irony.",
     "group": "",
     "subgroup": ""
