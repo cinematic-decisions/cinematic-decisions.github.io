@@ -4447,7 +4447,6 @@
   "effect": "The angles are meant to intensify the vitriol between the characters. The growing tilt tracks the rising racial tension toward its boiling point.",
   "approach": "gradation",
   "also": [
-   "variation",
    "deviation"
   ],
   "intent": [
@@ -4475,13 +4474,13 @@
   "source_also": "",
   "location": "[05:51] Dutch angle",
   "quote": "In \"Do The Right Thing\", director Spike Lee uses dutch angles to intensify the vitriol between embittered characters. […]",
-  "image": "",
-  "credit": "",
-  "credit_html": "",
+  "image": "assets/stills/gradation-09.jpg",
+  "credit": "Frames from Do the Right Thing (1989), from a YouTube clip at 0:23 and 0:24. Scene from a YouTube clip.",
+  "credit_html": "Frames from Do the Right Thing (1989), from a <a href=\"https://youtu.be/TQ4y7GPeFBY?t=23\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:23 and 0:24. Scene from a <a href=\"https://youtu.be/TQ4y7GPeFBY\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
   "clips": [
    {
-    "video": "gLYTObRhcSY",
-    "start": 110
+    "video": "TQ4y7GPeFBY",
+    "start": 0
    }
   ],
   "plot": "Sal is the Italian owner of a pizzeria in Brooklyn. A neighborhood local, Buggin' Out, becomes upset when he sees that the pizzeria's Wall of Fame exhibits only Italian actors. Buggin' Out believes a pizzeria in a black neighborhood should showcase black actors, but Sal disagrees. The wall becomes a symbol of racism and hate to Buggin' Out and to other people in the neighborhood, and tensions rise.",
