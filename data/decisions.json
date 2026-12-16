@@ -844,20 +844,21 @@
   "approach": "alternation",
   "also": [],
   "intent": [
-   "narrative",
-   "affective"
+   "narrative"
   ],
   "craft": [
-   "editing",
-   "lighting"
+   "editing"
   ],
   "parameter": [
    "Editing ▸ Order",
    "Editing ▸ Duration",
-   "Editing ▸ Cutting rate",
-   "Lighting ▸ Intensity"
+   "Editing ▸ Pacing pattern"
   ],
-  "preset": [],
+  "preset": [
+   "Editing ▸ Order ▸ Alternating light and dark",
+   "Editing ▸ Duration ▸ Short",
+   "Editing ▸ Pacing pattern ▸ Rhythmic alternation"
+  ],
   "effect_type": [
    "perceptual"
   ],
@@ -870,15 +871,16 @@
   ],
   "source": "pudovkin1926editing",
   "source_also": "",
-  "location": "Introduction to the German Edition",
+  "location": "Introduction to the German Edition, pp. xv–xvi",
   "quote": "I took a flammenwerfer that belched forth clouds of smoke. […]",
   "image": "assets/stills/alternation-08.jpg",
-  "credit": "Frame from The End of St. Petersburg (1927), from a YouTube clip at 42:44.",
-  "credit_html": "Frame from The End of St. Petersburg (1927), from a <a href=\"https://youtu.be/n8yJ1bq35VI?t=2564\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 42:44.",
+  "credit": "Frames from The End of St. Petersburg (1927), from a YouTube clip at 42:38 and 42:39. Scene from a YouTube clip between 42:31 and 42:55.",
+  "credit_html": "Frames from The End of St. Petersburg (1927), from a <a href=\"https://youtu.be/IVXlzyID1_o?t=2558\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 42:38 and 42:39. Scene from a <a href=\"https://youtu.be/IVXlzyID1_o?t=2551\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> between 42:31 and 42:55.",
   "clips": [
    {
-    "video": "n8yJ1bq35VI",
-    "start": 2564
+    "video": "IVXlzyID1_o",
+    "start": 2551,
+    "end": 2575
    }
   ],
   "plot": "Arriving in St. Petersburg in search of work, a peasant unwittingly aids in the arrest of an old friend who is now a labour leader. The unemployed man is arrested and sent to fight in the Great War. After three years, he returns to rebel.",
