@@ -6135,7 +6135,10 @@
    "Sound effects ▸ Prominence",
    "Sound effects ▸ Type"
   ],
-  "preset": [],
+  "preset": [
+   "Sound effects ▸ Type ▸ Water ripples, rearview mirror rattle, dinosaur roar",
+   "Sound effects ▸ Prominence ▸ Foreground"
+  ],
   "effect_type": [
    "perceptual",
    "affective"
@@ -6408,24 +6411,27 @@
    "sound-effects"
   ],
   "parameter": [
-   "Music ▸ Prominence",
    "Sound effects ▸ Prominence",
    "Music ▸ Style",
    "Sound effects ▸ Type"
   ],
-  "preset": [],
+  "preset": [
+   "Music ▸ Style ▸ Percussion-based score",
+   "Sound effects ▸ Type ▸ Gunfire, ricochets",
+   "Sound effects ▸ Prominence ▸ Foreground"
+  ],
   "effect_type": [
    "affective"
   ],
   "reach": [
-   "between-sequences"
+   "sequence"
   ],
   "entry_point": [
    "goal"
   ],
   "source": "directorschair2019mann",
   "source_also": "",
-  "location": "[35:12]-[35:42]",
+  "location": "[35:21]-[36:09]",
   "quote": "then as he takes his first shot you cut the music suddenly it's real and you're right there for six minutes there's no music it's just the sound of the guns and the ricochets and you feel like you're under […]",
   "image": "assets/stills/difference-09.jpg",
   "credit": "Frame from Heat (1995), from a YouTube clip at 4:38.",
