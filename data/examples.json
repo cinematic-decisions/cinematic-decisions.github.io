@@ -4,7 +4,7 @@
   "film": "The Lord of the Rings: The Two Towers",
   "year": "2002",
   "image": "assets/codebook/similarity.jpg",
-  "credit": "Frames from The Lord of the Rings: The Two Towers (2002), composed by the authors."
+  "credit": "Frames from The Lord of the Rings: The Two Towers (2002), composed by the authors. Scene from a YouTube clip."
  },
  "difference": {
   "id": "difference-05",
@@ -67,7 +67,7 @@
   "film": "12 Years a Slave",
   "year": "2013",
   "image": "assets/codebook/objectivity.jpg",
-  "credit": "Frames from 12 Years a Slave (2013), composed by the authors."
+  "credit": "Frames from 12 Years a Slave (2013), composed by the authors. Scene from a YouTube clip."
  },
  "attraction": {
   "id": "attraction-01",
