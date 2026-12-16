@@ -7509,7 +7509,7 @@
   "film": "Drive",
   "year": "2011",
   "film_note": "",
-  "scene": "The Driver waits in the car outside the building while the two thieves are inside. He starts his stopwatch and the alarm goes off. The police scanner reports their address and says that units are two minutes away. He opens his door.",
+  "scene": "The Driver waits in the car outside the building while the two thieves are inside. He starts his stopwatch and the alarm goes off. The police scanner reports their address and says that units are two minutes away. He opens the back door for them.",
   "decision": "The filmmakers add sounds one layer at a time on top of the ticking score and the game commentary. First comes the analog stopwatch, then the alarm, then the police scanner, then the car's door-open alert and a distant siren. The scanner and the game announcer both give time updates.",
   "effect": "The layered sound creates mounting peril and the feeling of time running out while the picture stays on a waiting man. The scanner tells the viewer how close the police are before the thieves return.",
   "approach": "suspension",
@@ -7525,10 +7525,13 @@
    "voice"
   ],
   "parameter": [
-   "Sound effects ▸ Type",
-   "Sound effects ▸ Prominence"
+   "Voice ▸ Screen presence",
+   "Sound effects ▸ Type"
   ],
-  "preset": [],
+  "preset": [
+   "Voice ▸ Screen presence ▸ Offscreen",
+   "Sound effects ▸ Type ▸ Stopwatch, alarm, door-open alert, police siren"
+  ],
   "effect_type": [
    "affective",
    "cognitive"
@@ -7543,13 +7546,13 @@
   "source_also": "",
   "location": "[04:29]-[05:33]",
   "quote": "As the thieves enter the building, three new sounds join the cacophony. […]",
-  "image": "",
-  "credit": "",
-  "credit_html": "",
+  "image": "assets/stills/suspension-07.jpg",
+  "credit": "Frames from Drive (2011), from a YouTube clip at 2:46, 2:52, 2:59 and 3:28. Scene from a YouTube clip at 2:18.",
+  "credit_html": "Frames from Drive (2011), from a <a href=\"https://youtu.be/d_WdKrUGkEo?t=166\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:46, 2:52, 2:59 and 3:28. Scene from a <a href=\"https://youtu.be/d_WdKrUGkEo?t=138\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:18.",
   "clips": [
    {
-    "video": "Hfv995ts_gg",
-    "start": 120
+    "video": "d_WdKrUGkEo",
+    "start": 138
    }
   ],
   "plot": "A skilled Hollywood stuntman moonlights as a getaway driver for criminals while maintaining an icy exterior. He gradually warms up to his neighbor Irene and her young son, Benicio. When Irene's husband is released from prison, he enlists the stuntman's help in a million-dollar heist that goes horribly wrong, putting their lives in danger.",
