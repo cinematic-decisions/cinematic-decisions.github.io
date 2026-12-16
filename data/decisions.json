@@ -2766,11 +2766,10 @@
   "decision": "The filmmakers cut in a wheeze or whine from the car's relaxing hydraulic system, a sound recorded by accident. It plays as the car backs into her stall and turns off. Carpenter then asked for the same sound again on the last shot of the film, over the compressed wreck as the grill flexes.",
   "effect": "The mechanical wheeze becomes Christine's 'pitiful exhalation', so the car reads as a living, breathing creature. Bringing the sound back over the wreck carries that sense of life into the final image.",
   "approach": "repetition",
-  "also": [
-   "symbolism"
-  ],
+  "also": [],
   "intent": [
-   "affective"
+   "affective",
+   "narrative"
   ],
   "craft": [
    "sound-effects"
@@ -2779,7 +2778,10 @@
    "Sound effects ▸ Type",
    "Sound effects ▸ Timbre"
   ],
-  "preset": [],
+  "preset": [
+   "Sound effects ▸ Type ▸ Mechanical wheeze/whine",
+   "Sound effects ▸ Timbre ▸ Metallic"
+  ],
   "effect_type": [
    "cognitive",
    "affective"
@@ -2795,12 +2797,16 @@
   "location": "Chapter 10, Custom Recording Vehicles",
   "quote": "Later, during sound editorial, we decided to factor the sound into the sequence where Christine backs into her stall and turns off. […]",
   "image": "assets/stills/repetition-05.jpg",
-  "credit": "Frame from Christine (1983), from a YouTube clip at 0:55.",
-  "credit_html": "Frame from Christine (1983), from a <a href=\"https://youtu.be/NIfqdLCTDQA?t=55\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:55.",
+  "credit": "Frames from Christine (1983), from a YouTube clip at 0:16 and a YouTube clip at 0:55. Scene from a YouTube clip. Scene from a YouTube clip at 0:47.",
+  "credit_html": "Frames from Christine (1983), from a <a href=\"https://youtu.be/A8BfSnbFxj4?t=16\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:16 and a <a href=\"https://youtu.be/NIfqdLCTDQA?t=55\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:55. Scene from a <a href=\"https://youtu.be/A8BfSnbFxj4\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>. Scene from a <a href=\"https://youtu.be/NIfqdLCTDQA?t=47\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:47.",
   "clips": [
    {
+    "video": "A8BfSnbFxj4",
+    "start": 0
+   },
+   {
     "video": "NIfqdLCTDQA",
-    "start": 55
+    "start": 47
    }
   ],
   "plot": "Nerdy high schooler Arnie Cunningham falls for Christine, a rusty 1958 Plymouth Fury, and becomes obsessed with restoring the classic automobile to her former glory. As the car changes, so does Arnie, whose newfound confidence turns to arrogance behind the wheel of his exotic beauty. Arnie's girlfriend Leigh and best friend Dennis reach out to him, only to be met by a Fury like no other.",
@@ -6040,9 +6046,9 @@
   "source_also": "",
   "location": "John Alonzo interview, Harold and Maude question",
   "quote": "All Hal told me was that all the sequences with Harold in his home should -have a certain sort of sterility; sort of clear, clean, pure, no diffusion. […]",
-  "image": "",
-  "credit": "",
-  "credit_html": "",
+  "image": "assets/stills/difference-02.jpg",
+  "credit": "Frames from Harold and Maude (1971), from a YouTube clip at 0:12 and a YouTube clip at 0:44. Scene from a YouTube clip. Scene from a YouTube clip. Scene from a YouTube clip at 0:07.",
+  "credit_html": "Frames from Harold and Maude (1971), from a <a href=\"https://youtu.be/reJAzTE980s?t=12\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:12 and a <a href=\"https://youtu.be/h0FX_ROcNV4?t=44\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:44. Scene from a <a href=\"https://youtu.be/reJAzTE980s\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>. Scene from a <a href=\"https://youtu.be/WuHkE1eU2AY\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>. Scene from a <a href=\"https://youtu.be/h0FX_ROcNV4?t=7\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:07.",
   "clips": [
    {
     "video": "reJAzTE980s",
