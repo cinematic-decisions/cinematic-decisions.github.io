@@ -152,7 +152,7 @@
    {
     "id": "release",
     "definition": "an outcome that was set up being given",
-    "question": "Does the decision give an outcome the film had set up?",
+    "question": "Does the decision resolve or provide relief from an established anticipation?",
     "example": "The raptors returning an hour after the attack that set them up.",
     "group": "viewer",
     "subgroup": "expectation"
