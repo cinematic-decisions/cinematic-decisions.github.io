@@ -2245,8 +2245,7 @@
   "effect": "The spectator feels a vague premonitory anxiety before the film reveals the man's intention. The spectator does not know where the anxiety comes from.",
   "approach": "foreshadowing",
   "also": [
-   "deviation",
-   "abstraction"
+   "deviation"
   ],
   "intent": [
    "affective"
@@ -2257,10 +2256,11 @@
   "parameter": [
    "Sound effects ▸ Type"
   ],
-  "preset": [],
+  "preset": [
+   "Sound effects ▸ Type ▸ Birdsong (omitted)"
+  ],
   "effect_type": [
-   "affective",
-   "cognitive"
+   "affective"
   ],
   "reach": [
    "sequence"
@@ -2273,12 +2273,12 @@
   "location": "Chapter 6, 'Suspension'",
   "quote": "The spectator experiences a vague anxiety about what is going to happen: we will discover that all the man wanted was Cabiria’s money and that he was planning to push her over the cliff to her death. […]",
   "image": "assets/stills/foreshadowing-05.jpg",
-  "credit": "Frame from Nights of Cabiria (1957), from a YouTube clip at 0:20.",
-  "credit_html": "Frame from Nights of Cabiria (1957), from a <a href=\"https://youtu.be/vTPbZ8wZjiM?t=20\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:20.",
+  "credit": "Frame from Nights of Cabiria (1957), from a YouTube clip at 0:20. Scene from a YouTube clip at 0:00.",
+  "credit_html": "Frame from Nights of Cabiria (1957), from a <a href=\"https://youtu.be/vTPbZ8wZjiM?t=20\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:20. Scene from a <a href=\"https://youtu.be/vTPbZ8wZjiM?t=0\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:00.",
   "clips": [
    {
     "video": "vTPbZ8wZjiM",
-    "start": 20
+    "start": 0
    }
   ],
   "plot": "Rome, 1957. A woman, Cabiria, is robbed and left to drown by her boyfriend, Giorgio. Rescued, she resumes her life and tries her best to find happiness in a cynical world. Even when she thinks her struggles are over and she has found happiness and contentment, things may not be what they seem.",
@@ -6007,8 +6007,7 @@
   "effect": "The two looks split the film into two worlds. Harold's is cold and realistic. Maude's has a touch of craziness and warmth.",
   "approach": "difference",
   "also": [
-   "repetition",
-   "symbolism"
+   "repetition"
   ],
   "intent": [
    "aesthetic",
@@ -6020,14 +6019,16 @@
   ],
   "parameter": [
    "Camera ▸ Camera angle",
-   "Camera ▸ Position",
-   "Grading ▸ Color temperature",
-   "Grading ▸ Contrast"
+   "Grading ▸ Color temperature"
   ],
-  "preset": [],
+  "preset": [
+   "Camera ▸ Camera angle ▸ Slight upward angle",
+   "Camera ▸ Camera angle ▸ Slight downward angle",
+   "Grading ▸ Color temperature ▸ Warm",
+   "Grading ▸ Color temperature ▸ Cool"
+  ],
   "effect_type": [
-   "affective",
-   "cognitive"
+   "affective"
   ],
   "reach": [
    "film"
@@ -6049,6 +6050,10 @@
    },
    {
     "video": "WuHkE1eU2AY",
+    "start": 0
+   },
+   {
+    "video": "3uK6Z1XAZXg",
     "start": 0
    }
   ],
@@ -6725,12 +6730,16 @@
    "Voice ▸ Timbre",
    "Voice ▸ Screen presence"
   ],
-  "preset": [],
+  "preset": [
+   "Voice ▸ Timbre ▸ Unfiltered voice",
+   "Voice ▸ Screen presence ▸ Offscreen"
+  ],
   "effect_type": [
-   "affective"
+   "affective",
+   "perceptual"
   ],
   "reach": [
-   "frame"
+   "shot"
   ],
   "entry_point": [
    "unknown"
