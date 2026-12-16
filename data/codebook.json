@@ -225,61 +225,61 @@
     "id": "juxtaposition",
     "group": "element",
     "label": "Juxtaposition",
-    "question": "What does the decision set between two elements?"
+    "question": "How do distinct elements relate through their qualities?"
    },
    {
     "id": "recurrence",
     "group": "element",
     "label": "Recurrence",
-    "question": "How does an element come back?"
+    "question": "How does an element reappear over time?"
    },
    {
     "id": "progression",
     "group": "element",
     "label": "Progression",
-    "question": "What order do an element's returns run in?"
+    "question": "How do elements form an evolving pattern?"
    },
    {
     "id": "knowledge",
     "group": "viewer",
     "label": "Knowledge",
-    "question": "Who holds what the other does not?"
+    "question": "What do viewers know compared to characters?"
    },
    {
     "id": "absorption",
     "group": "viewer",
     "label": "Absorption",
-    "question": "Where is the viewer placed?"
+    "question": "How closely does the viewer share a character's experience?"
    },
    {
     "id": "attention",
     "group": "viewer",
     "label": "Attention",
-    "question": "Where does the decision send the viewer's eye?"
+    "question": "Where is the viewer's attention directed?"
    },
    {
     "id": "expectation",
     "group": "viewer",
     "label": "Expectation",
-    "question": "What does the decision do with an outcome it set up?"
+    "question": "How are the viewer's expectations sustained or resolved?"
    },
    {
     "id": "event",
     "group": "story",
     "label": "Event",
-    "question": "What does an earlier element point toward?"
+    "question": "How does an element anticipate a later story event?"
    },
    {
     "id": "articulation",
     "group": "story",
     "label": "Articulation",
-    "question": "What is the idea put into?"
+    "question": "How is an idea expressed through cinematic elements?"
    },
    {
     "id": "stance",
     "group": "norm",
     "label": "Stance",
-    "question": "What does the decision do with an existing norm?"
+    "question": "How does a cinematic choice relate to an established norm?"
    }
   ]
  },

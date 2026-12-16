@@ -39,7 +39,7 @@
   "film": "Pulp Fiction",
   "year": "1994",
   "image": "assets/codebook/gradation.jpg",
-  "credit": "Frames from Pulp Fiction (1994), composed by the authors. Frames from a YouTube clip at 0:31, a YouTube clip at 1:46, a YouTube clip at 0:10, and a YouTube clip at 0:29."
+  "credit": "Frames from Pulp Fiction (1994), composed by the authors. Frames from a YouTube clip at 0:31, a YouTube clip at 1:46, a YouTube clip at 1:53, and a YouTube clip at 0:29."
  },
  "concealment": {
   "id": "concealment-02",
@@ -130,6 +130,6 @@
   "film": "The Godfather",
   "year": "1972",
   "image": "assets/codebook/deviation.jpg",
-  "credit": "Frame from The Godfather (1972), as reproduced in StudioBinder (2024) at 3:43, with the video's title label cropped out. Scene from a YouTube clip."
+  "credit": "Frame from The Godfather (1972), from a YouTube clip at 2:56. Scene from a YouTube clip."
  }
 }

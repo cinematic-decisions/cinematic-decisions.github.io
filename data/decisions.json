@@ -4078,8 +4078,8 @@
   "location": "Answer on the opening coffee shop and the black suits",
   "quote": "I also liked developing my own personal mythology by having the first scene in a coffee shop and the second with Jules and Vincent in black suits, like the gangsters in _Reservoir Dogs._ It’s like wearing armor, when you see […]",
   "image": "assets/stills/gradation-02.jpg",
-  "credit": "Frames from Pulp Fiction (1994), composed by the authors. Frames from a YouTube clip at 0:31, a YouTube clip at 1:46, a YouTube clip at 0:10, and a YouTube clip at 0:29.",
-  "credit_html": "Frames from Pulp Fiction (1994), composed by the authors. Frames from a <a href=\"https://youtu.be/qo5jnBJvGUs?t=31\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:31, a <a href=\"https://youtu.be/LBBni_-tMNs?t=106\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:46, a <a href=\"https://youtu.be/idV4GQRflHM?t=10\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:10, and a <a href=\"https://youtu.be/YDiRZ2xx9xI?t=29\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:29.",
+  "credit": "Frames from Pulp Fiction (1994), composed by the authors. Frames from a YouTube clip at 0:31, a YouTube clip at 1:46, a YouTube clip at 1:53, and a YouTube clip at 0:29.",
+  "credit_html": "Frames from Pulp Fiction (1994), composed by the authors. Frames from a <a href=\"https://youtu.be/qo5jnBJvGUs?t=31\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:31, a <a href=\"https://youtu.be/LBBni_-tMNs?t=106\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:46, a <a href=\"https://youtu.be/idV4GQRflHM?t=113\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:53, and a <a href=\"https://youtu.be/YDiRZ2xx9xI?t=29\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:29.",
   "clips": [
    {
     "video": "qo5jnBJvGUs",
@@ -4091,7 +4091,7 @@
    },
    {
     "video": "idV4GQRflHM",
-    "start": 10
+    "start": 113
    },
    {
     "video": "YDiRZ2xx9xI",
@@ -8478,8 +8478,8 @@
   "location": "[03:43]",
   "quote": "I got a lot of criticism because they said, Well, you can't see Brando's eyes. […]",
   "image": "assets/stills/deviation-03.jpg",
-  "credit": "Frame from The Godfather (1972), as reproduced in StudioBinder (2024) at 3:43, with the video's title label cropped out. Scene from a YouTube clip.",
-  "credit_html": "Frame from The Godfather (1972), as reproduced in StudioBinder (2024) at 3:43, with the video&#x27;s title label cropped out. Scene from a <a href=\"https://youtu.be/MJRTKrU8YNs\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
+  "credit": "Frame from The Godfather (1972), from a YouTube clip at 2:56. Scene from a YouTube clip.",
+  "credit_html": "Frame from The Godfather (1972), from a <a href=\"https://youtu.be/MJRTKrU8YNs?t=176\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 2:56. Scene from a <a href=\"https://youtu.be/MJRTKrU8YNs\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
   "clips": [
    {
     "video": "MJRTKrU8YNs",
