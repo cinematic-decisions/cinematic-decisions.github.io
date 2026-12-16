@@ -8459,8 +8459,8 @@
    "concealment"
   ],
   "intent": [
-   "affective",
-   "narrative"
+   "narrative",
+   "aesthetic"
   ],
   "craft": [
    "lighting",
@@ -8473,6 +8473,9 @@
    "Camera ▸ Exposure"
   ],
   "preset": [
+   "Lighting ▸ Direction ▸ Top",
+   "Lighting ▸ Quality ▸ Soft",
+   "Lighting ▸ Intensity ratio ▸ High (no fill light in the eyes)",
    "Camera ▸ Exposure ▸ Underexposed"
   ],
   "effect_type": [
@@ -8480,7 +8483,7 @@
    "cognitive"
   ],
   "reach": [
-   "film"
+   "frame"
   ],
   "entry_point": [
    "goal"
