@@ -225,7 +225,7 @@
     "id": "juxtaposition",
     "group": "element",
     "label": "Juxtaposition",
-    "question": "How do distinct elements relate through their qualities?"
+    "question": "In what ways are elements similar or different?"
    },
    {
     "id": "recurrence",
@@ -243,7 +243,7 @@
     "id": "knowledge",
     "group": "viewer",
     "label": "Knowledge",
-    "question": "What do viewers know compared to characters?"
+    "question": "How does the viewer's knowledge differ from that of the characters?"
    },
    {
     "id": "absorption",
@@ -261,13 +261,13 @@
     "id": "expectation",
     "group": "viewer",
     "label": "Expectation",
-    "question": "How are the viewer's expectations sustained or resolved?"
+    "question": "How is the viewer's anticipation sustained or resolved?"
    },
    {
     "id": "event",
     "group": "story",
     "label": "Event",
-    "question": "How does an element anticipate a later story event?"
+    "question": "How does an earlier element hint at a later story event?"
    },
    {
     "id": "articulation",
