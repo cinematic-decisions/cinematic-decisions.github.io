@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seven scenes directed with generative AI | Cinematic Decisions</title>
+<meta name="description" content="The seven fantasy scenes described in the first-person account of the Cinematic Decisions paper.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../footer.css">
+<style>
+.scenes { max-width: 1180px; margin: 0 auto; padding: 30px 28px 40px; }
+.cols { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 28px; align-items: start; margin-top: 18px; }
+video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+ol { list-style: none; margin: 0; padding: 0; }
+li button { display: grid; grid-template-columns: 26px 1fr auto; gap: 6px; width: 100%; padding: 9px 8px; border: 0; border-bottom: 1px solid var(--head); background: none; text-align: left; cursor: pointer; line-height: 1.35; }
+li button:hover { background: var(--panel); }
+li button.on { background: #fde6f1; }
+li .n, li .t, li small { color: var(--muted); font-family: var(--sans); font-size: 13px; }
+li small { display: block; margin-top: 2px; }
+li .t { font-variant-numeric: tabular-nums; }
+@media (max-width: 860px) { .cols { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="../">Cinematic Decisions</a></header>
+<div class="scenes">
+  <h1>Seven scenes directed with generative AI</h1>
+  <p>One of the authors made these scenes with generative image and video models for the first-person account in the paper.</p>
+  <div class="cols">
+    <video id="v" controls playsinline preload="metadata" poster="poster.jpg" src="scenes.mp4"></video>
+    <ol id="list">
+    <li><button type="button" data-t="0"><span class="n">01</span><span><b>The White Knights Are Introduced</b><small>The White Knights return victorious.</small></span><span class="t">0:00</span></button></li>
+    <li><button type="button" data-t="13.42"><span class="n">02</span><span><b>The Heroine's Rejection</b><small>A knight turns the heroine away.</small></span><span class="t">0:13</span></button></li>
+    <li><button type="button" data-t="29.17"><span class="n">03</span><span><b>An Unlikely Revelation</b><small>The heroine overhears two knights talking about the Forest of Wonder.</small></span><span class="t">0:29</span></button></li>
+    <li><button type="button" data-t="41.17"><span class="n">04</span><span><b>The Potion Shop</b><small>A shopkeeper startles the heroine in a dark shop.</small></span><span class="t">0:41</span></button></li>
+    <li><button type="button" data-t="61.83"><span class="n">05</span><span><b>The Sword of Wonder</b><small>The heroine retrieves the sword from a forest temple.</small></span><span class="t">1:01</span></button></li>
+    <li><button type="button" data-t="99.58"><span class="n">06</span><span><b>The Forest of Ashes</b><small>A green forest turns gray.</small></span><span class="t">1:39</span></button></li>
+    <li><button type="button" data-t="107.5"><span class="n">07</span><span><b>The Aftermath</b><small>The heroine pulls the sword from the defeated dragon.</small></span><span class="t">1:47</span></button></li>
+    </ol>
+  </div>
+</div>
+<footer class="sitefoot"><p>© 2026 Autodesk, Inc. Original research content.<span class="links"><a href="../#copyright">Copyright &amp; Fair Use</a><a href="../#download">Data &amp; Citation</a><a href="mailto:hye-young.jo@colorado.edu">Contact</a></span></p><p>All third-party materials remain the property of their respective copyright holders and are presented for scholarly research and analysis.</p></footer>
+<script>
+const v = document.getElementById('v'), bs = [...document.querySelectorAll('#list button')];
+const mark = () => { const i = bs.findLastIndex((b) => v.currentTime >= +b.dataset.t - 0.7); bs.forEach((b, k) => b.classList.toggle('on', k === i)); };
+bs.forEach((b) => { b.onclick = () => { v.currentTime = +b.dataset.t; v.play(); }; });
+v.addEventListener('timeupdate', mark); v.addEventListener('seeked', mark);
+</script>
+</body>
+</html>
