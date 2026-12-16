@@ -4083,8 +4083,8 @@
   "location": "Answer on the opening coffee shop and the black suits",
   "quote": "I also liked developing my own personal mythology by having the first scene in a coffee shop and the second with Jules and Vincent in black suits, like the gangsters in _Reservoir Dogs._ It’s like wearing armor, when you see […]",
   "image": "assets/stills/gradation-02.jpg",
-  "credit": "Frames from Pulp Fiction (1994), composed by the authors. Frames from a YouTube clip at 0:31, a YouTube clip at 1:03, a YouTube clip at 0:10, and a YouTube clip at 0:29.",
-  "credit_html": "Frames from Pulp Fiction (1994), composed by the authors. Frames from a <a href=\"https://youtu.be/qo5jnBJvGUs?t=31\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:31, a <a href=\"https://youtu.be/LBBni_-tMNs?t=63\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:03, a <a href=\"https://youtu.be/idV4GQRflHM?t=10\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:10, and a <a href=\"https://youtu.be/YDiRZ2xx9xI?t=29\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:29.",
+  "credit": "Frames from Pulp Fiction (1994), composed by the authors. Frames from a YouTube clip at 0:31, a YouTube clip at 1:46, a YouTube clip at 0:10, and a YouTube clip at 0:29.",
+  "credit_html": "Frames from Pulp Fiction (1994), composed by the authors. Frames from a <a href=\"https://youtu.be/qo5jnBJvGUs?t=31\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:31, a <a href=\"https://youtu.be/LBBni_-tMNs?t=106\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 1:46, a <a href=\"https://youtu.be/idV4GQRflHM?t=10\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:10, and a <a href=\"https://youtu.be/YDiRZ2xx9xI?t=29\" target=\"_blank\" rel=\"noopener\">YouTube clip</a> at 0:29.",
   "clips": [
    {
     "video": "qo5jnBJvGUs",
@@ -4092,7 +4092,7 @@
    },
    {
     "video": "LBBni_-tMNs",
-    "start": 63
+    "start": 106
    },
    {
     "video": "idV4GQRflHM",
@@ -4566,7 +4566,9 @@
    "Lighting ▸ Intensity ratio"
   ],
   "preset": [
-   "Lighting ▸ Direction ▸ Back"
+   "Lighting ▸ Direction ▸ Back",
+   "Lighting ▸ Quality ▸ Soft",
+   "Lighting ▸ Intensity ratio ▸ Weak fill relative to key"
   ],
   "effect_type": [
    "perceptual"
@@ -4581,9 +4583,9 @@
   "source_also": "",
   "location": "Ch. 27, Common Lighting Functions",
   "quote": "In Figure 27-4, the backlight is in its traditional position and its supposed source is the door to the church behind Darwin. […]",
-  "image": "",
-  "credit": "",
-  "credit_html": "",
+  "image": "assets/stills/adherence-01.jpg",
+  "credit": "Frame from Creation (2009), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 402 (printed), fig. 27-4, without the book's arrows and letters; lighting plan redrawn by the authors from the book's description.",
+  "credit_html": "Frame from Creation (2009), as reproduced in Rabiger and Hurbis-Cherrier (2020), p. 402 (printed), fig. 27-4, without the book&#x27;s arrows and letters; lighting plan redrawn by the authors from the book&#x27;s description.",
   "clips": [],
   "plot": "A psychological, heart-wrenching love story that provides a unique and inside look at Charles Darwin. Torn between faith and science, he struggles to finish his legendary book \"On the Origin of Species,\" which goes on to become the foundation for evolutionary biology.",
   "tmdb": "movie/30431"
@@ -7724,9 +7726,9 @@
   "source_also": "",
   "location": "Chapter 12, The edit and montage (Figure 12-5)",
   "quote": "A powerful alchemy occurs because Lang shows the toys that are no longer in Elsie's possession, and the places where Elsie should be, but is not. […]",
-  "image": "",
-  "credit": "",
-  "credit_html": "",
+  "image": "assets/stills/abstraction-04.jpg",
+  "credit": "Frames from M (1931), as reproduced in Rabiger and Hurbis-Cherrier (2013), fig. 12-5, without the figure's letters, composed by the authors. Scene from a YouTube clip.",
+  "credit_html": "Frames from M (1931), as reproduced in Rabiger and Hurbis-Cherrier (2013), fig. 12-5, without the figure&#x27;s letters, composed by the authors. Scene from a <a href=\"https://youtu.be/r88MRozUxIE\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
   "clips": [
    {
     "video": "r88MRozUxIE",
@@ -8267,9 +8269,9 @@
   "source_also": "",
   "location": "15. Film Element: Rectangular",
   "quote": "The last shot of the movie repeats the first. […]",
-  "image": "",
-  "credit": "",
-  "credit_html": "",
+  "image": "assets/stills/symbolism-07.jpg",
+  "credit": "Frames from The Searchers (1956), composed by the authors. Opening from a YouTube clip. Ending from a YouTube clip.",
+  "credit_html": "Frames from The Searchers (1956), composed by the authors. Opening from a <a href=\"https://youtu.be/Fy2-abqR8B4\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>. Ending from a <a href=\"https://youtu.be/KvfIsbhIQLA\" target=\"_blank\" rel=\"noopener\">YouTube clip</a>.",
   "clips": [
    {
     "video": "Fy2-abqR8B4",
@@ -8487,9 +8489,9 @@
   "source_also": "",
   "location": "[03:43]",
   "quote": "I got a lot of criticism because they said, Well, you can't see Brando's eyes. […]",
-  "image": "",
-  "credit": "",
-  "credit_html": "",
+  "image": "assets/stills/deviation-03.jpg",
+  "credit": "Frame from The Godfather (1972), as reproduced in StudioBinder (2024) at 3:43, with the video's title label cropped out.",
+  "credit_html": "Frame from The Godfather (1972), as reproduced in StudioBinder (2024) at 3:43, with the video&#x27;s title label cropped out.",
   "clips": [
    {
     "video": "_8J8zilgSIY",
