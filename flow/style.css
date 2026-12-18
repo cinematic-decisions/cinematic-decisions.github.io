@@ -29,12 +29,6 @@ body.app {
 #head {
 	grid-area: head;
 	position: relative;
-	display: flex;
-	align-items: center;
-	gap: 20px;
-	padding: 20px 26px 18px;
-	border-bottom: 1px solid var(--rule);
-	background: var(--panel);
 }
 
 h1 {
@@ -49,6 +43,7 @@ h1 {
 
 #controls {
 	flex: none;
+	margin-left: auto;
 	display: flex;
 	align-items: center;
 	gap: 10px;

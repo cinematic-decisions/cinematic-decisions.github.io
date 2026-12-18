@@ -5,34 +5,39 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Flow of decisions — Cinematic Decisions</title>
 	<link rel="icon" href="data:,">
-	<link rel="stylesheet" href="style.css?v=202612101149" />
-	<link rel="stylesheet" href="flow.css?v=202612101149" />
-	<link rel="stylesheet" href="../footer.css?v=202612101149" />
-	<script src="data.js?v=202612101149"></script>
-	<script src="space-shim.js?v=202612101149"></script>
-	<script src="sankey.js?v=202612101149"></script>
-	<script src="ui.js?v=202612101149"></script>
+	<link rel="stylesheet" href="style.css?v=202612181210" />
+	<link rel="stylesheet" href="flow.css?v=202612181210" />
+	<link rel="stylesheet" href="../header.css?v=202612181210" />
+	<link rel="stylesheet" href="../footer.css?v=202612181210" />
+	<script src="data.js?v=202612181210"></script>
+	<script src="space-shim.js?v=202612181210"></script>
+	<script src="sankey.js?v=202612181210"></script>
+	<script src="ui.js?v=202612181210"></script>
 	<script>function openSpace() { location.href = "../#codes"; }</script>
 </head>
 <body class="app" onload="init()" onresize="redraw()">
 	<header id="head">
-		<nav class="site">
-			<a class="brand" href="../#decisions">Cinematic Decisions</a>
-			<a class="on" href="../#decisions">Decisions</a>
-			<a href="../#decision-sources">Decision sources</a>
-			<a href="../#codebook">Codebook</a>
-			<a href="../#codebook-sources">Codebook sources</a>
-			<a href="../#about">About</a>
-			<a href="../#download">Download</a>
-		</nav>
-		<div class="viewbar"><span class="views"><a href="../#decisions">Gallery</a><a class="on" href="./">Flow</a></span><h1><span id="count"></span></h1></div>
-		<nav id="controls">
-			<button id="all" onclick="selectAll()">select all</button>
-			<button id="counts" onclick="toggleCounts()">show numbers</button>
-			<button id="details" onclick="toggleDetails()">hide details</button>
-			<button id="shuffle" onclick="toggleShuffle()">enable shuffling</button>
-			<button id="reset" onclick="resetAll()">reset</button>
-		</nav>
+		<div class="top">
+			<a class="brand" href="../#about">Cinematic Decisions</a>
+			<nav>
+				<a href="../#about">About</a>
+				<a class="on" href="../#decisions">Decisions</a>
+				<a href="../#decision-sources">Decision sources</a>
+				<a href="../#codebook">Codebook</a>
+				<a href="../#codebook-sources">Codebook sources</a>
+				<a href="../#download">Download</a>
+			</nav>
+		</div>
+		<div class="viewbar">
+			<span class="views"><a href="../#decisions">Gallery</a><a class="on" href="./">Flow</a></span><span id="count"></span>
+			<nav id="controls">
+				<button id="all" onclick="selectAll()">select all</button>
+				<button id="counts" onclick="toggleCounts()">show numbers</button>
+				<button id="details" onclick="toggleDetails()">hide details</button>
+				<button id="shuffle" onclick="toggleShuffle()">enable shuffling</button>
+				<button id="reset" onclick="resetAll()">reset</button>
+			</nav>
+		</div>
 	</header>
 	<div id="board">
 		<div id="axisbar"></div>

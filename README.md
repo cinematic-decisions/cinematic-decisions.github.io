@@ -2,16 +2,17 @@
 
 https://cinematic-decisions.github.io
 
-Directing decisions from film scenes, each with what was changed and why, coded with a design space for directing. Companion data for *Towards Cinematic-Driven Design: Operationalizing Film Directing Decisions* (Hye-Young Jo, David Ledo, Hilmar Koch, George Fitzmaurice, Frederik Brudy).
+Directing decisions from film scenes, each with what was changed and why, coded with a design space for directing. Companion data for *Towards Cinematic-Driven Design: A Design Space of Cinematic Decisions for Video Authoring* (Hye-Young Jo, David Ledo, Hilmar Koch, George Fitzmaurice, Frederik Brudy).
 
 ## Contents
 
-- `data/decisions.json`, `data/decisions.csv`: the 177 decisions with their codes, source, location, a short quote, and the path and credit of their film frame.
+- `data/decisions.json`, `data/decisions.csv`: the 163 decisions with their codes, source, location, a short quote, and the path and credit of their film frame.
 - `data/codebook.json`: the codebook, 6 aspects and 45 codes.
-- `data/sources.json`: the 62 works the decisions come from.
+- `data/sources.json`: the 64 works the decisions come from.
 - `data/codebook_sources.json`: the 154 works the codebook was built from.
 - `assets/stills/`: film frames, one per decision where a clean frame was available.
-- `index.html`, `app.js`, `style.css`, `flow/`: the website.
+- `index.html`, `app.js`, `style.css`, `header.css`, `footer.css`, `flow/`: the website. The first page (About) is the project page.
+- `assets/home/`, `assets/authors/`: the teaser figure, the Flow preview, and the authors' photos on the first page.
 
 ## Copyright
 
