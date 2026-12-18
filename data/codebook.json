@@ -3,7 +3,7 @@
   "id": "intent_dimension",
   "name": "Intent",
   "question": "What does the director want?",
-  "definition": "The goal behind the choice: what the makers of the film want it to do. One technique usually pursues several goals at once, so this dimension is multi-value; pick a value by the question it answers. Code an intent only where the source gives a purpose, either `stated` by a maker of the film or `inferred` by the author of the source (see the notes). What the viewer actually receives is `effect_type`; a reported effect is not an intent, and the two dimensions do not correspond one to one. Where the source gives no purpose, the value is `unknown`.",
+  "definition": "The purpose of the choice: what it is meant to do, according to the source. An intent is coded only when the source gives the choice a purpose. It is `stated` when a maker of the film (the director, or the crew member who made the choice) gives the purpose, whether speaking in the source, quoted by its author, or reported by its author. It is `inferred` when someone who did not make the film, usually the author of the source, gives the purpose, in wording such as \"to\", \"in order to\", \"so that\", \"is used to\", or \"designed to\". When the source gives the choice no purpose, the intent is `unknown`. Multi-value: one choice can serve several purposes; pick each value by the question it answers.",
   "codes": [
    {
     "id": "affective",
@@ -39,9 +39,9 @@
    },
    {
     "id": "unknown",
-    "definition": "the source reports what the choice does to the viewer but gives no purpose for it",
+    "definition": "the source gives the choice no purpose",
     "question": "",
-    "example": "A video essay says only that a static shot is far more unsettling than a moving one.",
+    "example": "A video essay says only that a static shot is far more unsettling than a moving one would be: an effect, with no purpose given.",
     "group": "",
     "subgroup": ""
    }
@@ -397,7 +397,7 @@
   "id": "effect_type",
   "name": "Effect",
   "question": "What does the viewer experience?",
-  "definition": "What the choice produced in the viewer, as the source reports it. Multi-value: code every effect a single excerpt actually reports, because one choice routinely lands more than one.",
+  "definition": "The viewer's experience of the choice: what the viewer feels, perceives, or understands, according to the source, whoever reports it. An effect says what happens to the viewer and nothing about what the choice is for; a purpose is an `intent`. Multi-value: code every effect a single excerpt actually reports, because one choice routinely lands more than one.",
   "codes": [
    {
     "id": "affective",

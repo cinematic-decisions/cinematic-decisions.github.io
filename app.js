@@ -55,7 +55,7 @@ function facetsView() {
   const el = $('#facets');
   el.innerHTML = FACETS.map((f) => {
     const a = aspect(f.id);
-    const codes = a.codes.filter((c) => c.id !== 'unknown');
+    const codes = a.codes;
     const counts = Object.fromEntries(codes.map((c) => [c.id, D.filter((d) => f.field(d).includes(c.id)).length]));
     const max = Math.max(...Object.values(counts));
     let group = null;
@@ -100,7 +100,7 @@ const dlg = $('#detail');
 function openDetail(id) {
   const d = D.find((x) => x.did === id || x.id === id); if (!d) return;
   const row = (k, v) => (v ? `<dt>${k}</dt><dd>${v}</dd>` : '');
-  const tag = (cls, xs) => [].concat(xs).filter((x) => x !== 'unknown').map((x) => `<span class="chip ${cls}">${ic(cls, x)}${cap(x)}</span>`).join(' ');
+  const tag = (cls, xs) => [].concat(xs).map((x) => `<span class="chip ${cls}${x === 'unknown' ? ' unknown' : ''}">${ic(cls, x)}${cap(x)}</span>`).join(' ');
   dlg.innerHTML = `<button type="button" class="close" aria-label="Close">×</button><div class="detail">
     <div class="shotcol"><div class="shot">${d.image ? `<img src="${d.image}" alt="${esc(d.film)}">` : '<span class="noframe">No frame yet</span>'}</div>
     </div>
@@ -112,7 +112,7 @@ function openDetail(id) {
         ${row('Video', (d.clips || []).map((c, k) => `<button type="button" class="play" data-v="${c.video}" data-s="${c.start}" data-e="${c.end || ''}">▶ Play${d.clips.length > 1 ? ` clip ${k + 1}` : ''}</button>`).join(' '))}
         ${row('Decision', esc(d.decision))}
         ${row('Effect', esc(d.effect))}
-        ${row('Intent', d.intent.some((x) => x !== 'unknown') ? d.intent.map((x, i) => `<span class="chip intent">${cap(x)}</span><span class="basis">${d.intent_basis?.[i] || ''}</span>`).join(' ') : '<span class="basis none">The source reports the effect but gives no purpose.</span>')}
+        ${row('Intent', d.intent.map((x, i) => `<span class="chip intent${x === 'unknown' ? ' unknown' : ''}">${cap(x)}</span>${d.intent_basis?.[i] ? `<span class="basis">${d.intent_basis[i]}</span>` : ''}`).join(' '))}
         ${row('Approach', tag('approach', [d.approach, ...d.also]))}
         ${row('Craft', `${tag('craft', d.craft)}${d.parameter.length ? `<div class="muted" style="font-size:14px;margin-top:3px">${esc(d.parameter.map((p) => { const v = d.preset.filter((x) => x.startsWith(p + ' ▸ ')).map((x) => x.slice(p.length + 3)); return v.length ? `${p}: ${v.join(' and ')}` : p; }).join(', '))}</div>` : ''}`)}
         ${row('Effect type', tag('effect', d.effect_type))}
@@ -180,7 +180,7 @@ function aboutView() {
 // ---------- Design space ----------
 function spaceView() {
   const A = aspect('craft_approach');
-  let html = `<h1>Codebook</h1><p>The codebook describes a directing decision in ${M.aspects} aspects. <b>Intent</b> is what the director wants, <b>approach</b> is the strategy behind the choice, <b>craft</b> is what the director works with, and <b>effect</b> is what the viewer experiences. <b>Reach</b> is how far the decision extends in the film, and <b>entry point</b> is where it started. You can find <a href="#codes">all the codes</a> below the approaches.</p>
+  let html = `<h1>Codebook</h1><p>The codebook describes a directing decision in ${M.aspects} aspects. <b>Intent</b> is the purpose of the choice, <b>approach</b> is the strategy behind it, <b>craft</b> is what the director works with, and <b>effect</b> is what the viewer feels, perceives, or understands. <b>Reach</b> is how far the decision extends in the film, and <b>entry point</b> is where it started.</p><p>An intent is coded only when the source gives the choice a purpose. It is <i>stated</i> when a maker of the film gives the purpose, and <i>inferred</i> when someone who did not make the film does, usually the author of the source. A source that only reports what the viewer experiences gives an effect and no intent. You can find <a href="#codes">all the codes</a> below the approaches.</p>
     <p>An approach sets one element of the film against something else, which we call its counterpart. Below, the ${A.codes.length} approaches are grouped by counterpart and by the question that tells them apart.</p>`;
   for (const cp of A.counterparts) {
     html += `<div class="counterpart"><h2>${esc(cp.label)}</h2><p>${esc(cap(cp.gloss))}.</p>`;
