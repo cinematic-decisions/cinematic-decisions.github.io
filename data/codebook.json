@@ -397,7 +397,7 @@
   "id": "effect_type",
   "name": "Effect",
   "question": "What does the viewer experience?",
-  "definition": "The viewer's experience of the choice: what the viewer feels, perceives, or understands, according to the source, whoever reports it. An effect says what happens to the viewer and nothing about what the choice is for; a purpose is an `intent`. Multi-value: code every effect a single excerpt actually reports, because one choice routinely lands more than one.",
+  "definition": "The viewer's experience of the choice: what the viewer feels, perceives, or understands, according to the source, whoever reports it. An effect says what happens to the viewer and nothing about what the choice is for; a purpose is an `intent`. It is `measured` when the source presents data from viewers of the scene, such as recorded gaze, and `described` when the source describes the experience without such data, whether from theory, analysis, or the author's own viewing. Multi-value: code every effect a single excerpt actually reports, because one choice routinely lands more than one.",
   "codes": [
    {
     "id": "affective",

@@ -6,7 +6,7 @@ Directing decisions from film scenes, each with what was changed and why, coded 
 
 ## Contents
 
-- `data/decisions.json`, `data/decisions.csv`: the 163 decisions with their codes, source, location, a short quote, and the path and credit of their film frame. `intent_basis` says, for each intent in order, whether it is `stated` by a maker of the film or `inferred` by the author of the source.
+- `data/decisions.json`, `data/decisions.csv`: the 163 decisions with their codes, source, location, a short quote, and the path and credit of their film frame. `intent_basis` says, for each intent in order, whether it is `stated` by a maker of the film or `inferred` by the author of the source. `effect_basis` says, for each effect in order, whether it is `measured` (the source shows viewer data for the scene) or `described`.
 - `data/codebook.json`: the codebook, 6 aspects and 45 codes.
 - `data/sources.json`: the 64 works the decisions come from.
 - `data/codebook_sources.json`: the 154 works the codebook was built from.

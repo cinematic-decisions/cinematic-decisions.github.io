@@ -35,6 +35,9 @@
   "effect_type": [
    "affective"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "shot",
    "film"
@@ -98,6 +101,10 @@
    "perceptual",
    "affective"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "shot"
   ],
@@ -151,6 +158,10 @@
    "perceptual",
    "affective"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "film"
   ],
@@ -200,6 +211,9 @@
   "preset": [],
   "effect_type": [
    "affective"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "sequence"
@@ -257,6 +271,10 @@
    "affective",
    "perceptual"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -311,6 +329,9 @@
   ],
   "effect_type": [
    "cognitive"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "sequence"
@@ -368,6 +389,9 @@
   "effect_type": [
    "cognitive"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -418,6 +442,10 @@
   "effect_type": [
    "affective",
    "perceptual"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "shot"
@@ -470,6 +498,9 @@
   "preset": [],
   "effect_type": [
    "cognitive"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "shot"
@@ -529,6 +560,10 @@
    "perceptual",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "shot"
   ],
@@ -586,6 +621,10 @@
   "effect_type": [
    "perceptual",
    "cognitive"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "sequence"
@@ -645,6 +684,10 @@
    "affective",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -696,6 +739,10 @@
   "effect_type": [
    "perceptual",
    "affective"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "sequence"
@@ -757,6 +804,10 @@
    "cognitive",
    "perceptual"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -808,6 +859,11 @@
    "perceptual",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described",
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -857,6 +913,9 @@
   "preset": [],
   "effect_type": [
    "cognitive"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "sequence"
@@ -912,6 +971,9 @@
   ],
   "effect_type": [
    "perceptual"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "sequence"
@@ -971,6 +1033,9 @@
   "effect_type": [
    "cognitive"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -1023,6 +1088,10 @@
   "effect_type": [
    "perceptual",
    "cognitive"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "sequence"
@@ -1083,6 +1152,9 @@
   "effect_type": [
    "cognitive"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "frame"
   ],
@@ -1138,6 +1210,9 @@
   "effect_type": [
    "cognitive"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "shot"
   ],
@@ -1192,6 +1267,10 @@
    "affective",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "shot"
   ],
@@ -1245,6 +1324,10 @@
   "effect_type": [
    "cognitive",
    "affective"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "between-sequences"
@@ -1304,6 +1387,10 @@
   "effect_type": [
    "cognitive",
    "affective"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "sequence"
@@ -1366,6 +1453,11 @@
    "perceptual",
    "affective"
   ],
+  "effect_basis": [
+   "described",
+   "described",
+   "described"
+  ],
   "reach": [
    "frame"
   ],
@@ -1424,6 +1516,10 @@
    "affective",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "shot"
   ],
@@ -1481,6 +1577,10 @@
    "perceptual",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "shot"
   ],
@@ -1537,6 +1637,10 @@
   "effect_type": [
    "affective",
    "cognitive"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "frame"
@@ -1606,6 +1710,9 @@
   "effect_type": [
    "cognitive"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "frame"
   ],
@@ -1661,6 +1768,10 @@
   "effect_type": [
    "perceptual",
    "cognitive"
+  ],
+  "effect_basis": [
+   "measured",
+   "described"
   ],
   "reach": [
    "between-shots"
@@ -1727,6 +1838,10 @@
    "cognitive",
    "perceptual"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "frame"
   ],
@@ -1777,6 +1892,9 @@
   "preset": [],
   "effect_type": [
    "perceptual"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "shot"
@@ -1844,6 +1962,10 @@
    "perceptual",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -1904,6 +2026,9 @@
   "effect_type": [
    "perceptual"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "between-shots"
   ],
@@ -1957,6 +2082,10 @@
   "effect_type": [
    "perceptual",
    "cognitive"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "sequence"
@@ -2012,6 +2141,10 @@
   "effect_type": [
    "affective",
    "perceptual"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "between-sequences"
@@ -2069,6 +2202,9 @@
   "preset": [],
   "effect_type": [
    "perceptual"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "between-shots"
@@ -2128,6 +2264,10 @@
    "perceptual",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "between-shots"
   ],
@@ -2182,6 +2322,10 @@
    "perceptual",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "between-sequences"
   ],
@@ -2230,6 +2374,9 @@
   "preset": [],
   "effect_type": [
    "cognitive"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "between-sequences"
@@ -2285,6 +2432,10 @@
    "cognitive",
    "perceptual"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "film"
   ],
@@ -2339,6 +2490,9 @@
   "effect_type": [
    "cognitive"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "between-sequences"
   ],
@@ -2391,6 +2545,9 @@
   ],
   "effect_type": [
    "affective"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "sequence"
@@ -2448,6 +2605,9 @@
   "effect_type": [
    "cognitive"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "between-sequences"
   ],
@@ -2501,6 +2661,10 @@
    "perceptual",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "between-sequences"
   ],
@@ -2553,6 +2717,9 @@
   ],
   "effect_type": [
    "cognitive"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "between-sequences",
@@ -2610,6 +2777,10 @@
    "cognitive",
    "affective"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "between-sequences"
   ],
@@ -2661,6 +2832,10 @@
   "effect_type": [
    "cognitive",
    "perceptual"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "film"
@@ -2724,6 +2899,10 @@
    "cognitive",
    "affective"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "film"
   ],
@@ -2786,6 +2965,9 @@
   "effect_type": [
    "cognitive"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "between-sequences"
   ],
@@ -2840,6 +3022,9 @@
   "effect_type": [
    "cognitive"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "film"
   ],
@@ -2890,6 +3075,10 @@
   "effect_type": [
    "cognitive",
    "affective"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "between-sequences"
@@ -2946,6 +3135,10 @@
   "effect_type": [
    "cognitive",
    "affective"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "between-sequences"
@@ -3005,6 +3198,10 @@
    "perceptual",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "film"
   ],
@@ -3051,6 +3248,10 @@
   "effect_type": [
    "perceptual",
    "cognitive"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "between-sequences"
@@ -3109,6 +3310,10 @@
    "cognitive",
    "affective"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "between-sequences"
   ],
@@ -3161,6 +3366,9 @@
   "preset": [],
   "effect_type": [
    "cognitive"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "film"
@@ -3218,6 +3426,10 @@
    "cognitive",
    "perceptual"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "between-sequences"
   ],
@@ -3269,6 +3481,10 @@
   "effect_type": [
    "affective",
    "cognitive"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "frame"
@@ -3337,6 +3553,11 @@
    "affective",
    "perceptual"
   ],
+  "effect_basis": [
+   "described",
+   "described",
+   "described"
+  ],
   "reach": [
    "frame",
    "sequence"
@@ -3393,6 +3614,9 @@
   "preset": [],
   "effect_type": [
    "cognitive"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "between-shots"
@@ -3451,6 +3675,10 @@
    "perceptual",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "frame"
   ],
@@ -3505,6 +3733,10 @@
    "affective",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "frame"
   ],
@@ -3558,6 +3790,10 @@
   "effect_type": [
    "affective",
    "cognitive"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "frame"
@@ -3619,6 +3855,10 @@
    "affective",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "between-shots"
   ],
@@ -3675,6 +3915,10 @@
   "effect_type": [
    "cognitive",
    "affective"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "frame"
@@ -3733,6 +3977,9 @@
   ],
   "effect_type": [
    "affective"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "sequence"
@@ -3796,6 +4043,10 @@
    "cognitive",
    "affective"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -3852,6 +4103,9 @@
   ],
   "effect_type": [
    "affective"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "sequence"
@@ -3916,6 +4170,11 @@
    "cognitive",
    "affective"
   ],
+  "effect_basis": [
+   "described",
+   "described",
+   "described"
+  ],
   "reach": [
    "shot"
   ],
@@ -3969,6 +4228,9 @@
   "preset": [],
   "effect_type": [
    "cognitive"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "film"
@@ -4027,6 +4289,11 @@
    "affective",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described",
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -4084,6 +4351,10 @@
    "cognitive",
    "affective"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -4134,6 +4405,10 @@
   "effect_type": [
    "affective",
    "cognitive"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "sequence"
@@ -4196,6 +4471,10 @@
    "affective",
    "perceptual"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -4251,6 +4530,9 @@
   "preset": [],
   "effect_type": [
    "perceptual"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "sequence"
@@ -4312,6 +4594,9 @@
   ],
   "effect_type": [
    "cognitive"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "film"
@@ -4379,6 +4664,10 @@
    "cognitive",
    "affective"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "film"
   ],
@@ -4429,6 +4718,9 @@
   "preset": [],
   "effect_type": [
    "affective"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "sequence"
@@ -4487,6 +4779,10 @@
   "effect_type": [
    "affective",
    "perceptual"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "sequence"
@@ -4549,6 +4845,10 @@
    "perceptual",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -4608,6 +4908,10 @@
    "cognitive",
    "perceptual"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "film"
   ],
@@ -4662,6 +4966,10 @@
    "cognitive",
    "affective"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -4714,6 +5022,9 @@
   ],
   "effect_type": [
    "affective"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "sequence"
@@ -4782,6 +5093,10 @@
    "affective",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -4839,6 +5154,9 @@
   "effect_type": [
    "perceptual"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "frame"
   ],
@@ -4889,6 +5207,10 @@
   "effect_type": [
    "perceptual",
    "cognitive"
+  ],
+  "effect_basis": [
+   "measured",
+   "described"
   ],
   "reach": [
    "between-shots"
@@ -4949,6 +5271,9 @@
   ],
   "effect_type": [
    "perceptual"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "film"
@@ -5013,6 +5338,10 @@
    "cognitive",
    "affective"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -5075,6 +5404,9 @@
   "effect_type": [
    "affective"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -5130,6 +5462,9 @@
   "preset": [],
   "effect_type": [
    "perceptual"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "between-sequences"
@@ -5190,6 +5525,10 @@
    "perceptual",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "frame"
   ],
@@ -5241,6 +5580,9 @@
   "preset": [],
   "effect_type": [
    "perceptual"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "frame"
@@ -5299,6 +5641,10 @@
   "effect_type": [
    "cognitive",
    "affective"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "sequence"
@@ -5359,6 +5705,10 @@
    "perceptual",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "shot",
    "between-shots"
@@ -5412,6 +5762,9 @@
   "preset": [],
   "effect_type": [
    "affective"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "film"
@@ -5468,6 +5821,9 @@
   ],
   "effect_type": [
    "cognitive"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "between-shots"
@@ -5539,6 +5895,10 @@
    "perceptual",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "frame",
    "shot"
@@ -5584,6 +5944,9 @@
   "preset": [],
   "effect_type": [
    "cognitive"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "between-sequences"
@@ -5641,6 +6004,9 @@
   "effect_type": [
    "cognitive"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -5692,6 +6058,9 @@
   "preset": [],
   "effect_type": [
    "cognitive"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "between-shots"
@@ -5746,6 +6115,9 @@
   "preset": [],
   "effect_type": [
    "perceptual"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "between-shots"
@@ -5810,6 +6182,9 @@
   "effect_type": [
    "cognitive"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "between-sequences"
   ],
@@ -5866,6 +6241,9 @@
   "effect_type": [
    "cognitive"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "between-sequences"
   ],
@@ -5918,6 +6296,10 @@
    "affective",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -5963,6 +6345,9 @@
   "preset": [],
   "effect_type": [
    "affective"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "between-sequences"
@@ -6027,6 +6412,10 @@
    "perceptual",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -6078,6 +6467,9 @@
   "preset": [],
   "effect_type": [
    "cognitive"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "between-sequences"
@@ -6133,6 +6525,9 @@
   "preset": [],
   "effect_type": [
    "cognitive"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "film"
@@ -6190,6 +6585,10 @@
   "effect_type": [
    "perceptual",
    "cognitive"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "film"
@@ -6261,6 +6660,10 @@
    "cognitive",
    "perceptual"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "between-sequences",
    "frame"
@@ -6319,6 +6722,10 @@
   "effect_type": [
    "affective",
    "cognitive"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "frame"
@@ -6379,6 +6786,9 @@
   ],
   "effect_type": [
    "affective"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "film"
@@ -6445,6 +6855,10 @@
    "affective",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -6504,6 +6918,10 @@
   "effect_type": [
    "perceptual",
    "affective"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "sequence"
@@ -6569,6 +6987,10 @@
    "perceptual",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "frame",
    "between-shots"
@@ -6623,6 +7045,10 @@
   "effect_type": [
    "perceptual",
    "affective"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "between-sequences"
@@ -6682,6 +7108,10 @@
    "affective",
    "perceptual"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "frame"
   ],
@@ -6739,6 +7169,9 @@
   ],
   "effect_type": [
    "cognitive"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "frame"
@@ -6798,6 +7231,9 @@
   "effect_type": [
    "affective"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -6852,6 +7288,10 @@
    "affective",
    "perceptual"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "shot"
   ],
@@ -6905,6 +7345,10 @@
   "effect_type": [
    "affective",
    "cognitive"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "sequence"
@@ -6969,6 +7413,10 @@
    "affective",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "frame"
   ],
@@ -7019,6 +7467,11 @@
    "affective",
    "perceptual",
    "cognitive"
+  ],
+  "effect_basis": [
+   "described",
+   "described",
+   "described"
   ],
   "reach": [
    "sequence"
@@ -7076,6 +7529,11 @@
    "affective",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described",
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -7131,6 +7589,10 @@
   "effect_type": [
    "affective",
    "perceptual"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "shot"
@@ -7192,6 +7654,11 @@
    "cognitive",
    "affective"
   ],
+  "effect_basis": [
+   "described",
+   "described",
+   "described"
+  ],
   "reach": [
    "frame",
    "sequence",
@@ -7250,6 +7717,9 @@
   "effect_type": [
    "perceptual"
   ],
+  "effect_basis": [
+   "measured"
+  ],
   "reach": [
    "shot"
   ],
@@ -7305,6 +7775,10 @@
    "affective",
    "perceptual"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "shot"
   ],
@@ -7354,6 +7828,9 @@
   "preset": [],
   "effect_type": [
    "perceptual"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "frame"
@@ -7408,6 +7885,10 @@
   "effect_type": [
    "perceptual",
    "cognitive"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "frame"
@@ -7464,6 +7945,10 @@
    "perceptual",
    "affective"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "between-shots"
   ],
@@ -7516,6 +8001,9 @@
   "preset": [],
   "effect_type": [
    "perceptual"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "frame"
@@ -7572,6 +8060,10 @@
    "perceptual",
    "affective"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "shot"
   ],
@@ -7625,6 +8117,11 @@
    "affective",
    "perceptual",
    "cognitive"
+  ],
+  "effect_basis": [
+   "described",
+   "described",
+   "described"
   ],
   "reach": [
    "frame",
@@ -7685,6 +8182,10 @@
    "affective",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "shot"
   ],
@@ -7738,6 +8239,9 @@
   "effect_type": [
    "cognitive"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "frame"
   ],
@@ -7789,6 +8293,10 @@
   "effect_type": [
    "cognitive",
    "affective"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "sequence"
@@ -7843,6 +8351,9 @@
   ],
   "effect_type": [
    "affective"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "sequence"
@@ -7919,6 +8430,11 @@
    "perceptual",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described",
+   "described"
+  ],
   "reach": [
    "shot",
    "film"
@@ -7977,6 +8493,10 @@
    "affective",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -8032,6 +8552,10 @@
   "effect_type": [
    "affective",
    "cognitive"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "frame"
@@ -8092,6 +8616,10 @@
    "affective",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -8143,6 +8671,9 @@
   "preset": [],
   "effect_type": [
    "cognitive"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "sequence"
@@ -8196,6 +8727,10 @@
   "effect_type": [
    "cognitive",
    "affective"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "sequence"
@@ -8254,6 +8789,10 @@
    "affective",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "shot"
   ],
@@ -8305,6 +8844,9 @@
   "preset": [],
   "effect_type": [
    "cognitive"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "frame"
@@ -8361,6 +8903,9 @@
   ],
   "effect_type": [
    "cognitive"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "shot",
@@ -8419,6 +8964,10 @@
    "cognitive",
    "perceptual"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "frame"
   ],
@@ -8475,6 +9024,10 @@
   "effect_type": [
    "perceptual",
    "cognitive"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "sequence"
@@ -8533,6 +9086,9 @@
   "effect_type": [
    "cognitive"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "shot"
   ],
@@ -8585,6 +9141,9 @@
   "preset": [],
   "effect_type": [
    "cognitive"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "frame"
@@ -8650,6 +9209,10 @@
    "perceptual",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "frame",
    "between-shots"
@@ -8706,6 +9269,9 @@
   "preset": [],
   "effect_type": [
    "perceptual"
+  ],
+  "effect_basis": [
+   "described"
   ],
   "reach": [
    "between-sequences"
@@ -8774,6 +9340,9 @@
   "effect_type": [
    "cognitive"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "frame",
    "film"
@@ -8836,6 +9405,10 @@
    "affective",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "frame"
   ],
@@ -8892,6 +9465,10 @@
   "effect_type": [
    "affective",
    "perceptual"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "film"
@@ -8956,6 +9533,10 @@
    "perceptual",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "frame"
   ],
@@ -9012,6 +9593,11 @@
    "perceptual",
    "cognitive",
    "affective"
+  ],
+  "effect_basis": [
+   "described",
+   "described",
+   "described"
   ],
   "reach": [
    "between-shots"
@@ -9071,6 +9657,10 @@
    "perceptual",
    "cognitive"
   ],
+  "effect_basis": [
+   "described",
+   "described"
+  ],
   "reach": [
    "shot"
   ],
@@ -9128,6 +9718,9 @@
   "effect_type": [
    "cognitive"
   ],
+  "effect_basis": [
+   "described"
+  ],
   "reach": [
    "sequence"
   ],
@@ -9181,6 +9774,10 @@
   "effect_type": [
    "perceptual",
    "cognitive"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "between-shots"
@@ -9236,6 +9833,10 @@
   "effect_type": [
    "cognitive",
    "perceptual"
+  ],
+  "effect_basis": [
+   "described",
+   "described"
   ],
   "reach": [
    "frame"
