@@ -151,3 +151,4 @@ h3 .dq { font-family: var(--serif); font-size: 16px; }
 .strip .card:hover .frame { outline: 2px solid var(--mark); }
 .shot { display: block; margin-top: 16px; border: 1px solid var(--head); }
 @media (max-width: 820px) { .hero h1 { font-size: 26px; } .hero h1 span + span { font-size: 20px; } .strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.detail .basis { margin: 0 8px 0 4px; color: var(--muted); font: 12px var(--sans); }

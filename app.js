@@ -112,7 +112,7 @@ function openDetail(id) {
         ${row('Video', (d.clips || []).map((c, k) => `<button type="button" class="play" data-v="${c.video}" data-s="${c.start}" data-e="${c.end || ''}">▶ Play${d.clips.length > 1 ? ` clip ${k + 1}` : ''}</button>`).join(' '))}
         ${row('Decision', esc(d.decision))}
         ${row('Effect', esc(d.effect))}
-        ${row('Intent', tag('intent', d.intent))}
+        ${row('Intent', d.intent.map((x, i) => (x === 'unknown' ? '' : `<span class="chip intent">${cap(x)}</span><span class="basis">${d.intent_basis?.[i] || ''}</span>`)).join(' ').trim())}
         ${row('Approach', tag('approach', [d.approach, ...d.also]))}
         ${row('Craft', `${tag('craft', d.craft)}${d.parameter.length ? `<div class="muted" style="font-size:14px;margin-top:3px">${esc(d.parameter.map((p) => { const v = d.preset.filter((x) => x.startsWith(p + ' ▸ ')).map((x) => x.slice(p.length + 3)); return v.length ? `${p}: ${v.join(' and ')}` : p; }).join(', '))}</div>` : ''}`)}
         ${row('Effect type', tag('effect', d.effect_type))}

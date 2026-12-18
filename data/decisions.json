@@ -19,6 +19,10 @@
    "affective",
    "thematic"
   ],
+  "intent_basis": [
+   "stated",
+   "stated"
+  ],
   "craft": [
    "camera",
    "character"
@@ -69,7 +73,10 @@
    "deviation"
   ],
   "intent": [
-   "affective"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "camera",
@@ -128,6 +135,10 @@
    "thematic",
    "affective"
   ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
+  ],
   "craft": [
    "camera"
   ],
@@ -175,6 +186,9 @@
   "also": [],
   "intent": [
    "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "editing"
@@ -224,8 +238,10 @@
    "attraction"
   ],
   "intent": [
-   "affective",
    "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "sound-effects"
@@ -276,6 +292,9 @@
   "also": [],
   "intent": [
    "narrative"
+  ],
+  "intent_basis": [
+   "stated"
   ],
   "craft": [
    "music"
@@ -332,6 +351,10 @@
    "thematic",
    "narrative"
   ],
+  "intent_basis": [
+   "stated",
+   "stated"
+  ],
   "craft": [
    "voice",
    "music"
@@ -376,6 +399,9 @@
   "also": [],
   "intent": [
    "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "camera",
@@ -427,7 +453,10 @@
   "approach": "objectivity",
   "also": [],
   "intent": [
-   "narrative"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "camera",
@@ -482,6 +511,10 @@
    "aesthetic",
    "narrative"
   ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
+  ],
   "craft": [
    "camera",
    "character"
@@ -535,6 +568,9 @@
   "intent": [
    "aesthetic"
   ],
+  "intent_basis": [
+   "inferred"
+  ],
   "craft": [
    "editing",
    "camera",
@@ -587,8 +623,10 @@
    "difference"
   ],
   "intent": [
-   "affective",
    "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "music",
@@ -639,6 +677,9 @@
   ],
   "intent": [
    "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "music",
@@ -693,8 +734,10 @@
    "objectivity"
   ],
   "intent": [
-   "affective",
    "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "editing",
@@ -748,6 +791,9 @@
   "intent": [
    "affective"
   ],
+  "intent_basis": [
+   "inferred"
+  ],
   "craft": [
    "editing"
   ],
@@ -794,8 +840,10 @@
    "abstraction"
   ],
   "intent": [
-   "narrative",
-   "affective"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "character",
@@ -845,6 +893,9 @@
   "also": [],
   "intent": [
    "narrative"
+  ],
+  "intent_basis": [
+   "stated"
   ],
   "craft": [
    "editing"
@@ -904,6 +955,10 @@
    "thematic",
    "narrative"
   ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
+  ],
   "craft": [
    "editing"
   ],
@@ -954,6 +1009,9 @@
   ],
   "intent": [
    "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "editing"
@@ -1006,6 +1064,10 @@
    "narrative",
    "affective"
   ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
+  ],
   "craft": [
    "setting",
    "character",
@@ -1054,8 +1116,10 @@
    "alternation"
   ],
   "intent": [
-   "affective",
-   "narrative"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "camera",
@@ -1113,6 +1177,10 @@
    "affective",
    "narrative"
   ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
+  ],
   "craft": [
    "camera"
   ],
@@ -1160,8 +1228,10 @@
    "suspension"
   ],
   "intent": [
-   "affective",
-   "narrative"
+   "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "editing",
@@ -1213,6 +1283,9 @@
   ],
   "intent": [
    "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "camera",
@@ -1268,8 +1341,10 @@
    "attraction"
   ],
   "intent": [
-   "narrative",
-   "affective"
+   "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "camera"
@@ -1330,6 +1405,10 @@
    "affective",
    "narrative"
   ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
+  ],
   "craft": [
    "camera"
   ],
@@ -1383,6 +1462,9 @@
   ],
   "intent": [
    "aesthetic"
+  ],
+  "intent_basis": [
+   "stated"
   ],
   "craft": [
    "lighting"
@@ -1440,6 +1522,10 @@
    "affective",
    "narrative"
   ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
+  ],
   "craft": [
    "camera"
   ],
@@ -1490,8 +1576,10 @@
    "deviation"
   ],
   "intent": [
-   "narrative",
-   "thematic"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "camera",
@@ -1554,8 +1642,10 @@
    "adherence"
   ],
   "intent": [
-   "aesthetic",
-   "narrative"
+   "aesthetic"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "editing",
@@ -1612,6 +1702,10 @@
    "affective",
    "narrative"
   ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
+  ],
   "craft": [
    "setting",
    "character",
@@ -1664,8 +1758,10 @@
    "concealment"
   ],
   "intent": [
-   "narrative",
    "aesthetic"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "character",
@@ -1715,6 +1811,9 @@
   ],
   "intent": [
    "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "setting",
@@ -1781,8 +1880,10 @@
    "attraction"
   ],
   "intent": [
-   "aesthetic",
-   "narrative"
+   "aesthetic"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "voice",
@@ -1841,6 +1942,9 @@
   "intent": [
    "affective"
   ],
+  "intent_basis": [
+   "inferred"
+  ],
   "craft": [
    "editing",
    "setting"
@@ -1892,6 +1996,9 @@
   ],
   "intent": [
    "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "editing"
@@ -1945,6 +2052,10 @@
    "aesthetic",
    "affective"
   ],
+  "intent_basis": [
+   "stated",
+   "stated"
+  ],
   "craft": [
    "camera",
    "editing"
@@ -1995,7 +2106,10 @@
    "adherence"
   ],
   "intent": [
-   "narrative"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "camera",
@@ -2049,6 +2163,10 @@
    "narrative",
    "thematic"
   ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
+  ],
   "craft": [
    "camera",
    "setting"
@@ -2097,6 +2215,9 @@
   "intent": [
    "narrative"
   ],
+  "intent_basis": [
+   "inferred"
+  ],
   "craft": [
    "setting",
    "lighting",
@@ -2143,8 +2264,10 @@
    "variation"
   ],
   "intent": [
-   "narrative",
-   "aesthetic"
+   "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "editing",
@@ -2198,8 +2321,10 @@
    "variation"
   ],
   "intent": [
-   "narrative",
-   "affective"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "setting",
@@ -2251,6 +2376,9 @@
   ],
   "intent": [
    "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "sound-effects"
@@ -2304,6 +2432,10 @@
    "narrative",
    "affective"
   ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
+  ],
   "craft": [
    "music"
   ],
@@ -2351,6 +2483,9 @@
   "also": [],
   "intent": [
    "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "character",
@@ -2400,6 +2535,9 @@
   ],
   "intent": [
    "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "setting",
@@ -2455,6 +2593,9 @@
   "intent": [
    "narrative"
   ],
+  "intent_basis": [
+   "inferred"
+  ],
   "craft": [
    "camera"
   ],
@@ -2501,6 +2642,9 @@
   ],
   "intent": [
    "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "setting",
@@ -2555,8 +2699,10 @@
    "symbolism"
   ],
   "intent": [
-   "affective",
    "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "music",
@@ -2622,6 +2768,9 @@
   "intent": [
    "narrative"
   ],
+  "intent_basis": [
+   "inferred"
+  ],
   "craft": [
    "camera",
    "setting"
@@ -2677,6 +2826,9 @@
   "intent": [
    "narrative"
   ],
+  "intent_basis": [
+   "stated"
+  ],
   "craft": [
    "voice",
    "editing"
@@ -2723,6 +2875,9 @@
   "also": [],
   "intent": [
    "affective"
+  ],
+  "intent_basis": [
+   "stated"
   ],
   "craft": [
    "music"
@@ -2772,6 +2927,10 @@
   "intent": [
    "affective",
    "narrative"
+  ],
+  "intent_basis": [
+   "stated",
+   "stated"
   ],
   "craft": [
    "sound-effects"
@@ -2830,6 +2989,9 @@
   "intent": [
    "aesthetic"
   ],
+  "intent_basis": [
+   "inferred"
+  ],
   "craft": [
    "camera",
    "editing"
@@ -2875,6 +3037,9 @@
   ],
   "intent": [
    "thematic"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "camera"
@@ -2927,6 +3092,10 @@
    "narrative",
    "affective"
   ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
+  ],
   "craft": [
    "setting",
    "character"
@@ -2977,6 +3146,9 @@
   ],
   "intent": [
    "thematic"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "setting",
@@ -3029,6 +3201,9 @@
   "intent": [
    "narrative"
   ],
+  "intent_basis": [
+   "inferred"
+  ],
   "craft": [
    "setting",
    "editing"
@@ -3075,8 +3250,10 @@
    "abstraction"
   ],
   "intent": [
-   "affective",
-   "narrative"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "camera",
@@ -3134,6 +3311,10 @@
   "intent": [
    "affective",
    "narrative"
+  ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
   ],
   "craft": [
    "camera",
@@ -3196,6 +3377,9 @@
   "intent": [
    "narrative"
   ],
+  "intent_basis": [
+   "inferred"
+  ],
   "craft": [
    "camera",
    "editing",
@@ -3249,6 +3433,10 @@
    "affective",
    "narrative"
   ],
+  "intent_basis": [
+   "stated",
+   "stated"
+  ],
   "craft": [
    "camera",
    "setting",
@@ -3299,8 +3487,10 @@
    "suspension"
   ],
   "intent": [
-   "affective",
    "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "camera",
@@ -3351,8 +3541,10 @@
    "abstraction"
   ],
   "intent": [
-   "affective",
-   "narrative"
+   "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "lighting",
@@ -3403,7 +3595,10 @@
    "suspension"
   ],
   "intent": [
-   "affective"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "editing",
@@ -3462,6 +3657,9 @@
   "intent": [
    "affective"
   ],
+  "intent_basis": [
+   "inferred"
+  ],
   "craft": [
    "camera",
    "character"
@@ -3514,8 +3712,10 @@
    "adherence"
   ],
   "intent": [
-   "affective",
-   "aesthetic"
+   "affective"
+  ],
+  "intent_basis": [
+   "stated"
   ],
   "craft": [
    "sound-effects",
@@ -3571,8 +3771,10 @@
    "release"
   ],
   "intent": [
-   "narrative",
-   "affective"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "sound-effects",
@@ -3629,6 +3831,9 @@
   ],
   "intent": [
    "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "editing"
@@ -3690,6 +3895,10 @@
    "narrative",
    "affective"
   ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
+  ],
   "craft": [
    "camera"
   ],
@@ -3743,8 +3952,10 @@
    "gradation"
   ],
   "intent": [
-   "narrative",
-   "aesthetic"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "sound-effects",
@@ -3796,8 +4007,10 @@
    "difference"
   ],
   "intent": [
-   "narrative",
-   "affective"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "character",
@@ -3853,6 +4066,9 @@
   "intent": [
    "narrative"
   ],
+  "intent_basis": [
+   "inferred"
+  ],
   "craft": [
    "character",
    "camera",
@@ -3900,6 +4116,9 @@
   ],
   "intent": [
    "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "music",
@@ -3957,6 +4176,10 @@
    "affective",
    "narrative"
   ],
+  "intent_basis": [
+   "stated",
+   "stated"
+  ],
   "craft": [
    "sound-effects",
    "voice"
@@ -4011,6 +4234,9 @@
   ],
   "intent": [
    "aesthetic"
+  ],
+  "intent_basis": [
+   "stated"
   ],
   "craft": [
    "grading",
@@ -4068,6 +4294,10 @@
   "intent": [
    "narrative",
    "aesthetic"
+  ],
+  "intent_basis": [
+   "stated",
+   "stated"
   ],
   "craft": [
    "character"
@@ -4131,8 +4361,10 @@
    "variation"
   ],
   "intent": [
-   "narrative",
-   "affective"
+   "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "setting",
@@ -4179,7 +4411,10 @@
    "abstraction"
   ],
   "intent": [
-   "affective"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "music",
@@ -4230,6 +4465,9 @@
   "also": [],
   "intent": [
    "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "lighting"
@@ -4288,8 +4526,10 @@
    "abstraction"
   ],
   "intent": [
-   "narrative",
    "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "sound-effects",
@@ -4347,8 +4587,10 @@
    "attraction"
   ],
   "intent": [
-   "narrative",
-   "affective"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "camera",
@@ -4400,6 +4642,9 @@
   ],
   "intent": [
    "thematic"
+  ],
+  "intent_basis": [
+   "stated"
   ],
   "craft": [
    "editing",
@@ -4455,6 +4700,9 @@
   "intent": [
    "affective"
   ],
+  "intent_basis": [
+   "inferred"
+  ],
   "craft": [
    "camera"
   ],
@@ -4506,6 +4754,10 @@
   "intent": [
    "affective",
    "narrative"
+  ],
+  "intent_basis": [
+   "stated",
+   "stated"
   ],
   "craft": [
    "sound-effects",
@@ -4568,6 +4820,9 @@
   "intent": [
    "aesthetic"
   ],
+  "intent_basis": [
+   "inferred"
+  ],
   "craft": [
    "lighting"
   ],
@@ -4613,7 +4868,10 @@
   "approach": "adherence",
   "also": [],
   "intent": [
-   "narrative"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "camera",
@@ -4669,6 +4927,9 @@
   ],
   "intent": [
    "aesthetic"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "lighting",
@@ -4730,6 +4991,10 @@
    "narrative",
    "affective"
   ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
+  ],
   "craft": [
    "character",
    "camera",
@@ -4788,6 +5053,10 @@
    "aesthetic",
    "affective"
   ],
+  "intent_basis": [
+   "stated",
+   "stated"
+  ],
   "craft": [
    "music"
   ],
@@ -4844,8 +5113,10 @@
    "gradation"
   ],
   "intent": [
-   "aesthetic",
-   "narrative"
+   "aesthetic"
+  ],
+  "intent_basis": [
+   "stated"
   ],
   "craft": [
    "grading",
@@ -4897,8 +5168,10 @@
    "attraction"
   ],
   "intent": [
-   "narrative",
-   "affective"
+   "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "camera"
@@ -4953,6 +5226,9 @@
   "intent": [
    "aesthetic"
   ],
+  "intent_basis": [
+   "stated"
+  ],
   "craft": [
    "lighting"
   ],
@@ -5002,8 +5278,10 @@
    "adherence"
   ],
   "intent": [
-   "narrative",
-   "affective"
+   "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "setting",
@@ -5059,6 +5337,9 @@
   ],
   "intent": [
    "aesthetic"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "music",
@@ -5116,6 +5397,10 @@
    "aesthetic",
    "affective"
   ],
+  "intent_basis": [
+   "stated",
+   "stated"
+  ],
   "craft": [
    "grading",
    "setting"
@@ -5167,6 +5452,10 @@
   "intent": [
    "narrative",
    "aesthetic"
+  ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
   ],
   "craft": [
    "lighting"
@@ -5220,6 +5509,10 @@
   "intent": [
    "narrative",
    "aesthetic"
+  ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
   ],
   "craft": [
    "character",
@@ -5276,8 +5569,10 @@
   "approach": "similarity",
   "also": [],
   "intent": [
-   "narrative",
-   "thematic"
+   "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "editing",
@@ -5330,6 +5625,9 @@
   "intent": [
    "thematic"
   ],
+  "intent_basis": [
+   "inferred"
+  ],
   "craft": [
    "character",
    "camera"
@@ -5374,7 +5672,10 @@
    "difference"
   ],
   "intent": [
-   "narrative"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "camera",
@@ -5430,6 +5731,9 @@
   "intent": [
    "aesthetic"
   ],
+  "intent_basis": [
+   "stated"
+  ],
   "craft": [
    "lighting"
   ],
@@ -5481,6 +5785,9 @@
   ],
   "intent": [
    "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "camera",
@@ -5541,7 +5848,10 @@
   "approach": "variation",
   "also": [],
   "intent": [
-   "aesthetic"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "sound-effects"
@@ -5587,8 +5897,10 @@
    "subjectivity"
   ],
   "intent": [
-   "affective",
-   "narrative"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "voice",
@@ -5636,6 +5948,9 @@
   "also": [],
   "intent": [
    "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "music"
@@ -5685,7 +6000,10 @@
    "abstraction"
   ],
   "intent": [
-   "narrative"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "camera",
@@ -5743,6 +6061,10 @@
    "narrative",
    "affective"
   ],
+  "intent_basis": [
+   "stated",
+   "stated"
+  ],
   "craft": [
    "setting",
    "character",
@@ -5795,8 +6117,10 @@
    "abstraction"
   ],
   "intent": [
-   "narrative",
    "thematic"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "setting",
@@ -5850,6 +6174,10 @@
    "aesthetic",
    "narrative"
   ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
+  ],
   "craft": [
    "camera",
    "setting"
@@ -5902,6 +6230,10 @@
   "intent": [
    "narrative",
    "thematic"
+  ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
   ],
   "craft": [
    "camera",
@@ -5966,8 +6298,10 @@
    "symbolism"
   ],
   "intent": [
-   "narrative",
    "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "character",
@@ -6024,6 +6358,10 @@
   "intent": [
    "aesthetic",
    "affective"
+  ],
+  "intent_basis": [
+   "stated",
+   "stated"
   ],
   "craft": [
    "camera",
@@ -6091,6 +6429,10 @@
    "thematic",
    "affective"
   ],
+  "intent_basis": [
+   "stated",
+   "stated"
+  ],
   "craft": [
    "music"
   ],
@@ -6143,6 +6485,9 @@
   ],
   "intent": [
    "affective"
+  ],
+  "intent_basis": [
+   "stated"
   ],
   "craft": [
    "music",
@@ -6198,6 +6543,9 @@
   ],
   "intent": [
    "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "camera",
@@ -6258,7 +6606,10 @@
    "suspension"
   ],
   "intent": [
-   "affective"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "editing"
@@ -6312,6 +6663,9 @@
   "intent": [
    "affective"
   ],
+  "intent_basis": [
+   "inferred"
+  ],
   "craft": [
    "voice",
    "sound-effects"
@@ -6364,8 +6718,10 @@
    "abstraction"
   ],
   "intent": [
-   "narrative",
-   "thematic"
+   "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "character",
@@ -6420,8 +6776,10 @@
    "adherence"
   ],
   "intent": [
-   "affective",
    "aesthetic"
+  ],
+  "intent_basis": [
+   "stated"
   ],
   "craft": [
    "music",
@@ -6476,6 +6834,9 @@
   "intent": [
    "affective"
   ],
+  "intent_basis": [
+   "inferred"
+  ],
   "craft": [
    "camera"
   ],
@@ -6528,6 +6889,9 @@
   ],
   "intent": [
    "affective"
+  ],
+  "intent_basis": [
+   "stated"
   ],
   "craft": [
    "voice"
@@ -6584,6 +6948,11 @@
    "thematic",
    "affective"
   ],
+  "intent_basis": [
+   "stated",
+   "stated",
+   "stated"
+  ],
   "craft": [
    "camera",
    "character",
@@ -6631,7 +7000,10 @@
    "suspension"
   ],
   "intent": [
-   "affective"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "editing",
@@ -6687,6 +7059,10 @@
    "narrative",
    "affective"
   ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
+  ],
   "craft": [
    "sound-effects"
   ],
@@ -6736,7 +7112,10 @@
    "deviation"
   ],
   "intent": [
-   "affective"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "voice"
@@ -6789,6 +7168,10 @@
   "intent": [
    "narrative",
    "thematic"
+  ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
   ],
   "craft": [
    "grading",
@@ -6845,7 +7228,10 @@
   "approach": "attraction",
   "also": [],
   "intent": [
-   "narrative"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "character",
@@ -6901,6 +7287,10 @@
    "affective",
    "aesthetic"
   ],
+  "intent_basis": [
+   "stated",
+   "stated"
+  ],
   "craft": [
    "lighting"
   ],
@@ -6951,6 +7341,9 @@
   "intent": [
    "narrative"
   ],
+  "intent_basis": [
+   "stated"
+  ],
   "craft": [
    "character",
    "editing"
@@ -6998,8 +7391,10 @@
    "difference"
   ],
   "intent": [
-   "affective",
-   "narrative"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "character",
@@ -7051,6 +7446,9 @@
   ],
   "intent": [
    "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "editing",
@@ -7105,6 +7503,10 @@
    "aesthetic",
    "narrative"
   ],
+  "intent_basis": [
+   "stated",
+   "stated"
+  ],
   "craft": [
    "character"
   ],
@@ -7151,6 +7553,9 @@
   "also": [],
   "intent": [
    "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "camera"
@@ -7199,6 +7604,9 @@
   ],
   "intent": [
    "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "camera"
@@ -7257,6 +7665,9 @@
   "intent": [
    "affective"
   ],
+  "intent_basis": [
+   "stated"
+  ],
   "craft": [
    "lighting",
    "camera",
@@ -7310,6 +7721,9 @@
   "intent": [
    "narrative"
   ],
+  "intent_basis": [
+   "stated"
+  ],
   "craft": [
    "character"
   ],
@@ -7361,6 +7775,10 @@
    "narrative",
    "affective"
   ],
+  "intent_basis": [
+   "stated",
+   "stated"
+  ],
   "craft": [
    "editing"
   ],
@@ -7407,6 +7825,9 @@
   "also": [],
   "intent": [
    "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "music"
@@ -7465,6 +7886,10 @@
   "intent": [
    "affective",
    "narrative"
+  ],
+  "intent_basis": [
+   "stated",
+   "inferred"
   ],
   "craft": [
    "camera",
@@ -7531,8 +7956,10 @@
    "gradation"
   ],
   "intent": [
-   "affective",
-   "narrative"
+   "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "sound-effects",
@@ -7588,6 +8015,9 @@
   ],
   "intent": [
    "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "lighting",
@@ -7645,6 +8075,10 @@
    "thematic",
    "affective"
   ],
+  "intent_basis": [
+   "stated",
+   "stated"
+  ],
   "craft": [
    "music"
   ],
@@ -7696,6 +8130,10 @@
    "thematic",
    "narrative"
   ],
+  "intent_basis": [
+   "stated",
+   "stated"
+  ],
   "craft": [
    "character"
   ],
@@ -7737,8 +8175,10 @@
    "symbolism"
   ],
   "intent": [
-   "narrative",
    "affective"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "setting",
@@ -7797,6 +8237,10 @@
    "narrative",
    "affective"
   ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
+  ],
   "craft": [
    "setting"
   ],
@@ -7845,8 +8289,11 @@
   "also": [],
   "intent": [
    "aesthetic",
-   "narrative",
-   "thematic"
+   "narrative"
+  ],
+  "intent_basis": [
+   "stated",
+   "stated"
   ],
   "craft": [
    "setting"
@@ -7894,6 +8341,9 @@
   "also": [],
   "intent": [
    "narrative"
+  ],
+  "intent_basis": [
+   "inferred"
   ],
   "craft": [
    "camera",
@@ -7952,6 +8402,10 @@
    "narrative",
    "affective"
   ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
+  ],
   "craft": [
    "camera"
   ],
@@ -8004,6 +8458,9 @@
   "intent": [
    "thematic"
   ],
+  "intent_basis": [
+   "stated"
+  ],
   "craft": [
    "editing"
   ],
@@ -8055,7 +8512,10 @@
    "abstraction"
   ],
   "intent": [
-   "thematic"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "camera",
@@ -8112,6 +8572,9 @@
   "intent": [
    "narrative"
   ],
+  "intent_basis": [
+   "stated"
+  ],
   "craft": [
    "character"
   ],
@@ -8162,6 +8625,10 @@
   "intent": [
    "thematic",
    "narrative"
+  ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
   ],
   "craft": [
    "camera",
@@ -8224,6 +8691,10 @@
    "affective",
    "thematic"
   ],
+  "intent_basis": [
+   "stated",
+   "stated"
+  ],
   "craft": [
    "lighting"
   ],
@@ -8279,6 +8750,10 @@
   "intent": [
    "thematic",
    "narrative"
+  ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
   ],
   "craft": [
    "setting",
@@ -8342,6 +8817,9 @@
   "intent": [
    "narrative"
   ],
+  "intent_basis": [
+   "stated"
+  ],
   "craft": [
    "setting"
   ],
@@ -8395,8 +8873,10 @@
    "abstraction"
   ],
   "intent": [
-   "affective",
-   "narrative"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "editing"
@@ -8451,6 +8931,10 @@
   "intent": [
    "narrative",
    "aesthetic"
+  ],
+  "intent_basis": [
+   "stated",
+   "inferred"
   ],
   "craft": [
    "lighting",
@@ -8508,7 +8992,10 @@
    "distraction"
   ],
   "intent": [
-   "affective"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "editing",
@@ -8566,6 +9053,9 @@
   "intent": [
    "thematic"
   ],
+  "intent_basis": [
+   "stated"
+  ],
   "craft": [
    "camera"
   ],
@@ -8622,6 +9112,10 @@
    "narrative",
    "affective"
   ],
+  "intent_basis": [
+   "stated",
+   "stated"
+  ],
   "craft": [
    "setting"
   ],
@@ -8670,8 +9164,10 @@
    "distraction"
   ],
   "intent": [
-   "thematic",
-   "aesthetic"
+   "unknown"
+  ],
+  "intent_basis": [
+   ""
   ],
   "craft": [
    "editing",
@@ -8719,6 +9215,10 @@
   "intent": [
    "narrative",
    "aesthetic"
+  ],
+  "intent_basis": [
+   "inferred",
+   "inferred"
   ],
   "craft": [
    "camera",

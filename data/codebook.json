@@ -3,7 +3,7 @@
   "id": "intent_dimension",
   "name": "Intent",
   "question": "What does the director want?",
-  "definition": "The goal behind the choice. One technique usually pursues several goals at once, so this dimension is multi-value; pick a value by the question it answers. This is the director's aim, which is a different thing from what the viewer actually receives (that is `effect_type`), and the two dimensions do not correspond one to one.",
+  "definition": "The goal behind the choice: what the makers of the film want it to do. One technique usually pursues several goals at once, so this dimension is multi-value; pick a value by the question it answers. Code an intent only where the source gives a purpose, either `stated` by a maker of the film or `inferred` by the author of the source (see the notes). What the viewer actually receives is `effect_type`; a reported effect is not an intent, and the two dimensions do not correspond one to one. Where the source gives no purpose, the value is `unknown`.",
   "codes": [
    {
     "id": "affective",
@@ -34,6 +34,14 @@
     "definition": "what the film should be understood to be about, beyond the events it shows",
     "question": "What should the film be understood to be about?",
     "example": "Willis lights the wedding in The Godfather as a sunlit garden cut against a dark interior, a scheme he describes as \"based on evil; it was based on the soul of the picture.\"",
+    "group": "",
+    "subgroup": ""
+   },
+   {
+    "id": "unknown",
+    "definition": "the source reports what the choice does to the viewer but gives no purpose for it",
+    "question": "",
+    "example": "A video essay says only that a static shot is far more unsettling than a moving one.",
     "group": "",
     "subgroup": ""
    }
