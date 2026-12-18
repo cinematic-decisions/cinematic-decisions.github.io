@@ -139,6 +139,13 @@ function openDetail(id) {
 }
 dlg.addEventListener('close', () => { dlg.querySelector('iframe')?.remove(); if (location.hash.startsWith('#decisions/')) history.replaceState(null, '', '#decisions'); });
 dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+// A link to one decision opens it over the page it is on, without leaving for the gallery.
+document.addEventListener('click', (e) => {
+  const a = e.target.closest?.('a[href^="#decisions/"]');
+  if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;
+  e.preventDefault();
+  openDetail(a.getAttribute('href').split('/')[1]);
+});
 
 // ---------- About: the project page ----------
 const AR = 'https://www.research.autodesk.com/people/';
