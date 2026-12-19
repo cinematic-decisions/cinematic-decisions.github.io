@@ -112,10 +112,10 @@ function openDetail(id) {
         ${row('Video', (d.clips || []).map((c, k) => `<button type="button" class="play" data-v="${c.video}" data-s="${c.start}" data-e="${c.end || ''}">▶ Play${d.clips.length > 1 ? ` clip ${k + 1}` : ''}</button>`).join(' '))}
         ${row('Decision', esc(d.decision))}
         ${row('Effect', esc(d.effect))}
-        ${row('Intent', d.intent.map((x, i) => `<span class="chip intent${x === 'unknown' ? ' unknown' : ''}">${cap(x)}</span>${d.intent_basis?.[i] ? `<span class="basis">${d.intent_basis[i]}</span>` : ''}`).join(' '))}
+        ${row('Intent', d.intent.map((x, i) => `<span class="chip intent${x === 'unknown' ? ' unknown' : ''}">${cap(x)}</span>${d.intent_basis?.[i] ? `<span class="basis">(${d.intent_basis[i]})</span>` : ''}`).join(' '))}
         ${row('Approach', tag('approach', [d.approach, ...d.also]))}
         ${row('Craft', `${tag('craft', d.craft)}${d.parameter.length ? `<div class="muted" style="font-size:14px;margin-top:3px">${esc(d.parameter.map((p) => { const v = d.preset.filter((x) => x.startsWith(p + ' ▸ ')).map((x) => x.slice(p.length + 3)); return v.length ? `${p}: ${v.join(' and ')}` : p; }).join(', '))}</div>` : ''}`)}
-        ${row('Effect type', d.effect_type.map((x, i) => `<span class="chip effect">${cap(x)}</span>${d.effect_basis?.[i] ? `<span class="basis">${d.effect_basis[i]}</span>` : ''}`).join(' '))}
+        ${row('Effect type', d.effect_type.map((x, i) => `<span class="chip effect">${cap(x)}</span>${d.effect_basis?.[i] ? `<span class="basis">(${d.effect_basis[i]})</span>` : ''}`).join(' '))}
         ${row('Reach', tag('reach', d.reach))}
         ${row('Entry point', tag('entry', d.entry_point))}
         ${row('Source', `${S[d.source]?.category ? `<span class="kindtag">${kindIcon(S[d.source].category)}${kindLabel(S[d.source].category)}</span>` : ''}${sourceLine(d.source)}${d.location ? `, ${esc(d.location)}` : ''}${d.source_also ? `<br>${S[d.source_also]?.category ? `<span class="kindtag">${kindIcon(S[d.source_also].category)}${kindLabel(S[d.source_also].category)}</span>` : ''}${sourceLine(d.source_also)}` : ''}`)}
